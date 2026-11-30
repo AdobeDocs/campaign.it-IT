@@ -248,7 +248,7 @@ Gli eventi possono essere visualizzati con un semplice modulo basato sullo schem
 
 >[!NOTE]
 >
->Il nodo Evento pipeline non è incorporato e deve essere aggiunto, così come il modulo correlato deve essere creato in Campaign. Queste operazioni sono riservate esclusivamente agli utenti esperti. Per ulteriori informazioni, consulta [Modifica dei moduli](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>Il nodo Evento pipeline non è incorporato e deve essere aggiunto, così come il modulo correlato deve essere creato in Campaign. Queste operazioni sono riservate esclusivamente agli utenti esperti. Per ulteriori informazioni, consulta [Modifica dei moduli](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
 
 ![](assets/triggers_7.png)
 

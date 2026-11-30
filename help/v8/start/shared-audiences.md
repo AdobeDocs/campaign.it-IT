@@ -38,7 +38,7 @@ ht-degree: 40%
 
 Con Adobe Campaign puoi condividere audience e segmenti con i servizi Adobe CX Enterprise. Sono disponibili due opzioni:
 
-* **Opzione 1: origini e destinazioni di Adobe Experience Platform.** Invia i dati dei segmenti di Adobe Experience Platform ad Adobe Campaign. Per implementare questa integrazione, devi collegare il tuo Real-Time Customer Data Platform (RTCDP) a Campaign. [Per ulteriori informazioni, consulta questa sezione](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
+* **Opzione 1: origini e destinazioni di Adobe Experience Platform.** Invia i dati dei segmenti di Adobe Experience Platform ad Adobe Campaign. Per implementare questa integrazione, devi collegare il tuo Real-Time Customer Data Platform (RTCDP) a Campaign. [Per ulteriori informazioni, consulta questa sezione](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=it){target="_blank"}
 * **Opzione 2: servizio core People di Adobe o Adobe Audience Manager.** Integra **Adobe Campaign** con **il servizio core People** o Adobe Audience Manager. Potrai quindi:
 
   * Importa tipi di pubblico/segmenti condivisi da diverse soluzioni [!DNL CX Enterprise] in Adobe Campaign. I tipi di pubblico possono essere importati tramite elenchi in Adobe Campaign.

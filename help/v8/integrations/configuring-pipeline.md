@@ -56,7 +56,7 @@ I trigger vengono utilizzati per il targeting da un flusso di lavoro della campa
 Prima di avviare questa configurazione, verifica di disporre di:
 
 * Un progetto Adobe Developer
-* Un ID organizzazione valido. Per trovare l&#39;ID organizzazione, fare riferimento a [questa pagina](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* Un ID organizzazione valido. Per trovare l&#39;ID organizzazione, fare riferimento a [questa pagina](https://experienceleague.adobe.com/it/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * Accesso per sviluppatori all’organizzazione
 * Una configurazione dei trigger valida in Adobe Analytics
 
@@ -66,7 +66,7 @@ Autenticazione richiesta perché la pipeline è ospitata in [!DNL Adobe CX Enter
 
 Abilita la tua organizzazione con i token di account Adobe Developer per l’integrazione Triggers.
 
-Scopri come creare il tuo account tecnico Adobe in [questa pagina](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. È necessario selezionare **[!UICONTROL Adobe Analytics]** durante l&#39;aggiunta dell&#39;API alle credenziali di Adobe Developer.
+Scopri come creare il tuo account tecnico Adobe in [questa pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. È necessario selezionare **[!UICONTROL Adobe Analytics]** durante l&#39;aggiunta dell&#39;API alle credenziali di Adobe Developer.
 
 ## Passaggio 2: configurare l’opzione pipeline {#configuring-nmspipeline}
 

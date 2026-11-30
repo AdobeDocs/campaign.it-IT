@@ -40,7 +40,7 @@ ht-degree: 7%
 ---
 # Invio di una richiesta ad Adobe{#submitting-request-to-adobe}
 
-Una volta abilitato Adobe Identity Management Service (IMS) per la tua organizzazione, puoi richiedere il provisioning dell&#39;integrazione di [Experience Cloud Audience](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/overview){target="_blank"} con Campaign. Per farlo, contatta il rappresentante Adobe e fornisci le seguenti informazioni:
+Una volta abilitato Adobe Identity Management Service (IMS) per la tua organizzazione, puoi richiedere il provisioning dell&#39;integrazione di [Experience Cloud Audience](https://experienceleague.adobe.com/it/docs/core-services/interface/services/audiences/overview){target="_blank"} con Campaign. Per farlo, contatta il rappresentante Adobe e fornisci le seguenti informazioni:
 
 <table> 
  <tbody> 

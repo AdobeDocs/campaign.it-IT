@@ -76,7 +76,7 @@ Per visualizzare l&#39;anteprima di un modulo, fare clic sulla scheda **[!UICONT
 
 * Gestione dei contenuti
 
-  Utilizza questo tipo di modulo per la gestione dei contenuti. Vedi questo [caso d&#39;uso](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilizza questo tipo di modulo per la gestione dei contenuti. Vedi questo [caso d&#39;uso](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
 
   ![](assets/d_ncs_content_form13.png)
 

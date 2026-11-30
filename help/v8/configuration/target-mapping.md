@@ -50,7 +50,7 @@ A questo scopo, esegui i seguenti passaggi:
 
 1. Crea un nuovo schema di dati che integra i campi della tabella personalizzata che desideri utilizzare.
 
-   Per ulteriori informazioni, fare riferimento a [Riferimento schema (xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+   Per ulteriori informazioni, fare riferimento a [Riferimento schema (xtk:srcSchema)](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
    Nel nostro esempio, creeremo uno schema cliente, una tabella molto semplice contenente i seguenti campi: ID, nome, cognome, indirizzo e-mail, numero di telefono cellulare. L’obiettivo è quello di poter inviare avvisi e-mail o SMS alle persone memorizzate in questa tabella.
 
