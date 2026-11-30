@@ -27,20 +27,38 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 0%
+source-wordcount: '387'
+ht-degree: 6%
 ---
 # Utilizzare Campaign e Experience Cloud Triggers
 
 >[!NOTE]
 >
->In qualità di utente di Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support) per implementare i trigger di Experience Cloud con Campaign.
+>In qualità di utente di Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support) per implementare i trigger di Experience Cloud con Campaign. Questa funzionalità non è disponibile come funzione predefinita del prodotto.
 
 Puoi utilizzare Experience Cloud Triggers per collegare i dati tra Adobe Campaign e Adobe Analytics utilizzando la pipeline. La pipeline recupera le azioni o i trigger degli utenti dal sito web. L’abbandono del carrello è un esempio di trigger. Gli attivatori vengono elaborati in Adobe Campaign per inviare e-mail quasi in tempo reale.
 
-Ulteriori informazioni su Adobe Campaign ed Experience Cloud Triggers su [questa pagina](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers.html?lang=it){target="_blank"}.
+I trigger eseguono azioni di marketing entro un breve intervallo di tempo dopo l’azione di un utente. Il tempo di risposta tipico è inferiore a un&#39;ora. Triggers consente integrazioni più agili, poiché la configurazione è minima e non è coinvolta una terza parte. Supportano inoltre elevati volumi di traffico senza influire sulle prestazioni delle attività di marketing: ad esempio, l’integrazione può elaborare un milione di trigger all’ora.
 
-Scopri come [creare un trigger di Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=it){target="_blank"} e identificare, definire e monitorare i comportamenti critici dei consumatori.
+Scopri come [creare un trigger di Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html){target="_blank"} e identificare, definire e monitorare i comportamenti critici dei consumatori.
 
+## Architettura dei trigger {#triggers-architecture}
+
+Il processo pipeline è sempre in esecuzione sul server di marketing Adobe Campaign. Si connette alla pipeline, recupera gli eventi ed li elabora immediatamente.
+
+![](assets/triggers_2.png)
+
+Il processo pipeline accede a Adobe CX Enterprise utilizzando un servizio di autenticazione e invia una chiave privata. Il servizio di autenticazione restituisce un token. Il token viene utilizzato per l’autenticazione durante il recupero degli eventi.
+
+## Prerequisiti {#adobe-io-prerequisites}
+
+Prima di avviare questa implementazione, verifica di disporre di:
+
+* Un **identificatore organizzazione** valido: l&#39;ID organizzazione è l&#39;identificatore univoco all&#39;interno di Adobe CX Enterprise, utilizzato ad esempio per il servizio ID visitatore e il Single Sign-On (SSO) IMS. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=it){target="_blank"}
+* **Accesso per sviluppatori** all&#39;organizzazione. L&#39;amministratore di sistema dell&#39;organizzazione deve seguire la procedura **Aggiungi sviluppatori a un singolo profilo di prodotto** dettagliata [in questa pagina](https://helpx.adobe.com/enterprise/using/manage-developers.html){target="_blank"} per fornire agli sviluppatori l&#39;accesso al profilo di prodotto `Analytics - {tenantID}` del prodotto Adobe Analytics associato a Triggers.
+
+## Passaggi di implementazione {#implement}
+
+Per implementare Campaign ed Experience Cloud Triggers, crea un progetto OAuth, aggiungi le relative credenziali in Adobe Campaign e configura la pipeline. I passaggi di configurazione sono descritti in [Configura pipeline](../integrations/configuring-pipeline.md).
