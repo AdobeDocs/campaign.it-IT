@@ -24,23 +24,25 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: edaf625cfe93558dcbfa8570646633ab1bbf3adc
+source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
 workflow-type: tm+mt
-source-wordcount: '255'
-ht-degree: 61%
+source-wordcount: '346'
+ht-degree: 40%
 ---
 # Condividi i tipi di pubblico con [!DNL Adobe CX Enterprise] soluzioni{#shared-audiences}
 
 
-Opzione 1: origini e destinazioni AEP
+>[!CAUTION]
+>
+>Per condividere i tipi di pubblico con le soluzioni Adobe CX Enterprise, devi implementare Adobe Identity Management System (IMS). [Ulteriori informazioni sulla connessione a un Adobe ID](connect.md).
 
-Opzione 2: Adobe People/AAM
+Con Adobe Campaign puoi condividere audience e segmenti con i servizi Adobe CX Enterprise. Sono disponibili due opzioni:
 
-È possibile integrare **Adobe Campaign** con il **servizio core People** o Adobe Audience Manager. Potrai quindi:
+* **Opzione 1: origini e destinazioni di Adobe Experience Platform.** Invia i dati dei segmenti di Adobe Experience Platform ad Adobe Campaign. Per implementare questa integrazione, devi collegare il tuo Real-Time Customer Data Platform (RTCDP) a Campaign. [Per ulteriori informazioni, consulta questa sezione](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=it){target="_blank"}
+* **Opzione 2: servizio core People di Adobe o Adobe Audience Manager.** Integra **Adobe Campaign** con **il servizio core People** o Adobe Audience Manager. Potrai quindi:
 
-* Importa tipi di pubblico/segmenti condivisi da diverse soluzioni [!DNL CX Enterprise] in Adobe Campaign. I tipi di pubblico possono essere importati tramite elenchi in Adobe Campaign.
-
-* Esporta elenchi sotto forma di [!DNL CX Enterprise] tipi di pubblico condivisi. Questi tipi di pubblico possono essere utilizzati nelle diverse soluzioni [!DNL CX Enterprise] utilizzate. I tipi di pubblico possono essere esportati dopo il targeting in un flusso di lavoro, utilizzando un’attività **[!UICONTROL Update shared audience]**.
+  * Importa tipi di pubblico/segmenti condivisi da diverse soluzioni [!DNL CX Enterprise] in Adobe Campaign. I tipi di pubblico possono essere importati tramite elenchi in Adobe Campaign.
+  * Esporta elenchi sotto forma di [!DNL CX Enterprise] tipi di pubblico condivisi. Questi tipi di pubblico possono essere utilizzati nelle diverse soluzioni [!DNL CX Enterprise] utilizzate. I tipi di pubblico possono essere esportati dopo il targeting in un flusso di lavoro, utilizzando un’attività **[!UICONTROL Update shared audience]**.
 
 Questa integrazione supporta due tipi di ID Adobe Experience Cloud:
 

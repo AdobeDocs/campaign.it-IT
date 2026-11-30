@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # Creare la prima consegna {#create-a-msg}
 
@@ -164,7 +164,7 @@ Per selezionare i destinatari di una consegna, segui i passaggi indicati di segu
 1. Seleziona il file contenente i destinatari.
 1. Durante l’importazione dei destinatari, fai clic sul collegamento **[!UICONTROL File format definition...]** per selezionare e configurare il file esterno.
 
-   Per ulteriori informazioni sull’importazione di dati, consulta la [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/it/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Per ulteriori informazioni sull&#39;importazione dei dati, consultare [Utilizzare gli assistenti per l&#39;importazione e l&#39;esportazione](import.md#step-2---source-file-selection).
 
 1. Fai clic su **[!UICONTROL Finish]** e configura la consegna come consegna standard.
 

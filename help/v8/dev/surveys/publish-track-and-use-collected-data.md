@@ -22,10 +22,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1150'
-ht-degree: 2%
+source-wordcount: '1152'
+ht-degree: 1%
 ---
 # Pubblicare, tracciare e utilizzare i dati raccolti{#publish-track-and-use-collected-data}
 
@@ -129,7 +129,7 @@ Le risposte a un sondaggio possono essere esportate in un file esterno per esser
 
    >[!NOTE]
    >
-   >Le esportazioni di dati e le fasi della loro configurazione sono descritte in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/import){target="_blank"} (documentazione di Campaign v8).
+   >Le esportazioni di dati e le fasi della loro configurazione sono descritte in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
 
 ## Utilizzo dei dati raccolti {#using-the-collected-data}
 

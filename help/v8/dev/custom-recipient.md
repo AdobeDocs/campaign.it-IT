@@ -2,6 +2,7 @@
 title: Modificare la tabella dei destinatari predefinita
 description: Scopri come utilizzare una tabella dei destinatari personalizzata
 feature: Custom Resources, Profiles, Configuration
+version: Campaign v8, Campaign Classic v7
 role: User, Developer
 level: Intermediate, Experienced
 exl-id: 0b71c76b-03d9-4023-84fc-3ecc0df9261b
@@ -35,9 +36,9 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
 workflow-type: tm+mt
-source-wordcount: '151'
+source-wordcount: '650'
 ht-degree: 3%
 ---
 # Utilizzare una tabella dei destinatari personalizzata{#gs-ac-custom-recipient}
@@ -46,4 +47,58 @@ Adobe Campaign viene fornito con una tabella di profilo integrata: **nmsRecipien
 
 L’estensione di tabella incorporata offre flessibilità, ma non consente di rimuovere alcuni campi o collegamenti inutilizzati. Di conseguenza, l’utilizzo di una tabella dei destinatari personalizzata può essere una buona opzione quando il modello di dati è notevolmente diverso dalla struttura della tabella dei destinatari integrata in Campaign o se disponi di un numero elevato di profili.  Tuttavia, questo metodo richiede alcune precauzioni durante la sua applicazione.
 
-Scopri come configurare la tua istanza per utilizzare una tabella dei destinatari personalizzata nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/use-a-custom-recipient-table/about-custom-recipient-table.html?lang=it){target="_blank"}.
+L’utilizzo di una tabella dei destinatari personalizzata (o esterna) consente a Campaign di elaborare i dati da un database esterno come un set di profili per le consegne. Consente di:
+
+* Evita qualsiasi flusso di aggiornamento da e verso il database Campaign: i dati di questa tabella possono essere aggiornati direttamente tramite il motore di database che la ospita.
+* Lasciare invariati i processi che operano sul database esistente.
+* Utilizza un database di profili con una struttura non standard e distribuisci a profili salvati in varie tabelle con varie strutture, utilizzando una singola istanza.
+* Evita modifiche o interventi di manutenzione durante l’aggiornamento del database di Campaign.
+* Evitare la tabella dei destinatari incorporata quando non è necessaria la maggior parte dei campi o quando il modello di database non è centrato sui destinatari. Con un numero elevato di profili, anche una tabella con pochi campi è più efficiente.
+
+Per comprendere il materiale presentato in questa sezione, è necessaria una buona conoscenza dei principi di progettazione dello schermo e dello schema.
+
+## Configurare l’istanza {#configure-custom-recipient}
+
+Nelle pagine seguenti vengono descritti i punti chiave per la mappatura delle tabelle in Campaign, la configurazione da applicare per eseguire le consegne in base a qualsiasi tabella e come offrire agli utenti che eseguono query sulle interfacce pratiche quanto quelle disponibili con la tabella dei destinatari incorporata:
+
+* [Caratteristiche di uno schema](../configuration/schema-characteristics.md)
+* [Mappatura del target](../configuration/target-mapping.md)
+* [Configurazione dell’interfaccia](../configuration/configuring-the-interface.md)
+* [Indirizzi di seed](../configuration/seed-addresses.md)
+* [Creare i filtri](../configuration/creating-filters.md)
+* [Creare un elenco di profili con un flusso di lavoro](../configuration/creating-a-profile-list-with-a-workflow.md)
+* [Gestire i flussi di lavoro](../configuration/managing-workflows.md)
+* [Gestione dei rapporti](../configuration/managing-reports.md)
+
+## Raccomandazioni e limitazioni {#recommendations-and-limitations}
+
+L’utilizzo di una tabella dei destinatari personalizzata presenta le seguenti limitazioni:
+
+* Campaign non supporta più schemi dei destinatari, noti come schemi di targeting, collegati agli stessi schemi broadlog e/o trackinglog. In caso contrario, potrebbero verificarsi anomalie nella riconciliazione dei dati in seguito.
+
+  L’immagine seguente descrive la struttura relazionale richiesta per ciascuno schema destinatario personalizzato:
+
+  ![](assets/custom_recipient_limitation.png)
+
+  Si consiglia di:
+
+  * Dedicando gli schemi **[!UICONTROL nms:BroadLogRcp]** e **[!UICONTROL nms:TrackingLogRcp]** a **[!UICONTROL nms:Recipientschema]** predefiniti. Queste due tabelle di registro non devono essere collegate ad alcuna tabella dei destinatari personalizzata aggiuntiva.
+  * Definizione di schemi broadlog e trackinglog personalizzati dedicati per ogni nuovo schema destinatario personalizzato. Questa operazione può essere eseguita automaticamente quando si imposta la mappatura di destinazione. Vedi [Mappatura target](../configuration/target-mapping.md).
+
+* Impossibile utilizzare il **[!UICONTROL Services and Subscriptions]** standard offerto nel prodotto. L&#39;operazione complessiva descritta in [questa sezione](../start/subscriptions.md) non è pertanto applicabile.
+
+* Il collegamento con la tabella **[!UICONTROL visitor]** non funziona. Per utilizzare il modulo **[!UICONTROL Social Marketing]**, è necessario configurare il passaggio di archiviazione in modo che faccia riferimento alla tabella corretta. Analogamente, quando si utilizzano le funzioni di riferimento, è necessario adattare il modello standard di trasferimento iniziale dei messaggi.
+
+* Non è possibile aggiungere manualmente profili in un elenco. La procedura descritta in [questa sezione](../audiences/create-audiences.md) non è pertanto applicabile senza una configurazione aggiuntiva.
+
+  >[!NOTE]
+  >
+  >Puoi comunque creare gli elenchi dei destinatari utilizzando i flussi di lavoro. Vedi [Creare un elenco di profili con un flusso di lavoro](../configuration/creating-a-profile-list-with-a-workflow.md).
+
+Controlla anche i valori predefiniti utilizzati nelle diverse configurazioni pronte all’uso: a seconda delle funzionalità utilizzate, è necessario eseguire diversi adattamenti. Ad esempio:
+
+* Alcuni rapporti standard, in particolare quelli offerti da **Interaction** e **Mobile Applications**, devono essere risviluppati. Consulta [Gestire i report](../configuration/managing-reports.md).
+* Le configurazioni predefinite di alcune attività del flusso di lavoro fanno riferimento alla tabella dei destinatari standard (**[!UICONTROL nms:recipient]**). Modifica queste configurazioni quando utilizzi una tabella dei destinatari esterna. Vedi [Gestione dei flussi di lavoro](../configuration/managing-workflows.md).
+* È necessario adattare il blocco di personalizzazione **[!UICONTROL Unsubscription link]** standard.
+* È necessario modificare la mappatura di destinazione dei modelli di consegna standard.
+* I moduli V4 non sono compatibili con una tabella dei destinatari esterna: è necessario utilizzare le applicazioni web.

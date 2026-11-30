@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '2528'
+source-wordcount: '2511'
 ht-degree: 1%
 ---
 # Definire il contenuto dell’e-mail {#defining-the-email-content}
@@ -190,7 +190,7 @@ Le immagini possono essere:
 
   Le risorse pubbliche sono accessibili tramite il nodo **[!UICONTROL Resources > Online]** della gerarchia di Adobe Campaign. Sono raggruppati in una libreria e possono essere inclusi nei messaggi e-mail, ma possono anche essere utilizzati per campagne o attività o per la gestione del contenuto.
 
-* Una risorsa condivisa con Adobe Experience Cloud. Consulta la [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=it).
+* Una risorsa condivisa con Adobe Experience Cloud. Consulta [Condividere risorse con Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 ### Inserire e gestire le immagini {#manage-images}
 

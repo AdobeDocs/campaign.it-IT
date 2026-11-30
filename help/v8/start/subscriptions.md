@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 7%
 ---
 # Gestire gli abbonamenti e il loro annullamento {#optin-optout}
@@ -57,7 +57,7 @@ Per abbonare (opt-in) un profilo a un servizio, le opzioni disponibili sono:
 
 * Importa i destinatari e abbonali automaticamente a un servizio di informazioni. A questo scopo, seleziona il servizio interessato nell’ultimo passaggio della procedura guidata di importazione.
 
-  Ulteriori informazioni sono disponibili nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=it#step-5---additional-step-when-importing-recipients){target="_blank"}.
+  Ulteriori informazioni in [Utilizzare gli assistenti per l&#39;importazione e l&#39;esportazione](import.md#step-5---additional-step-when-importing-recipients).
 
 * Utilizza un modulo web in modo che i destinatari possano abbonarsi a un servizio.
 
