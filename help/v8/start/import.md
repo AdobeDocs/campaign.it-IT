@@ -1,6 +1,6 @@
 ---
-title: Introduzione ai profili
-description: Introduzione ai profili
+title: Utilizzare gli assistenti per l'importazione e l'esportazione
+description: Scopri come configurare ed eseguire importazioni ed esportazioni di dati in Campaign con gli assistenti all’importazione e all’esportazione
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4507'
+source-wordcount: '4558'
 ht-degree: 3%
 ---
-# Importare dati in Campaign {#ootb-profiles}
+# Utilizzare gli assistenti per l&#39;importazione e l&#39;esportazione {#ootb-profiles}
+
+Questa pagina fa parte di [Importa ed esporta dati](../platform/import-and-export-data.md).
 
 Campaign ti consente di aggiungere contatti al database. Puoi caricare un file, pianificare e automatizzare più aggiornamenti dei contatti alla volta, raccogliere dati sul web o inserire informazioni di profilo direttamente nella tabella dei destinatari.
 
@@ -55,7 +57,7 @@ Adobe Campaign consente di importare nel database dati da uno o più file in for
 
 L’assistente all’importazione ti consente di configurare un’importazione, definirne le opzioni (ad esempio, la trasformazione dei dati) e avviarne l’esecuzione. Si tratta di una serie di schermate il cui contenuto dipende dal tipo di importazione (semplice o multipla) e dai diritti dell’operatore.
 
-L’assistente all’importazione viene visualizzato dopo la creazione di un nuovo processo di importazione.
+L’assistente all’importazione viene visualizzato dopo la creazione di un nuovo processo di importazione. Per esempi elaborati, vedere [Esempi di importazione](../platform/import-operations-samples.md).
 
 ![Elenco processi con il menu Crea che mostra Nuova importazione e Nuova esportazione e la finestra di dialogo File da importare dell&#39;Assistente all&#39;importazione.](assets/new-import.png)
 
@@ -331,7 +333,7 @@ L’ultimo passaggio dell’assistente consente di avviare l’importazione dei 
 
 ![Schermata di esecuzione dell&#39;importazione dei dati con il pulsante Start, i registri di esecuzione, il conteggio elaborato e una barra di avanzamento del 100%.](assets/s_ncs_user_import_wizard06_1.png)
 
-È quindi possibile monitorare l&#39;esecuzione del processo di importazione (vedere [Monitorare l&#39;esecuzione del flusso di lavoro](../../automation/workflow/monitor-workflow-execution.md)).
+È quindi possibile monitorare l&#39;esecuzione del processo di importazione (vedere [Monitorare l&#39;esecuzione dei processi](../platform/monitoring-jobs-execution.md) e [Monitorare l&#39;esecuzione dei flussi di lavoro](../../automation/workflow/monitor-workflow-execution.md)).
 
 ## Esporta dati
 
@@ -453,7 +455,7 @@ Fare clic su **[!UICONTROL Start]** per avviare l&#39;esportazione dei dati.
 
 ![Schermata di esecuzione dell&#39;esportazione dei dati con il pulsante Start, i registri di esecuzione e una barra di avanzamento del 100%.](assets/s_ncs_user_export_wizard08.png)
 
-È quindi possibile monitorare l’esecuzione del processo di esportazione.
+È quindi possibile monitorare l&#39;esecuzione del processo di esportazione (vedere [Monitorare l&#39;esecuzione dei processi](../platform/monitoring-jobs-execution.md)).
 
 
 ## Raccogliere profili tramite app web
@@ -466,6 +468,8 @@ Scopri come creare moduli web in [Introduzione ai moduli web](../dev/web/about-w
 
 **Argomenti correlati**
 
+* [Best practice per l’importazione e l’esportazione](../platform/import-export-best-practices.md)
+* [Comprimere e crittografare i file](../platform/compress-encrypt-files.md)
 * [Creare tipi di pubblico](audiences.md)
 * [Deduplica i profili](../../automation/workflow/deduplication-merge.md)
 * [Arricchisci i dati del profilo](../../automation/workflow/enrich-data.md)
