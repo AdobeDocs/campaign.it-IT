@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2820'
+source-wordcount: '2819'
 ht-degree: 0%
 ---
 # Introduzione ai moduli di input {#gs-ac-forms}
@@ -114,7 +114,7 @@ Il controllo di modifica si adatta automaticamente al tipo di dati corrispondent
 
 Per impostazione predefinita, ogni campo viene visualizzato su una sola riga e occupa tutto lo spazio disponibile a seconda del tipo di dati.
 
-Tutti gli attributi del modulo sono elencati nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/it/tools/campaign-api){target="_blank"}.
+Tutti gli attributi del modulo sono elencati nella [documentazione API di Campaign](https://experienceleague.adobe.com/it/tools/campaign-api){target="_blank"}.
 
 ## Formattazione {#formatting}
 
