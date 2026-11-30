@@ -55,7 +55,7 @@ Per sfruttare queste informazioni, devi creare questo campo in Adobe Campaign. A
 
 Devi eseguire questa operazione anche se utilizzi una tabella dei destinatari personalizzata.
 
-Per informazioni più dettagliate su come creare un nuovo campo, consulta la [documentazione sull’edizione dello schema](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"}.
+Per informazioni più dettagliate su come creare un nuovo campo, consulta la [documentazione sull’edizione dello schema](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"}.
 
 >[!IMPORTANT]
 >
@@ -73,7 +73,7 @@ Per informazioni più dettagliate su come creare un nuovo campo, consulta la [do
 
    ![Schema destinatario (cus) che mostra il nuovo campo Opt-Out per CCPA.](assets/privacy-ccpa-3.png)
 
-1. Fai clic sul nodo **[!UICONTROL Configuration]** > **[!UICONTROL Input forms]** dell’Explorer. In **[!UICONTROL Recipient (nms)]**, in “General Package” (Pacchetto generale), aggiungi un elemento `<input>` e per il valore xpath utilizz, il percorso relativo definito nel passaggio 2. Per ulteriori informazioni sulla pubblicazione di una risorsa, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}.
+1. Fai clic sul nodo **[!UICONTROL Configuration]** > **[!UICONTROL Input forms]** dell’Explorer. In **[!UICONTROL Recipient (nms)]**, in “General Package” (Pacchetto generale), aggiungi un elemento `<input>` e per il valore xpath utilizz, il percorso relativo definito nel passaggio 2. Per ulteriori informazioni sulla pubblicazione di una risorsa, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}.
 
    ```
    <input  colspan="2" type="checkbox" xpath="@OPTOUTCCPA"/>
@@ -99,11 +99,11 @@ Accertati di non vendere mai a terzi le informazioni personali dei profili che h
 
    ![Scheda Generale dei dettagli del destinatario con il campo Rinuncia per CCPA.](assets/privacy-ccpa-5.png)
 
-1. Configura l’elenco dei destinatari affinché venga visualizzata la colonna della rinuncia. Per informazioni su come configurare gli elenchi, consulta la [documentazione dettagliata](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}.
+1. Configura l’elenco dei destinatari affinché venga visualizzata la colonna della rinuncia. Per informazioni su come configurare gli elenchi, consulta la [documentazione dettagliata](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}.
 
    ![Configurazione dell&#39;elenco dei destinatari con la colonna di rinuncia visualizzata.](assets/privacy-ccpa-6.png)
 
-1. Fai clic sulla colonna per ordinare i destinatari in base alle informazioni di rinuncia. Puoi anche creare un filtro per visualizzare solo i destinatari che hanno rinunciato. Per ulteriori informazioni sui filtri, consulta la [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-filters){target=_blank}.
+1. Fai clic sulla colonna per ordinare i destinatari in base alle informazioni di rinuncia. Puoi anche creare un filtro per visualizzare solo i destinatari che hanno rinunciato. Per ulteriori informazioni sui filtri, consulta la [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/audience/create-filters){target=_blank}.
 
 
    ![Elenco destinatari ordinato in base alla colonna di rinuncia.](assets/privacy-ccpa-7.png)
