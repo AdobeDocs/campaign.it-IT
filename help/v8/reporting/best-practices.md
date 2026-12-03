@@ -126,7 +126,7 @@ Inoltre, Adobe Campaign consiglia di apportare i seguenti miglioramenti:
 
   Per trovare rapidamente un campo indicizzato, osserva il nome della colonna nell’interfaccia di Adobe Campaign: se il campo è indicizzato, la freccia di ordinamento è sottolineata in rosso.
 
-  Per ulteriori informazioni sugli indici, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Per ulteriori informazioni sugli indici, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Assicurati che il rapporto sia scalabile: il volume dei dati potrebbe aumentare in modo significativo nel tempo.
 

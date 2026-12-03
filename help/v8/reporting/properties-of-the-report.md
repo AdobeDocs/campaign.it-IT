@@ -69,7 +69,7 @@ Le opzioni possibili sono:
 
 * **[!UICONTROL Anonymous access]**: questa opzione consente l&#39;accesso illimitato al report. Tuttavia, non è possibile alcuna manipolazione.
 
-  Le autorizzazioni dell’operatore tecnico &quot;webapp&quot; vengono utilizzate per visualizzare gli elementi del rapporto. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
+  Le autorizzazioni dell’operatore tecnico &quot;webapp&quot; vengono utilizzate per visualizzare gli elementi del rapporto. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
 
 * **[!UICONTROL Access control]**: questa opzione consente agli operatori Adobe Campaign di accedervi dopo l&#39;accesso.
 * **[!UICONTROL Specific account]**: questa opzione consente di eseguire il report con i diritti dell&#39;operatore selezionato nel campo **[!UICONTROL Operator]**.
@@ -86,7 +86,7 @@ La lingua di modifica è la lingua in cui si scrive. Quando aggiungi una lingua,
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulla localizzazione delle pagine web in Campaign, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentazione di Campaign v8).
+>Per ulteriori informazioni sulla localizzazione delle pagine web in Campaign, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentazione di Campaign v8).
 
 ## Personalizzare il rendering di HTML {#personalizing-html-rendering}
 

@@ -102,9 +102,9 @@ In alcune istanze, il valore predefinito **maxMB** (**SKMS** per le istanze ospi
 
 Per applicare le modifiche apportate alla configurazione, è necessario riavviare il servizio **nlserver**.
 
-Per ulteriori informazioni sul file **serverConf.xml**, vedere [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Per ulteriori informazioni sul file **serverConf.xml**, vedere [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Per ulteriori informazioni sul servizio **nlserver**, vedere [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Per ulteriori informazioni sul servizio **nlserver**, vedere [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Stampare un rapporto {#printing-a-report}
 
