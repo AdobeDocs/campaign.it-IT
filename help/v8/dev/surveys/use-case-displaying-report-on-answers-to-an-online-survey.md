@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '649'
 ht-degree: 0%
 ---
 # Caso d’uso: visualizzare un rapporto sulle risposte a un sondaggio online{#use-case-displaying-report-on-answers-to-an-online-survey}
@@ -67,11 +67,11 @@ Per raccogliere le risposte al sondaggio, attieniti alla seguente procedura:
 1. Modifica l’attività e seleziona il sondaggio di cui desideri analizzare le risposte.
 1. Abilita l&#39;opzione **[!UICONTROL Select all the answer data]** per raccogliere tutte le informazioni.
 
-   ![Attività risposte sondaggio nel flusso di lavoro Sondaggio online con un sondaggio selezionato e Seleziona tutti i dati di risposta abilitata.](assets/reporting_usecase_1_01.png)
+   ![Attività risposte al sondaggio nel flusso di lavoro Sondaggio online con un sondaggio selezionato e tutti i dati delle risposte Select abilitati.](assets/reporting_usecase_1_01.png)
 
-1. Seleziona le colonne da estrarre (in questo caso, seleziona tutti i campi archiviati). Questi sono i campi che contengono le risposte.
+1. Select le colonne da estrarre (in questo caso, seleziona tutti i campi archiviati). Questi sono i campi che contengono le risposte.
 
-   ![Finestra di dialogo Seleziona colonne aggiuntive per scegliere i campi archiviati da aggiungere alle colonne di output.](assets/reporting_usecase_1_02.png)
+   ![Finestra di dialogo Colonne aggiuntive Select per scegliere i campi archiviati da aggiungere alle colonne di output.](assets/reporting_usecase_1_02.png)
 
 1. Una volta configurata la casella raccolta risposte, posizionare un&#39;attività di tipo **[!UICONTROL List update]** per salvare i dati.
 
@@ -93,7 +93,7 @@ Per raccogliere le risposte al sondaggio, attieniti alla seguente procedura:
 
 ## Passaggio 2 - Creazione del cubo, delle relative misure e dei relativi indicatori {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-Puoi quindi creare il cubo e configurarne le misure, che verranno utilizzate per creare gli indicatori che verranno visualizzati nel rapporto. Per ulteriori informazioni sulla creazione e la configurazione dei cubi, consulta [Informazioni sui cubi](https://experienceleague.adobe.com/it/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}.
+Puoi quindi creare il cubo e configurarne le misure, che verranno utilizzate per creare gli indicatori che verranno visualizzati nel rapporto. Per ulteriori informazioni sulla creazione e la configurazione dei cubi, consulta [Introduzione ai cubi](../../reporting/gs-cubes.md).
 
 In questo esempio, il cubo si basa sui dati dell&#39;elenco alimentato dal flusso di lavoro creato in precedenza.
 

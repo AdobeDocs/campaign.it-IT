@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 13%
+source-wordcount: '183'
+ht-degree: 0%
 ---
 # Passaggi chiave per creare un rapporto personalizzato{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ Per produrre statistiche sui dati nel database di Campaign, puoi creare rapporti
 
 >[!NOTE]
 >
->I rapporti personalizzati sono limitati agli utenti avanzati. I passaggi dettagliati di creazione e configurazione sono descritti nella documentazione di Adobe Campaign Classic v7.
+>I rapporti personalizzati sono limitati agli utenti avanzati. I passaggi dettagliati di creazione e configurazione sono descritti nelle pagine elencate di seguito.
 
 Per creare, pubblicare e consegnare un rapporto di analisi sui dati, effettua le seguenti operazioni:
 
-1. Crea un nuovo report: fai riferimento a [Crea un nuovo report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=it){target="_blank"},
-1. Raccogliere i dati da analizzare: fare riferimento a [Raccogliere dati da analizzare](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=it){target="_blank"} e [Utilizzare il contesto](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=it){target="_blank"},
-1. Definisci il contenuto del report con le attività e i relativi contenitori: fai riferimento a [Creare una tabella](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=it){target="_blank"}, [Creare un grafico](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=it){target="_blank"} e [Layout elemento](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=it){target="_blank"},
-1. Configura le opzioni di visualizzazione: tipo di visualizzazione, report condivisi: fai riferimento a [Definisci un contenuto condizionale](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=it){target="_blank"} e [Configura l&#39;accesso al report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=it){target="_blank"},
-1. Pubblicare il report (procedura guidata di pubblicazione): fare riferimento a [Pubblicare il report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=it#publishing-the-report){target="_blank"},
-1. Converti il report: esporta, cronologia, visualizza in un browser: fai riferimento a [Azioni nei report](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=it){target="_blank"}.
+1. Crea un nuovo report: fai riferimento a [Crea un nuovo report](creating-a-new-report.md),
+1. Raccogliere i dati da analizzare: fare riferimento a [Raccogliere dati da analizzare](collecting-data-to-analyze.md) e [Utilizzare il contesto](using-the-context.md),
+1. Definisci il contenuto del report con le attività e i relativi contenitori: fai riferimento a [Creare una tabella](creating-a-table.md), [Creare un grafico](creating-a-chart.md) e [Layout elemento](element-layout.md),
+1. Configura le opzioni di visualizzazione: tipo di visualizzazione, report condivisi: fai riferimento a [Contesto di visualizzazione del report](configuring-access-to-the-report.md#report-display-context), [Definisci un contenuto condizionale](defining-a-conditional-content.md) e [Configura l&#39;accesso al report](configuring-access-to-the-report.md),
+1. Pubblicare il report (procedura guidata di pubblicazione): fare riferimento a [Pubblicare il report](configuring-access-to-the-report.md#publishing-the-report),
+1. Converti il report: esporta, cronologia, visualizza in un browser: fai riferimento a [Azioni nei report](actions-on-reports.md).

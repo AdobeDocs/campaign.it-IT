@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1152'
+source-wordcount: '1137'
 ht-degree: 1%
 ---
 # Pubblicare, tracciare e utilizzare i dati raccolti{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ Le risposte a un sondaggio possono essere esportate in un file esterno per esser
 
    Per esportare i dati del report, fare clic sul pulsante **[!UICONTROL Export]** e scegliere il formato di esportazione.
 
-   Per ulteriori informazioni sull&#39;esportazione dei dati del report, consultare [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
+   Per ulteriori informazioni sull&#39;esportazione dei dati del report, consultare [Esportare un report](../../reporting/actions-on-reports.md#exporting-a-report).
 
 1. Esportazione delle risposte
 
@@ -129,7 +129,7 @@ Le risposte a un sondaggio possono essere esportate in un file esterno per esser
 
    >[!NOTE]
    >
-   >Le esportazioni di dati e le fasi della loro configurazione sono descritte in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
+   >Le esportazioni di dati e le fasi della loro configurazione sono descritte in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
 
 ## Utilizzo dei dati raccolti {#using-the-collected-data}
 
