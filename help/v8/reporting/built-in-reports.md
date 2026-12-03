@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 3%
+source-wordcount: '1322'
+ht-degree: 1%
 ---
 # Rapporti incorporati di Adobe Campaign {#ootb-reports}
 
@@ -48,14 +48,14 @@ Puoi accedere ai rapporti incorporati dalla pagina Home di Campaign, dalla dashb
 
 Nella home page è disponibile un elenco di rapporti chiave che consentono di accedere rapidamente ai dati di consegna. Questo elenco può essere modificato in base alle tue esigenze. Scopri anche come aggiungere i tuoi report personalizzati alla scheda **[!UICONTROL Reports]**.
 
-Per ulteriori informazioni su queste configurazioni personalizzate, consulta questa [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=it){target="_blank"}.
+Per ulteriori informazioni su queste configurazioni personalizzate, consultare [Configurare l&#39;accesso al report](configuring-access-to-the-report.md). Altre possibili azioni su un report in fase di modifica sono descritte in [Azioni sui report](actions-on-reports.md).
 
 
 ## Accedere ai rapporti incorporati {#access-ootb-reports}
 
 Per accedere ai rapporti incorporati di Campaign:
 
-1. Selezionare la scheda **[!UICONTROL Reports]** dell&#39;interfaccia di Adobe Campaign.
+1. Select la scheda **[!UICONTROL Reports]** dell&#39;interfaccia Adobe Campaign.
 
    ![Scheda Rapporti evidenziata nella home di Campaign, che mostra l&#39;elenco dei rapporti globali dei rapporti incorporati.](assets/reporting-access-from-home.png)
 
@@ -77,6 +77,13 @@ Il principio è lo stesso per elenchi, servizi, offerte, ecc. come mostrato di s
 
 ![Dashboard elenco con il collegamento Report evidenziato per accedere ai report elenco.](assets/reporting-on-offer.png)
 
+
+## Percentuali di aggiornamento dei dati e consegna e-mail {#data-freshness}
+
+I rapporti di consegna si basano sui registri di consegna e sui contatori, che non vengono aggiornati contemporaneamente:
+
+* I registri di consegna vengono copiati ogni ora dall’istanza di mid-sourcing all’istanza di marketing e i contatori vengono aggiornati ogni 10 minuti. I dati visualizzati in un rapporto possono quindi subire un leggero ritardo, a seconda della fonte.
+* Quando il feedback e-mail viene gestito da [Email Feedback Service (EFS)](../send/send.md#email-feedback-service), la percentuale di **[!UICONTROL Success]** di una consegna e-mail inizia a 0% e può essere inizialmente nascosta. Aumenta man mano che il provider di servizi e-mail segnala lo stato dei messaggi. Un mancato recapito permanente non modifica immediatamente la frequenza (il registro è **Non riuscito**), un mancato recapito temporaneo non lo modifica e un nuovo tentativo riuscito lo aumenta (il registro è **Inviato**).
 
 ## Rapporti sulle consegne {#reports-on-deliveries}
 

@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 13%
+source-wordcount: '565'
+ht-degree: 12%
 ---
 # Introduzione ai rapporti di analisi di Campaign {#gs-cube}
 
@@ -40,6 +40,11 @@ Utilizza le funzionalità di analisi marketing per analizzare e misurare i dati,
 Puoi estendere le capacità di esplorazione e di analisi del database e semplificare la configurazione di rapporti e tabelle da parte dell’utente finale: per elaborare calcoli, misure e statistiche, sarà sufficiente selezionare un cubo esistente (completamente configurato) durante la creazione del rapporto o della tabella .
 
 I cubi vengono utilizzati per generare alcuni rapporti incorporati, tra cui [rapporti di consegna](delivery-reports.md) (tracciamento della consegna, clic, aperture, ecc.).
+
+>[!NOTE]
+>
+>A seconda della topologia dei dati (FDA o FFDA), un cubo può essere memorizzato in Snowflake, il che può migliorare le prestazioni delle query analitiche. Un singolo cubo non può combinare i dati provenienti dal database locale e da Snowflake.
+
 
 Una volta creati e configurati, i cubi vengono utilizzati nelle caselle di query dei report e nelle applicazioni web. Possono essere utilizzati e manipolati all’interno di tabelle pivot.
 

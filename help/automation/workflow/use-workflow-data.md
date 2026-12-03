@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 6%
+source-wordcount: '884'
+ht-degree: 5%
 ---
 # Utilizzare i dati del flusso di lavoro{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ A questo scopo, seleziona il menu pertinente:
 
   Utilizza questo menu per accedere alla procedura guidata di analisi descrittiva che consente di generare statistiche e rapporti sui dati di transizione.
 
-  Scopri come utilizzare la procedura guidata di analisi descrittiva nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=it){target="_blank"}.
+  Scopri come utilizzare la procedura guidata di analisi descrittiva in [questa sezione](../../v8/reporting/about-descriptive-analysis.md).
 
 I dati di destinazione vengono eliminati durante l’esecuzione del flusso di lavoro. È accessibile solo l&#39;ultima tabella di lavoro. È possibile configurare il flusso di lavoro in modo che tutte le tabelle di lavoro rimangano accessibili: selezionare l&#39;opzione **[!UICONTROL Keep the result of interim populations between two executions]** nelle proprietà del flusso di lavoro.
 

@@ -5,10 +5,10 @@ user-guide-description: Documentazione di prodotto per Adobe Campaign v8 (consol
 title: Documentazione di Adobe Campaign v8
 description: Documentazione di Campaign v8
 breadcrumb-title: Documentazione di Campaign v8
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 83%
+source-wordcount: '1279'
+ht-degree: 84%
 ---
 
 # Documentazione di Adobe Campaign v8 (console) {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 83%
   + [Audit trail](reporting/audit-trail.md)
   + Utilizzare i rapporti{#reports}
     + [Introduzione ai rapporti](reporting/gs-reporting.md)
+    + [Best practice per il reporting](reporting/best-practices.md)
     + Creare i cubi{#cubes}
       + [Introduzione ai cubi](reporting/gs-cubes.md)
       + [Creare un cubo](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 83%
       + [Rapporti di consegna](reporting/delivery-reports.md)
       + [Calcolo delle metriche incorporate](reporting/metrics-calculation.md)
     + [Rapporti personalizzati](reporting/custom-reports.md)
+    + Analizzare le popolazioni {#analyzing-populations}
+      + [Che cos’è l’analisi descrittiva](reporting/about-descriptive-analysis.md)
+      + [Creare il primo rapporto di analisi descrittiva](reporting/using-the-descriptive-analysis-wizard.md)
+      + [Gestire e configurare il rapporto di analisi](reporting/processing-a-report.md)
+      + [Casi di utilizzo dei rapporti di analisi](reporting/use-cases.md)
+    + Creare nuovi rapporti {#creating-new-reports}
+      + [Creare un nuovo rapporto](reporting/creating-a-new-report.md)
+      + [Raccogliere dati da analizzare](reporting/collecting-data-to-analyze.md)
+      + [Utilizzare il contesto](reporting/using-the-context.md)
+      + [Creare una tabella](reporting/creating-a-table.md)
+      + [Creare un grafico](reporting/creating-a-chart.md)
+      + [Layout degli elementi](reporting/element-layout.md)
+      + [Definire un contenuto condizionale](reporting/defining-a-conditional-content.md)
+      + [Funzionalità avanzate](reporting/advanced-functionalities.md)
+      + [Proprietà del rapporto](reporting/properties-of-the-report.md)
+      + [Configurare l’accesso al rapporto](reporting/configuring-access-to-the-report.md)
+      + [Azioni sui rapporti](reporting/actions-on-reports.md)
 + Integrazioni {#connect}
   + [Connettere Campaign con altre soluzioni](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}
@@ -366,7 +384,7 @@ ht-degree: 83%
       + [Controllo di un flusso di lavoro](dev/api/controlling-a-workflow.md)
       + [Attivazione di attività di segnale](dev/api/triggering-a-signal-activity.md)
 + Documentazione API {#api-documentation}
-  + [Documentazione API di Campaign >](https://experienceleague.adobe.com/it/docs/campaign/campaign-api/home)
+  + [Documentazione API di Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Risorse aggiuntive {#resources}
   + [Note tecniche di Campaign >](https://experienceleague.adobe.com/it/docs/campaign/technotes-ac/technotes-home)
   + [Documentazione sull’interfaccia utente di Campaign Web >](https://experienceleague.adobe.com/it/docs/campaign-web/v8/campaign-web-home)
