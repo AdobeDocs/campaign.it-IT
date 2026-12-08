@@ -76,7 +76,7 @@ Per configurare una deduplicazione, immetti l’etichetta, il metodo e i criteri
 
    ![Finestra dell&#39;attività Deduplication con il collegamento Modifica configurazione nei parametri di deduplicazione](assets/s_user_segmentation_dedup_param.png)
 
-1. Seleziona il tipo di destinazione per questa attività (per impostazione predefinita, la deduplicazione è collegata ai destinatari) e il criterio da utilizzare, ovvero il campo per il quale valori identici ti consentono di identificare i duplicati.
+1. Select il tipo di destinazione per questa attività (per impostazione predefinita, la deduplicazione è collegata ai destinatari) e il criterio da utilizzare, ovvero il campo per il quale valori identici ti consentono di identificare i duplicati.
 
    >[!NOTE]
    >
@@ -88,7 +88,7 @@ Per configurare una deduplicazione, immetti l’etichetta, il metodo e i criteri
 
 1. Nel passaggio successivo, l&#39;opzione **[!UICONTROL Other]** consente di selezionare il criterio o i criteri da utilizzare per valori identici.
 
-   ![Identificazione del passaggio duplicati con la finestra Seleziona espressione e il campo Data di nascita selezionati](assets/s_user_segmentation_dedup_param3.png)
+   ![Identificazione del passaggio dei duplicati con la finestra di espressione di Select e il campo Data di nascita selezionato](assets/s_user_segmentation_dedup_param3.png)
 
 1. Dall’elenco a discesa, seleziona il metodo di deduplicazione da utilizzare e inserisci il numero di duplicati da conservare.
 

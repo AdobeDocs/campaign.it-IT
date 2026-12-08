@@ -52,7 +52,7 @@ Adobe Campaign v8 è una potente piattaforma di automazione del marketing cross-
 
 **Funzionalità chiave:** gestione di campagne multicanale, segmentazione del pubblico e targeting, automazione dei flussi di lavoro, personalizzazione su larga scala, messaggistica in tempo reale e in batch, reporting e analisi, integrazione con [!DNL Adobe CX Enterprise].
 
-**Elementi che rendono la versione 8 unica:** Architettura nativa per il cloud (solo Managed Cloud Services), prestazioni su scala aziendale con tecnologia del database Snowflake, aggiornamenti automatici, protezione avanzata e integrazione bidirezionale con Adobe Experience Platform.
+**Elementi che rendono la versione 8 unica:** Architettura nativa per il cloud (solo Managed Cloud Services), prestazioni su scala aziendale con tecnologia del database Snowflake, aggiornamenti automatici, sicurezza avanzata e integrazione bidirezionale con Adobe Experience Platform.
 
 **Ideale per:** i team di marketing aziendale che gestiscono campagne complesse e a volume elevato su più canali e punti di contatto con i clienti.
 
@@ -154,7 +154,7 @@ La creazione della prima e-mail in Campaign v8 è semplice. Parti da un modello,
 **5 passaggi chiave:**
 
 1. **Crea consegna** - Inizia da un modello e-mail o crea da zero
-2. **Definisci pubblico** - Seleziona i destinatari tramite query, elenchi o flussi di lavoro
+2. **Definisci il pubblico** - Destinatari di Select utilizzando query, elenchi o flussi di lavoro
 3. **Contenuto progettazione** - Utilizza e-mail designer per creare il messaggio con i campi di personalizzazione
 4. **Invia bozze di test** - Convalida rendering e contenuto tra dispositivi e client e-mail
 5. **Analizza e invia** - Esegui l&#39;analisi della consegna per verificare la presenza di errori, quindi invia l&#39;e-mail
@@ -231,7 +231,7 @@ Ulteriori informazioni sono disponibili nella sezione [Confronto tra Campaign v8
 
 ## Aggiornamenti {#upgrades}
 
-Scopri come controllare la versione di Campaign, comprendere il processo di aggiornamento e rimanere informato sulle nuove versioni. Campaign v8 Managed Cloud Services gestisce gli aggiornamenti automaticamente con interruzioni minime.
+Scopri come controllare la versione di Campaign, comprendere il processo di aggiornamento e rimanere informato sulle nuove versioni. Campaign v8 Managed Cloud Services gestisce gli aggiornamenti automaticamente con interruzioni minime delle attività.
 
 +++ Qual è la mia versione di Campaign?
 
@@ -279,7 +279,7 @@ L’aggiornamento alla versione più recente di Campaign è fondamentale per la 
 * **Prestazioni migliorate** - Ottimizzazioni del database e del flusso di lavoro, migliore scalabilità, operazioni più affidabili
 * **Nuove funzionalità** - Funzioni più recenti, [!DNL CX Enterprise] integrazioni migliorate, miglioramenti all&#39;interfaccia utente moderna
 
-Adobe consiglia vivamente di eseguire la versione più recente. In qualità di cliente di Managed Cloud Services, gli aggiornamenti vengono eseguiti da Adobe con interruzioni minime.
+Adobe consiglia vivamente di eseguire la versione più recente. In qualità di cliente Managed Cloud Services, gli aggiornamenti vengono eseguiti da Adobe con interruzioni minime.
 
 **Argomenti correlati:**
 
@@ -289,7 +289,7 @@ Adobe consiglia vivamente di eseguire la versione più recente. In qualità di c
 
 +++ Qual è il processo e la tempistica per un aggiornamento?
 
-In qualità di cliente di Managed Cloud Services, Adobe gestisce l’intero processo di aggiornamento con un impatto minimo sulle operazioni.
+In qualità di cliente Managed Cloud Services, Adobe gestisce l’intero processo di aggiornamento con un impatto minimo sulle operazioni.
 
 **Processo:**
 
@@ -325,7 +325,7 @@ Comprendi le differenze principali tra Campaign v8 e le versioni precedenti (Cla
 
 Campaign v8 è basato su una moderna architettura nativa per il cloud con miglioramenti significativi:
 
-* **Solo Managed Cloud Services** - Completamente ospitato da Adobe (nessuna opzione on-premise/ibrida)
+* **Solo Managed Cloud Services** - Ospitato completamente da Adobe (nessuna opzione on-premise/ibrida)
 * **Prestazioni superiori** - Fino a 20 milioni di operazioni/ora, con architettura Full Federated Data Access (FFDA)
 * **Nuova interfaccia Web di Campaign** - Interfaccia moderna e intuitiva accanto alla console classica
 * **Aggiornamenti automatici** - Sempre alla versione più recente senza tempi di inattività
@@ -369,7 +369,7 @@ Campaign v8 è la piattaforma di Adobe, ideale per le organizzazioni che necessi
 
 No. Campaign v8 è disponibile esclusivamente come **Managed Cloud Service**, completamente ospitato da Adobe.
 
-**Vantaggi principali di Managed Cloud Services:**
+**Vantaggi chiave di Managed Cloud Services:**
 
 * Prestazioni e scalabilità superiori
 * Aggiornamenti automatici: sempre nella versione più recente
@@ -967,7 +967,7 @@ Utilizza i flussi di lavoro con l&#39;attività **Scheduler** per automatizzare 
 **Schema di installazione:**
 
 1. **Pianificazione** - Definisci la frequenza (ad esempio, &quot;Ogni lunedì alle 9&quot;)
-2. **Query** - Seleziona il pubblico di destinazione con criteri dinamici
+2. **Query** - Pubblico di destinazione Select con criteri dinamici
 3. **Arricchimento** (facoltativo) - Aggiungi dati di personalizzazione
 4. **Consegna** - Configura il messaggio (e-mail, SMS, push)
 5. **Fine** - Il flusso di lavoro viene completato e attende la prossima esecuzione pianificata
@@ -1336,7 +1336,7 @@ La cancellazione della cache della console client risolve molti problemi comuni 
 
 1. Apri la console del client Campaign.
 2. Vai al menu **[!UICONTROL File]**
-3. Seleziona **[!UICONTROL Clear the local cache...]**
+3. Select **[!UICONTROL Clear the local cache...]**
 4. Conferma l’azione quando richiesto
 5. Riavvia la console client
 
@@ -1455,7 +1455,7 @@ Utilizza lo strumento di analisi descrittiva di Campaign per generare rapidament
 * Statistiche sulla consegna e modelli di coinvolgimento
 * Valori di campi personalizzati e metriche di qualità dei dati
 
-**Come creare:** Selezionare un elenco o un risultato della query → Fare clic con il pulsante destro del mouse → **[!UICONTROL Actions > Analyze]** → Scegliere il tipo di analisi (qualitativa o quantitativa) → Configurare le opzioni di visualizzazione → Generare il report.
+**Come creare:** Select qualsiasi elenco o risultato della query → Fare clic con il pulsante destro del mouse → **[!UICONTROL Actions > Analyze]** → Scegliere il tipo di analisi (qualitativa o quantitativa) → Configurare le opzioni di visualizzazione → Generare il report.
 
 **Condivisione:** Esporta i report in Excel/PDF o salvali nella cartella **[!UICONTROL Reports]** per l&#39;accesso al team con le autorizzazioni appropriate.
 
@@ -1552,7 +1552,7 @@ Sì, Campaign supporta più formati di esportazione per i rapporti della console
 **Come esportare:**
 
 * **Console client:** Apri report → Fai clic sul pulsante **[!UICONTROL Export]** → Scegli il formato → Salva file
-* **Interfaccia Web:** Apri dashboard → Fai clic sull&#39;icona di esportazione → Seleziona formato → Scarica
+* **Interfaccia Web:** Apri dashboard → Fai clic sull&#39;icona di esportazione → formato Select → Scarica
 * **Esportazioni automatizzate:** Pianifica esportazioni regolari utilizzando flussi di lavoro con attività di esportazione
 
 **Best practice:**
@@ -1693,7 +1693,7 @@ Dopo aver modificato gli schemi (aggiunta di campi, creazione di tabelle, modifi
 
 **Se necessario:** aggiunta di campi, creazione/estensione di tabelle, modifica delle proprietà dei campi, aggiunta/rimozione di collegamenti, creazione di indici.
 
-**Importante:** esegui prima il backup, verifica in fase di sviluppo, pianifica i tempi di inattività per modifiche di grandi dimensioni, coordinati con il supporto di Adobe (Managed Cloud Services). Tieni presente che alcune modifiche potrebbero causare la perdita di dati.
+**Importante:** esegui prima il backup, verifica in fase di sviluppo, pianifica i tempi di inattività per modifiche di grandi dimensioni, coordina con il supporto Adobe (Managed Cloud Services). Tieni presente che alcune modifiche potrebbero causare la perdita di dati.
 
 
 **Argomenti correlati:**

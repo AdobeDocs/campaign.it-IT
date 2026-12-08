@@ -55,7 +55,7 @@ Per abilitare la funzionalità di unione, è innanzitutto necessario configurare
 
 1. Apri l&#39;attività, quindi fai clic sul collegamento **[Modifica configurazione]**.
 
-1. Selezionare il campo di riconciliazione da utilizzare per la deduplicazione, quindi fare clic su **[!UICONTROL Next]**. In questo esempio, vogliamo deduplicare in base al campo e-mail.
+1. Select il campo di riconciliazione da utilizzare per la deduplicazione, quindi fare clic su **[!UICONTROL Next]**. In questo esempio, vogliamo deduplicare in base al campo e-mail.
 
    ![Finestra della dimensione di targeting della deduplicazione con i destinatari selezionati e il campo di riconciliazione e-mail scelto.](assets/uc_merge_edit.png)
 
