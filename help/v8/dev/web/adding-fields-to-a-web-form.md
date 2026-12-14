@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
+source-wordcount: '3138'
 ht-degree: 0%
 ---
 # Aggiungere campi a un modulo web{#adding-fields-to-a-web-form}
@@ -68,7 +68,7 @@ Per ogni pagina del modulo è possibile aggiungere un campo tramite il primo pul
 
 ![Creazione guidata campi che consente di rispondere a una domanda, modificare un destinatario, aggiungere una variabile e importare una domanda esistente](assets/s_ncs_admin_survey_add_field_menu.png)
 
-Selezionare il tipo di campo che si desidera creare: è possibile scegliere di aggiungere un campo nel database, una variabile o di importare un gruppo di campi creati in un altro modulo e raccolti in un contenitore.
+Select il tipo di campo che si desidera creare: è possibile scegliere di aggiungere un campo nel database, una variabile o di importare un gruppo di campi creati in un altro modulo e raccolti in un contenitore.
 
 Fare clic su **[!UICONTROL Next]** e selezionare il campo o la variabile di archiviazione o il contenitore da importare.
 
@@ -151,7 +151,7 @@ Per aggiungere una casella di riepilogo a discesa a una pagina del modulo, fare 
 
 ![Menu della barra degli strumenti dell&#39;editor di pagine Controlli di selezione con casella combinata, casella di controllo, pulsante di opzione, scelta multipla, data, griglia](assets/s_ncs_admin_survey_create_dropdown.png)
 
-Selezionare la modalità di archiviazione delle risposte e confermare la scelta.
+Select la modalità di archiviazione di risposta e conferma la scelta.
 
 Definire le etichette e i valori dell&#39;elenco nella sezione inferiore della scheda **[!UICONTROL General]**. Se le informazioni sono memorizzate in un campo esistente del database e si tratta di un campo di enumerazione, è possibile compilare automaticamente i valori facendo clic su **[!UICONTROL Initialize the list of values from the database]** , come illustrato di seguito:
 
@@ -163,7 +163,7 @@ Definire le etichette e i valori dell&#39;elenco nella sezione inferiore della s
 
 Se i dati vengono memorizzati in una tabella collegata, è possibile selezionare il campo in cui vengono salvati i valori da suggerire nell&#39;elenco. Ad esempio, se si seleziona la tabella dei paesi, fare clic su **[!UICONTROL Initialize the list of values from the database...]** e selezionare il campo desiderato.
 
-![Finestra di dialogo dell&#39;applicazione Web per scegliere il campo Etichetta dalla tabella Paese, con la finestra di dialogo Seleziona un&#39;espressione](assets/s_ncs_admin_survey_preload_values.png)
+![Finestra di dialogo dell&#39;applicazione Web per scegliere il campo Etichetta dalla tabella Paese, con la finestra di dialogo Select un&#39;espressione](assets/s_ncs_admin_survey_preload_values.png)
 
 Fare quindi clic sul collegamento **[!UICONTROL Load]** per recuperare i valori:
 
@@ -181,7 +181,7 @@ Per consentire all’utente di selezionare un’opzione, è necessario utilizzar
 
 Per aggiungere una casella di controllo a un modulo, fare clic sull&#39;icona **[!UICONTROL Selection controls > Checkbox...]** nella barra degli strumenti dell&#39;editor di pagine.
 
-Selezionare la modalità di archiviazione delle risposte e confermare la scelta.
+Select la modalità di archiviazione di risposta e conferma la scelta.
 
 Immettere l&#39;etichetta della casella nel campo **[!UICONTROL Label]** della scheda **[!UICONTROL General]**.
 
@@ -332,11 +332,11 @@ Indicare l&#39;etichetta della casella di controllo e selezionare il servizio in
 
 >[!NOTE]
 >
->I servizi informativi sono descritti in [questa pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>I servizi informativi sono descritti in [questa pagina](../../delivery/managing-subscriptions.md).
 
 L’utente si iscrive al servizio selezionando l’opzione pertinente.
 
-![Profilo conferma rendering e modulo Seleziona newsletter con caselle di controllo per newsletter e un pulsante Convalida](assets/s_ncs_admin_survey_subscribe.png)
+![Modulo Conferma profilo e newsletter Select con rendering, con caselle di controllo e pulsante Convalida](assets/s_ncs_admin_survey_subscribe.png)
 
 >[!CAUTION]
 >

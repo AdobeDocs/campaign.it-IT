@@ -25,22 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '518'
 ht-degree: 7%
 ---
 # Gestire gli abbonamenti e il loro annullamento {#optin-optout}
 
 Utilizza Adobe Campaign per creare e monitorare i tuoi servizi di informazioni, come le newsletter, e per gestire gli abbonamenti/annullamenti degli abbonamenti a tali servizi. È possibile definire in parallelo diversi servizi, ad esempio newsletter specializzate per determinate categorie di prodotti, temi o aree di un sito Web, abbonamenti a vari tipi di messaggi di avviso e notifiche in tempo reale.
 
-Scopri come creare un servizio di informazioni, inviare newsletter e gestire consenso e rinuncia nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=it){target="_blank"}
+Scopri come creare un servizio di informazioni, inviare newsletter e gestire consenso e rinuncia in [questa sezione](../delivery/managing-subscriptions.md)
 
 Per abbonare (opt-in) un profilo a un servizio, le opzioni disponibili sono:
 
 * Aggiungi manualmente il servizio al profilo del destinatario: a tale scopo, dalla scheda **[!UICONTROL Subscriptions]** del profilo, fai clic su **[!UICONTROL Add]** e seleziona il servizio informazioni interessato.
 
-  ![Scheda Sottoscrizioni di un profilo destinatario con la finestra di dialogo Seleziona i servizi aperta da Aggiungi](assets/subscribe-to-a-service.png)
+  ![Scheda Sottoscrizioni di un profilo destinatario con la finestra di dialogo Select the services aperta da Aggiungi](assets/subscribe-to-a-service.png)
 
   Ulteriori informazioni sono disponibili nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=it#deliveries-tab){target="_blank"}
 
@@ -48,7 +48,7 @@ Per abbonare (opt-in) un profilo a un servizio, le opzioni disponibili sono:
 
   ![Menu di scelta rapida sui destinatari selezionati con Azioni > Sottoscrivi selezione a un servizio](assets/subscribe-selection.png)
 
-  Selezionare il servizio interessato e avviare l&#39;operazione.
+  Select il servizio interessato e avvia l&#39;operazione.
 
   ![Sottoscrizione guidata del servizio, passaggio di scelta del servizio, con l&#39;opzione Invia un messaggio di conferma](assets/subscribe-confirm.png)
 
@@ -89,7 +89,7 @@ Per annullare l’abbonamento (rinuncia) di un profilo da un servizio, le opzion
 * Specifica un limite di durata per il servizio informazioni: i destinatari verranno automaticamente disabbonati alla scadenza del periodo di validità. Questo periodo è specificato nella scheda Modifica delle proprietà del servizio. È espresso in giorni.
 * Imposta un flusso di lavoro di annullamento dell’abbonamento per una popolazione.
 
-Ulteriori informazioni sono disponibili nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=it#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+Per ulteriori informazioni, consulta [questa sezione](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Ulteriori informazioni sono disponibili nella [documentazione di Campaign Classi
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=it#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

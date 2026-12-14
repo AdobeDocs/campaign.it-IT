@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '2511'
+source-wordcount: '2496'
 ht-degree: 1%
 ---
 # Definire il contenuto dell’e-mail {#defining-the-email-content}
@@ -155,7 +155,7 @@ Una scheda aggiuntiva consente di immettere contenuto che verrà automaticamente
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulla gestione dei contenuti in Adobe Campaign, consulta la [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/content-management/about-content-management.html?lang=it).
+>Per ulteriori informazioni sulla gestione dei contenuti in Adobe Campaign, consulta [questa sezione](../delivery/about-content-management.md).
 
 ## Inserisci emoticon {#inserting-emoticons}
 
