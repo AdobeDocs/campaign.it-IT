@@ -179,7 +179,7 @@ Le consegne e-mail in formato HTML possono contenere immagini. Dall&#39;assisten
 
 Per evitare problemi di prestazioni, le immagini incluse nelle e-mail non possono superare i 100 KB. Questo limite, impostato per impostazione predefinita, può essere modificato dall&#39;opzione `NmsDelivery_MaxDownloadedImageSize`. Tuttavia, Adobe consiglia vivamente di evitare le immagini di grandi dimensioni nelle consegne e-mail.
 
-Ulteriori informazioni sull&#39;elenco delle opzioni di Campaign sono disponibili nella [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery).
+Ulteriori informazioni sull&#39;elenco delle opzioni di Campaign sono disponibili nella [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=it#delivery).
 
 ### Tipi di immagini {#img-types}
 
