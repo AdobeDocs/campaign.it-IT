@@ -25,9 +25,9 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1451'
+source-wordcount: '1435'
 ht-degree: 0%
 ---
 # Casi d’uso: moduli web{#use-cases-web-forms}
@@ -45,7 +45,7 @@ Questo esempio si basa sullo scenario seguente:
 
 ### Passaggio 1: creazione di servizi informativi {#step-1---creating-information-services}
 
-1. Crea il servizio di abbonamento alla newsletter da offrire ai destinatari. Per ulteriori informazioni su come creare una newsletter, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}.
+1. Crea il servizio di abbonamento alla newsletter da offrire ai destinatari. Per ulteriori informazioni su come creare una newsletter, consulta [questa sezione](../../delivery/managing-subscriptions.md).
 
    ![Finestra di dialogo Servizio per il servizio newsletter settimanale con i campi Etichetta, Nome interno, Tipo e-mail e Modalità newsletter.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
@@ -61,7 +61,7 @@ I messaggi di conferma vengono inviati tramite un modello di consegna dedicato a
 1. Crea un modello di consegna per l’invio dei messaggi di conferma dell’abbonamento.
 1. Fare clic sul pulsante **[!UICONTROL To]** in **[!UICONTROL Email parameters]** per associare il modello di consegna alla mappatura di destinazione Sottoscrizioni anziché Destinatari.
 
-   ![Finestra di dialogo Seleziona destinazione nel modello di consegna con il mapping di destinazione Sottoscrizioni (nms:subscription) selezionato.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
+   ![Finestra di dialogo di destinazione di Select nel modello di consegna con il mapping di destinazione Sottoscrizioni (nms:subscription) selezionato.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
 
 1. Poiché i destinatari di questa consegna non hanno confermato la loro approvazione, si trovano ancora nel database di elenco Bloccati di. Affinché possano ricevere questa comunicazione, devi autorizzare le consegne basate su questo modello per eseguire il targeting dei destinatari sul inserisco nell&#39;elenco Bloccati di.
 
@@ -207,7 +207,7 @@ L’abbonamento alla newsletter prevede i seguenti passaggi:
 
 Nell’esempio seguente, viene richiesto all’utente di selezionare un tipo di veicolo. È possibile visualizzare le categorie di veicoli disponibili in base al tipo selezionato. Ciò significa che gli elementi visualizzati nella colonna di destra dipendono dalla selezione dell’utente:
 
-![Pagina di selezione auto con elenco a discesa Tipo di auto impostato su Seleziona.](assets/s_ncs_admin_survey_condition_sample0.png)
+![Pagina di selezione auto con elenco a discesa Tipo di auto impostato su Select.](assets/s_ncs_admin_survey_condition_sample0.png)
 
 * Quando l&#39;utente seleziona &#39;veicolo privato&#39;, viene offerta la scelta tra &quot;Compatto&quot; e &quot;Minivan&quot;.
 
@@ -219,7 +219,7 @@ Nell’esempio seguente, viene richiesto all’utente di selezionare un tipo di 
 
 In questo esempio, il tipo di veicolo non viene memorizzato nel database. L’elenco a discesa è configurato come segue:
 
-![Tipo di proprietà della casella combinata dell&#39;auto con i valori Seleziona, Auto personale e Camion mobile.](assets/s_ncs_admin_survey_condition_config1.png)
+![Tipo di proprietà della casella combinata dell&#39;auto con i valori Select, Auto personale e Camion mobile.](assets/s_ncs_admin_survey_condition_config1.png)
 
 Queste informazioni vengono memorizzate in una variabile locale.
 

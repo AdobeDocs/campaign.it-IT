@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1491'
+source-wordcount: '1489'
 ht-degree: 0%
 ---
 # Creare e pubblicare il modello per la messaggistica transazionale{#template-transactional-messages}
@@ -57,7 +57,7 @@ Per creare un modello di messaggio, effettua le seguenti operazioni:
    ![Elenco dei modelli di consegna con Android, direct mailing, e-mail, iOS e modelli di messaggi transazionali per dispositivi mobili](assets/messagecenter_create_model_002.png)
 
 1. Se necessario, modificane l’etichetta.
-1. Seleziona il tipo di evento che corrisponde al messaggio da inviare. I tipi di evento destinati all’elaborazione da parte di Adobe Campaign devono essere creati in precedenza. [Ulteriori informazioni](../send/transactional.md#create-event-types)
+1. Select il tipo di evento che corrisponde al messaggio che desideri inviare. I tipi di evento destinati all’elaborazione da parte di Adobe Campaign devono essere creati in precedenza. [Ulteriori informazioni](../send/transactional.md#create-event-types)
 
    ![Elenco a discesa del tipo di evento nella nuova finestra di consegna dei messaggi transazionali, con l&#39;elenco dei tipi di evento di acquisto e comando](assets/messagecenter_create_model_003.png)
 
@@ -113,7 +113,7 @@ Un indirizzo di seed consente di visualizzare un’anteprima del messaggio, invi
 
    ![Finestra di dialogo dell&#39;indirizzo di seed con i campi Etichetta, E-mail e Identificatore esterno compilata](assets/messagecenter_create_seed_2.png)
 
-1. Inserire i dati di prova. [Ulteriori informazioni sui dati di personalizzazione nella documentazione di Campaign Classic v7](https://experienceleague.adobe.com/it/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. Inserire i dati di prova. [Ulteriori informazioni sui dati di personalizzazione nella documentazione di Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Finestra di dialogo Indirizzo seed con dati di test nella sezione Contenuto, scritta come XML per il contesto dell&#39;evento](assets/messagecenter_create_custo_3.png)
 
@@ -152,7 +152,7 @@ Dopo aver creato uno o più indirizzi di seed e il corpo del messaggio, puoi vis
 
    ![Scheda Anteprima con il menu di personalizzazione Test aperto e un indirizzo di seed selezionato](assets/messagecenter_preview_1.png)
 
-1. Seleziona l’indirizzo seed creato in precedenza per visualizzare il messaggio personalizzato.
+1. Select l’indirizzo seed creato in precedenza per visualizzare il messaggio personalizzato.
 
    ![Finestra di dialogo per la selezione dell&#39;indirizzo di seed e anteprima del contenuto del messaggio personalizzato](assets/messagecenter_create_seed_7.png)
 
@@ -214,7 +214,7 @@ Publication lets you automatically create two message templates on the execution
 >Ogni volta che apporti modifiche a un modello, assicurati di pubblicarle nuovamente affinché risultino efficaci durante la consegna dei messaggi transazionali.
 
 1. Passare alla cartella **[!UICONTROL Message Center > Transactional message templates]** della struttura.
-1. Selezionare il modello da pubblicare<!--on your execution instances-->.
+1. Select il modello da pubblicare<!--on your execution instances-->.
 1. Fai clic su **[!UICONTROL Publish]**.
 
    ![Pubblicazione della finestra di dialogo del modello con il processo completato e il registro della pubblicazione dopo aver fatto clic su Pubblica](assets/messagecenter_publish_template.png)
@@ -246,7 +246,7 @@ Dopo la pubblicazione di un modello di messaggio <!--on the execution instances-
 Per annullare la pubblicazione di un modello di messaggio sulle transazioni, effettua le seguenti operazioni.
 
 1. Selezionare la cartella **[!UICONTROL Message Center > Transactional message templates]**.
-1. Seleziona il modello da annullare la pubblicazione.
+1. Select il modello da annullare la pubblicazione.
 1. Fai clic su **[!UICONTROL Unpublish]**.
 1. Fai clic su **[!UICONTROL Start]**.
 

@@ -5,10 +5,10 @@ user-guide-description: Documentazione di prodotto per Adobe Campaign v8 (consol
 title: Documentazione di Adobe Campaign v8
 description: Documentazione di Campaign v8
 breadcrumb-title: Documentazione di Campaign v8
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Documentazione di Adobe Campaign v8 (console) {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [Coupon personalizzati](send/personalized-coupons.md)
     + [Generare documenti PDF personalizzati](send/generating-personalized-pdf-documents.md)
     + [Personalizzare l’elenco delle emoticon](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[Istruzioni di pre-elaborazione](delivery/pre-processing-instructions.md)
+  + Utilizzare indirizzi seed {#using-seed-addresses}
+    + [Caso d’uso: selezionare gli indirizzi seed in base ai criteri](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Caso d’uso: configurare la sostituzione del campo](delivery/use-case-configuring-the-field-substitution.md)
+  + Test A/B {#a-b-testing}
+    + [Introduzione ai test A/B](delivery/get-started-a-b-testing.md)
+    + [Configurare il test A/B](delivery/configuring-a-b-testing.md)
+    + Caso d’uso {#use-case}
+      + [Informazioni su questo caso d’uso](delivery/a-b-testing-use-case.md)
+      + [Creare un flusso di lavoro di targeting](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Configurare i campioni di popolazione](delivery/a-b-testing-uc-population-samples.md)
+      + [Creare modelli di consegna](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Configurare le consegne](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Creare lo script](delivery/a-b-testing-uc-script.md)
+      + [Definire la consegna finale](delivery/a-b-testing-uc-final-delivery.md)
+      + [Avviare il flusso di lavoro](delivery/a-b-testing-uc-start-workflow.md)
+      + [Analizzare il risultato](delivery/a-b-testing-uc-analyzing.md)
   + Convalidare e inviare la consegna {#validate}
     + [Anteprima e bozze](send/preview-and-proof.md)
     + [Analisi della consegna](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [Raccogliere ed elaborare gli eventi](send/event-processing.md)
       + [Informazioni sulla descrizione dell’evento](send/event-description.md)
       + [Inviare e monitorare i messaggi](send/delivery-execution.md)
+  + Servizi e abbonamenti {#subscriptions-and-referrals}
+    + [Gestire gli abbonamenti](delivery/managing-subscriptions.md)
+    + [Marketing virale e social marketing](delivery/viral-and-social-marketing.md)
+  + Modulo di gestione dei contenuti {#content-management}
+    + [Informazioni sulla gestione dei contenuti](delivery/about-content-management.md)
+    + [Risorse e principi di gestione dei contenuti](delivery/content-manager-resources-and-principles.md)
+    + [Caso d’uso: creazione di gestione dei contenuti](delivery/use-case-creating-content-management.md)
+    + [Schemi di dati](delivery/data-schemas.md)
+    + [Moduli di input](delivery/input-forms.md)
+    + [Formattazione](delivery/formatting.md)
+    + [Modelli di pubblicazione](delivery/publication-templates.md)
+    + [Utilizzare un modello di contenuto](delivery/using-a-content-template.md)
+    + [Arricchire il contenuto](delivery/enriching-content.md)
+    + [Automatizzare tramite flussi di lavoro](delivery/automating-via-workflows.md)
 + Profili e pubblico {#audience}
   + [Guida introduttiva a profili e tipi di pubblico](audiences/gs-audiences.md)
   + [Utilizzare i tipi di pubblico](start/audiences.md)
@@ -385,7 +416,7 @@ ht-degree: 84%
       + [Controllo di un flusso di lavoro](dev/api/controlling-a-workflow.md)
       + [Attivazione di attività di segnale](dev/api/triggering-a-signal-activity.md)
 + Documentazione API {#api-documentation}
-  + [Documentazione API di Campaign >](https://experienceleague.adobe.com/it/docs/campaign/campaign-api/home)
+  + [Documentazione API di Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Risorse aggiuntive {#resources}
   + [Note tecniche di Campaign >](https://experienceleague.adobe.com/it/docs/campaign/technotes-ac/technotes-home)
   + [Documentazione sull’interfaccia utente di Campaign Web >](https://experienceleague.adobe.com/it/docs/campaign-web/v8/campaign-web-home)

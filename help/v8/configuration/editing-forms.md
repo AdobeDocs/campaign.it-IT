@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1068'
+source-wordcount: '1052'
 ht-degree: 3%
 ---
 # Modificare i moduli{#editing-forms}
@@ -76,7 +76,7 @@ Per visualizzare l&#39;anteprima di un modulo, fare clic sulla scheda **[!UICONT
 
 * Gestione dei contenuti
 
-  Utilizza questo tipo di modulo per la gestione dei contenuti. Vedi questo [caso d&#39;uso](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilizza questo tipo di modulo per la gestione dei contenuti. Vedi questo [caso d&#39;uso](../delivery/use-case-creating-content-management.md).
 
   ![](assets/d_ncs_content_form13.png)
 
@@ -183,7 +183,7 @@ Per creare un modulo, eseguire la procedura seguente:
 
       ![](assets/input-form-create-4.png)
 
-   1. Selezionare il campo e fare clic su **[!UICONTROL OK]**.
+   1. Select il campo e fare clic su **[!UICONTROL OK]**.
 
       ![](assets/input-form-create-5.png)
 
