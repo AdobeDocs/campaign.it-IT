@@ -36,7 +36,7 @@ ht-degree: 38%
 
 Dai un’occhiata ai più recenti miglioramenti apportati al prodotto e alla documentazione di Adobe Campaign v8 (console client). Per un elenco completo di funzionalità, miglioramenti e correzioni, consulta le [Note sulla versione](start/release-notes.md). Per essere sempre al corrente delle ultime modifiche apportate all documentazione, visita regolarmente la pagina degli [aggiornamenti della documentazione](start/documentation-updates.md).
 
-Per ulteriori informazioni sulle distribuzioni locali e ibride di Campaign Classic v7, consulta la [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
+Per ulteriori informazioni sulle distribuzioni locali e ibride di Campaign Classic v7, consulta la [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/it/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
 
 >[!BEGINTABS]
 
