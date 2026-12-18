@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '831'
+source-wordcount: '870'
 ht-degree: 1%
 ---
 # Offerte su un canale in uscita{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come inserire proposte di offerte in una consegna e-mail, visualizzarle in anteprima come il destinatario selezionato le riceverà ed eseguire una simulazione di offerte in modo da visualizzare un raggruppamento dettagliato delle proposte per offerta.
+
+>[!ENDSHADEBOX]
 
 ## Consegna delle offerte e-mail {#email-offer-delivery}
 

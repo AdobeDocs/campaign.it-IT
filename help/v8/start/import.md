@@ -132,9 +132,9 @@ Fai clic su **[!UICONTROL OK]** per salvare la formattazione, quindi fai clic su
 ![Schermata di mappatura campi con lo schema di destinazione del destinatario e le colonne di origine mappate ai campi di destinazione.](assets/s_ncs_user_import_wizard03_1.png)
 
 * Il campo **[!UICONTROL Destination schema]** consente di selezionare lo schema in cui verranno importati i dati. Queste informazioni sono obbligatorie. Fare clic sull&#39;icona **[!UICONTROL Select link]** per selezionare uno degli schemi esistenti. Fare clic su **[!UICONTROL Edit link]** per visualizzare il contenuto della tabella selezionata.
-* La tabella centrale mostra tutti i campi definiti nel file di origine. Selezionare i campi da importare per associare ad essi un file di destinazione. Questi campi possono essere mappati manualmente o automaticamente.
+* La tabella centrale mostra tutti i campi definiti nel file di origine. Select i campi da importare per associare loro un file di destinazione. Questi campi possono essere mappati manualmente o automaticamente.
 
-  Per mappare manualmente un campo, fare clic sulla casella di controllo per selezionare il campo di origine, quindi fare clic sulla seconda colonna per attivare la cella corrispondente al campo selezionato. Fare quindi clic sull&#39;icona **[!UICONTROL Edit expression]** per visualizzare tutti i campi della tabella corrente. Selezionare il campo di destinazione e fare clic su **[!UICONTROL OK]** per convalidare la mappatura.
+  Per mappare manualmente un campo, fare clic sulla casella di controllo per selezionare il campo di origine, quindi fare clic sulla seconda colonna per attivare la cella corrispondente al campo selezionato. Fare quindi clic sull&#39;icona **[!UICONTROL Edit expression]** per visualizzare tutti i campi della tabella corrente. Select il campo di destinazione e fare clic su **[!UICONTROL OK]** per convalidare la mappatura.
 
   Per associare automaticamente i campi di origine e di destinazione, fare clic sull&#39;icona **[!UICONTROL Guess the destination fields]** a destra dell&#39;elenco dei campi. Se necessario, i campi proposti possono essere modificati.
 
@@ -349,7 +349,7 @@ L’assistente per l’esportazione viene visualizzato dopo la creazione di un n
 
 Quando avvii l’assistente all’esportazione, devi innanzitutto selezionare un modello. Ad esempio, per configurare l’esportazione dei destinatari che si sono registrati di recente, effettua le seguenti operazioni:
 
-1. Selezionare la cartella **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**.
+1. Select la cartella **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**.
 1. Fai clic su **Nuovo**, quindi su **Esporta** per creare il modello di esportazione.
 
    ![Esporta schermata di selezione del modello con il nuovo modello di esportazione di testo, l&#39;etichetta, la descrizione, il tipo di esportazione semplice e la cartella.](assets/s_ncs_user_export_wizard01.png)
@@ -396,7 +396,7 @@ Selezionate un formato di output per il file di esportazione. È possibile utili
 
 ### Passaggio 4: selezione dei dati {#step-4---data-selection}
 
-Selezionare i campi da esportare. Per eseguire questa operazione:
+Select i campi da esportare. Per eseguire questa operazione:
 
 1. Fare doppio clic sui campi desiderati nell&#39;elenco **[!UICONTROL Available fields]** per aggiungerli alla sezione **[!UICONTROL Output columns]**.
 1. Utilizzare le frecce a destra dell&#39;elenco per definire l&#39;ordine dei campi nel file di output.
@@ -407,7 +407,7 @@ Selezionare i campi da esportare. Per eseguire questa operazione:
 
 ### Passaggio 5: ordinare le colonne {#step-5---sorting-columns}
 
-Selezionare l&#39;ordinamento delle colonne.
+Select l’ordinamento delle colonne.
 
 ![Ordinamento delle colonne di output con le opzioni di ordinamento Ordinamento e Ordinamento decrescente.](assets/s_ncs_user_export_wizard05.png)
 

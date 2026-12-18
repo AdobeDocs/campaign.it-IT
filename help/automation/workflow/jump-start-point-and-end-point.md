@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
-ht-degree: 11%
+source-wordcount: '187'
+ht-degree: 9%
 ---
 # Oggetti Jump (punto iniziale e punto finale){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come associare i salti del punto iniziale e del punto finale e identificarli per numero in modo da migliorare la leggibilità di un diagramma complesso, in particolare quello con transizioni incrociate.
+
+>[!ENDSHADEBOX]
 
 Gli oggetti grafici di tipo **[!UICONTROL Jump]** vengono utilizzati per migliorare la leggibilità di un diagramma complesso, in particolare quello con transizioni incrociate.
 
