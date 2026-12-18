@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '293'
 ht-degree: 5%
 ---
 # Usare un modello per moduli web{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come convertire un modulo esistente in un modello e creare un nuovo modello di modulo in modo da poterne riutilizzare la configurazione e creare nuovi moduli.
+
+>[!ENDSHADEBOX]
 
 I modelli di modulo sono configurazioni riutilizzabili che consentono di creare nuovi moduli. Per impostazione predefinita, i modelli di modulo vengono archiviati con i modelli di applicazione Web nel nodo **[!UICONTROL Resources > Templates > Web application templates]**.
 

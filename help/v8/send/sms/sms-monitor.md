@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # Monitorare e tenere traccia di un SMS
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere le schede Riepilogo, Consegna, Esclusioni, Tracciamento e Controllo del dashboard di consegna SMS e come comprendere gli errori SMS in modo da poter scoprire cosa accade dopo l&#39;invio della consegna.
+
+>[!ENDSHADEBOX]
 
 È importante monitorare la consegna di SMS per essere sicuri che le campagne di marketing siano efficienti.
 

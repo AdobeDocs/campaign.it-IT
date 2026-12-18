@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '616'
 ht-degree: 5%
 ---
 # Monitorare il recapito messaggi{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare gli strumenti di monitoraggio del recapito messaggi, come il rendering della casella in entrata, le statistiche di trasmissione e il test SpamAssassin, e come applicare le linee guida di monitoraggio in modo da poter tenere traccia della qualità dei dati e delle metriche di reputazione che possono influire sul recapito messaggi.
+
+>[!ENDSHADEBOX]
 
 Di seguito trovi i dettagli sui diversi strumenti di monitoraggio forniti da Adobe Campaign, nonché alcune linee guida aggiuntive sull’utilizzo delle funzioni offerte da Adobe Campaign per monitorare il recapito messaggi della piattaforma.
 
@@ -74,7 +80,7 @@ Utilizza [SpamAssassin](spamassassin.md) per testare il contenuto delle e-mail e
 
 >[!NOTE]
 >
->Il Pannello di controllo Campaign è disponibile per gli utenti di Campaign v8 Managed Cloud Services. Ulteriori informazioni su [Pannello di controllo Campaign](../config/self-service.md).
+>Il Pannello di controllo Campaign è disponibile per gli utenti di Managed Cloud Services di Campaign v8. Ulteriori informazioni su [Pannello di controllo Campaign](../config/self-service.md).
 
 Il [Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=it){target="_blank"} di Campaign fornisce funzionalità di monitoraggio per il recapito messaggi, tra cui la gestione dei sottodomini e dei certificati, il monitoraggio dei profili attivi e le metriche della velocità effettiva e della latenza di consegna.
 

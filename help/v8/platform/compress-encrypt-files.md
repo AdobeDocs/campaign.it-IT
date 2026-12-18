@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
+source-wordcount: '1281'
 ht-degree: 7%
 ---
 
 # Comprimere e crittografare i file {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come comprimere o crittografare i file prima dell&#39;esportazione e decomprimerli o decrittografarli prima dell&#39;importazione, in modo da poter esportare i dati in un server SFTP in un file crittografato e importare i dati crittografati in un sistema esterno.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di esportare file compressi o crittografati e di importare file compressi o crittografati. Al file viene applicata una post-elaborazione al momento dell’esportazione oppure una pre-elaborazione prima del caricamento.
 
@@ -53,8 +59,8 @@ Per comprimere, decomprimere, crittografare o decrittografare i file:
 
 1. Utilizza il [Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=it){target="_blank"} per gestire le chiavi GPG:
 
-   * Per **crittografare** i dati esportati, installa una coppia di chiavi GPG per l&#39;istanza. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=it#encrypting-data){target="_blank"}
-   * Per **decrittografare** dati importati, generare una coppia di chiavi pubblica/privata. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=it#decrypting-data){target="_blank"}
+   * Per **crittografare** i dati esportati, installa una coppia di chiavi GPG per l&#39;istanza. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html#encrypting-data){target="_blank"}
+   * Per **decrittografare** dati importati, generare una coppia di chiavi pubblica/privata. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html#decrypting-data){target="_blank"}
 
    >[!NOTE]
    >
@@ -71,7 +77,7 @@ Adobe Campaign consente di esportare file compressi o crittografati. Quando defi
 **Argomenti correlati:**
 
 * [Decomprimere o decrittografare un file prima dell’importazione](#unzipping-or-decrypting-a-file-before-processing)
-* [Attività di estrazione dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html?lang=it){target="_blank"}
+* [Attività di estrazione dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html){target="_blank"}
 
 ### Caso d’uso: crittografare ed esportare dati utilizzando una chiave installata sul Pannello di controllo Campaign {#use-case-gpg-encrypt}
 
@@ -81,7 +87,7 @@ In questo caso d’uso, creeremo un flusso di lavoro per crittografare ed esport
 
 I passaggi per eseguire questo caso d’uso sono i seguenti:
 
-1. Genera una coppia di chiavi GPG (pubblica/privata) utilizzando un’utility GPG, quindi installa la chiave pubblica sul Pannello di controllo Campaign. I passaggi dettagliati sono disponibili nella [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=it#encrypting-data).
+1. Genera una coppia di chiavi GPG (pubblica/privata) utilizzando un’utility GPG, quindi installa la chiave pubblica sul Pannello di controllo Campaign. I passaggi dettagliati sono disponibili nella [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html#encrypting-data).
 
 1. In Campaign, crea un flusso di lavoro per esportare i dati e crittografarli utilizzando la chiave privata installata tramite il Pannello di controllo Campaign. A tal fine, verrà creato un flusso di lavoro come segue:
 
@@ -92,9 +98,9 @@ I passaggi per eseguire questo caso d’uso sono i seguenti:
    * Attività **[!UICONTROL JavaScript code]**: crittografa i dati da estrarre.
    * Attività **[!UICONTROL File transfer]**: invia i dati a un&#39;origine esterna (in questo esempio, un server SFTP).
 
-1. Configurare l&#39;attività **[!UICONTROL Query]** in modo che esegua il targeting dei dati desiderati dal database. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=it){target="_blank"}.
+1. Configurare l&#39;attività **[!UICONTROL Query]** in modo che esegua il targeting dei dati desiderati dal database. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}.
 
-1. Apri l&#39;attività **[!UICONTROL Data extraction (file)]** e configurala in base alle tue esigenze. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html?lang=it){target="_blank"}.
+1. Apri l&#39;attività **[!UICONTROL Data extraction (file)]** e configurala in base alle tue esigenze. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html){target="_blank"}.
 
    ![](assets/gpg-data-extraction.png)
 
@@ -116,7 +122,7 @@ I passaggi per eseguire questo caso d’uso sono i seguenti:
 
    ![](assets/gpg-script.png)
 
-1. Apri l&#39;attività **[!UICONTROL File transfer]**, quindi specifica il server SFTP a cui inviare il file. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/event-activities/file-transfer.html?lang=it){target="_blank"}.
+1. Apri l&#39;attività **[!UICONTROL File transfer]**, quindi specifica il server SFTP a cui inviare il file. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/event-activities/file-transfer.html){target="_blank"}.
 
    ![](assets/gpg-file-transfer.png)
 
@@ -126,11 +132,11 @@ I passaggi per eseguire questo caso d’uso sono i seguenti:
 
 Questo video mostra come utilizzare una chiave GPG per crittografare i dati.
 
->[!VIDEO](https://video.tv.adobe.com/v/41162?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## Decomprimere o decrittografare un file prima dell’importazione {#unzipping-or-decrypting-a-file-before-processing}
 
-Adobe Campaign consente di importare file compressi o crittografati. Prima di poter essere letti in un&#39;attività [Caricamento dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=it){target="_blank"}), puoi definire una pre-elaborazione per decomprimere o decrittografare il file.
+Adobe Campaign consente di importare file compressi o crittografati. Prima di poter essere letti in un&#39;attività [Caricamento dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html){target="_blank"}), puoi definire una pre-elaborazione per decomprimere o decrittografare il file.
 
 >[!IMPORTANT]
 >
@@ -141,7 +147,7 @@ Puoi quindi utilizzare i comandi di pre-elaborazione desiderati nei flussi di la
 1. Aggiungi e configura un&#39;attività **[!UICONTROL File transfer]** nel flusso di lavoro.
 1. Aggiungi un&#39;attività **[!UICONTROL Data loading (file)]** e definisci il formato del file.
 1. Seleziona l’opzione **[!UICONTROL Pre-process the file]**.
-1. Selezionare il comando di pre-elaborazione da applicare.
+1. Select il comando di pre-elaborazione che desideri applicare.
 1. Aggiungi altre attività per gestire i dati provenienti dal file.
 1. Salva ed esegui il flusso di lavoro.
 
@@ -149,7 +155,7 @@ Un esempio è presentato nel caso d’uso seguente.
 
 **Argomenti correlati:**
 
-* [Attività caricamento dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=it){target="_blank"}.
+* [Attività caricamento dati (file)](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html){target="_blank"}.
 * [Comprimere o crittografare un file prima dell’esportazione](#zipping-or-encrypting-a-file)
 
 ### Caso d’uso: importare dati crittografati utilizzando una chiave generata dal Pannello di controllo Campaign {#use-case-gpg-decrypt}
@@ -160,7 +166,7 @@ In questo caso d’uso, creeremo un flusso di lavoro per importare dati che sono
 
 I passaggi per eseguire questo caso d’uso sono i seguenti:
 
-1. Utilizza il Pannello di controllo Campaign per generare una coppia di chiavi (pubblica/privata). I passaggi dettagliati sono disponibili nella [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=it#decrypting-data).
+1. Utilizza il Pannello di controllo Campaign per generare una coppia di chiavi (pubblica/privata). I passaggi dettagliati sono disponibili nella [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html#decrypting-data).
 
    * La chiave pubblica verrà condivisa con il sistema esterno, che la utilizzerà per crittografare i dati da inviare a Campaign.
    * Campaign utilizzerà la chiave privata per decrittografare i dati crittografati in arrivo.
@@ -180,10 +186,10 @@ I passaggi per eseguire questo caso d’uso sono i seguenti:
 
    ![](assets/gpg_key_transfer.png)
 
-   I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/event-activities/file-transfer.html?lang=it){target="_blank"}.
+   I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/event-activities/file-transfer.html){target="_blank"}.
 
 
-1. Apri l&#39;attività **[!UICONTROL Data loading (file)]**, quindi configurala in base alle tue esigenze. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=it){target="_blank"}.
+1. Apri l&#39;attività **[!UICONTROL Data loading (file)]**, quindi configurala in base alle tue esigenze. I concetti globali su come configurare l&#39;attività sono disponibili nella [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html){target="_blank"}.
 
    Aggiungi una fase di pre-elaborazione all’attività per decrittografare i dati in arrivo. A tale scopo, selezionare l&#39;opzione **[!UICONTROL Pre-process the file]**, quindi selezionare **[!UICONTROL Decrypt]** dall&#39;elenco a discesa **[!UICONTROL Command]**:
 
@@ -203,4 +209,4 @@ I passaggi per eseguire questo caso d’uso sono i seguenti:
 
 Questo video mostra come utilizzare una chiave GPG per decrittografare i dati.
 
->[!VIDEO](https://video.tv.adobe.com/v/41166?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

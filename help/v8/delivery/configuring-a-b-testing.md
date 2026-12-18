@@ -31,20 +31,26 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 3%
+source-wordcount: '302'
+ht-degree: 2%
 ---
 # Configurare il test A/B {#configuring-a-b-testing}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un flusso di lavoro con le attività Query e Split, l&#39;opzione Genera complemento e le versioni di consegna in modo da poter tenere traccia del comportamento dei sottoinsiemi nei registri di consegna.
+
+>[!ENDSHADEBOX]
+
 Questa sezione descrive come creare un flusso di lavoro per eseguire test A/B.
 
-1. Crea un nuovo flusso di lavoro, quindi configura un’attività Query per eseguire il targeting della popolazione desiderata. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=it){target="_blank"}.
+1. Crea un nuovo flusso di lavoro, quindi configura un’attività Query per eseguire il targeting della popolazione desiderata. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}.
 
-1. Aggiungi un’attività Split per suddividere la popolazione target in più sottoinsiemi. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=it){target="_blank"}.
+1. Aggiungi un’attività Split per suddividere la popolazione target in più sottoinsiemi. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html){target="_blank"}.
 
-1. Apri l’attività, quindi configura ogni sottoinsieme in base alle tue esigenze. Per ulteriori informazioni su come configurare un&#39;attività **[!UICONTROL Split]**, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"} (documentazione di Campaign v8).
+1. Apri l’attività, quindi configura ogni sottoinsieme in base alle tue esigenze. Per ulteriori informazioni su come configurare un&#39;attività **[!UICONTROL Split]**, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"} (documentazione di Campaign v8).
 
    In questo esempio, vogliamo testare 2 nuovi argomenti per una newsletter presentandoli a ciascuno di loro al 10% della popolazione target.
 

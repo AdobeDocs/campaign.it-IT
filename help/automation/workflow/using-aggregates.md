@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '721'
 ht-degree: 2%
 ---
 # Utilizzare gli aggregati{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come calcolare l&#39;ultima data di creazione nota con un aggregato, collegarlo a ogni destinatario e filtrare con un&#39;attività divisa in modo da identificare automaticamente gli ultimi destinatari aggiunti al database.
+
+>[!ENDSHADEBOX]
 
 Questo caso d’uso descrive come identificare automaticamente gli ultimi destinatari aggiunti al database.
 

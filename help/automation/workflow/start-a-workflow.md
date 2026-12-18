@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1214'
 ht-degree: 0%
 ---
 # Avviare, sospendere e interrompere un flusso di lavoro {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come avviare, mettere in pausa, arrestare e riavviare un flusso di lavoro dalla barra degli strumenti Azioni, seguire le best practice per l&#39;esecuzione del flusso di lavoro per migliorare la stabilità dell&#39;istanza e utilizzare il menu di scelta rapida.
+
+>[!ENDSHADEBOX]
 
 Un workflow viene sempre avviato manualmente. Quando viene avviato, può tuttavia rimanere inattivo a seconda delle informazioni specificate tramite una pianificazione (vedi [Pianificazione](scheduler.md)) o la pianificazione delle attività.
 

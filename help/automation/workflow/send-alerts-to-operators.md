@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '467'
-ht-degree: 2%
+source-wordcount: '508'
+ht-degree: 1%
 ---
 # Inviare avvisi personalizzati agli operatori{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come salvare il gruppo di query in una variabile di istanza, verificare il conteggio del gruppo e impostare l&#39;attività di avviso in modo da includere campi del gruppo di destinazione in un avviso inviato a un operatore.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo inviare un avviso a un operatore che conterrà il nome dei profili che hanno aperto una newsletter ma non hanno fatto clic sul collegamento in essa contenuto.
 

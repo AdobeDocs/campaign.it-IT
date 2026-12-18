@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 4%
+source-wordcount: '370'
+ht-degree: 3%
 ---
 # Test AB: creare lo script {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare e implementare uno script e adattarne i criteri di selezione in modo che la consegna con il tasso più alto di aperture venga recuperata e il relativo contenuto copiato nella consegna finale.
+
+>[!ENDSHADEBOX]
 
 La scelta del contenuto di consegna destinato al gruppo rimanente viene calcolata da uno script. Questo script recupera le informazioni relative alla consegna con il tasso più elevato di aperture e copia il contenuto nella consegna finale.
 

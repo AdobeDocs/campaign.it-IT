@@ -5,6 +5,7 @@ feature: Application Settings
 role: Admin, Developer
 level: Beginner
 exl-id: 9fa6fc42-45be-41db-9b4a-19b3b0c40dcd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2hwiutGxqcitRmeG9ceUMCW1rBGNomWMK8aM2ZDAJ-0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1077'
+source-wordcount: '1113'
 ht-degree: 0%
 ---
 # Impostazioni dell’interfaccia utente di Campaign {#ui-settings}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come gestire e personalizzare gli elenchi caricando altri record, aggiungendo e rimuovendo colonne, salvando una configurazione elenco e ordinando i dati in modo da poter visualizzare ulteriori informazioni o nascondere le colonne non utilizzate.
+
+>[!ENDSHADEBOX]
 
 ## Unità predefinite {#default-units}
 
@@ -167,7 +174,7 @@ Fai clic sull’intestazione della colonna per applicare un ordinamento crescent
 
 1. **[!UICONTROL Configure list]** di seguito e a destra dell&#39;elenco.
 1. Nella finestra di configurazione dell&#39;elenco fare clic sulla scheda **[!UICONTROL Sorting]**.
-1. Selezionare i campi da ordinare e la direzione di ordinamento (crescente o decrescente).
+1. Select i campi da ordinare e la direzione di ordinamento (crescente o decrescente).
 1. La priorità di ordinamento è definita dall&#39;ordine delle colonne di ordinamento. Per modificare la priorità, utilizzare le icone appropriate per modificare l&#39;ordine delle colonne.
 
    La priorità di ordinamento non influisce sulla visualizzazione delle colonne nell’elenco.

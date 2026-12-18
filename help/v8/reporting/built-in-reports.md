@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1357'
 ht-degree: 1%
 ---
 # Rapporti incorporati di Adobe Campaign {#ootb-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aprire i rapporti incorporati dalla home page di Campaign e dalla scheda Rapporti e come comprendere l&#39;aggiornamento dei dati e le percentuali di consegna delle e-mail, in modo da poter accedere rapidamente ai dati di consegna.
+
+>[!ENDSHADEBOX]
 
 Questa pagina fornisce l’elenco dei rapporti incorporati di Adobe Campaign, il loro contenuto e il loro contesto. Adobe Campaign fornisce una serie di rapporti incorporati, accessibili tramite Client Console o un browser Internet.
 

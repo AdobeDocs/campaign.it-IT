@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '178'
 ht-degree: 2%
 ---
 # Aggregato di aggiornamento{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare il cubo e l&#39;aggregato da aggiornare, configurare un aggiornamento completo o parziale e aggiungere un&#39;attività Scheduler per impostare la frequenza degli aggiornamenti dei calcoli.
+
+>[!ENDSHADEBOX]
 
 Gli aggregati definiti in [cubi](../../v8/reporting/gs-cubes.md) a scopo di reporting possono essere aggiornati con un&#39;attività specifica. È disponibile una scheda **[!UICONTROL Workflow]** durante la configurazione dell&#39;aggregazione.
 

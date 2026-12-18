@@ -39,16 +39,22 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
+source-wordcount: '611'
 ht-degree: 1%
 ---
 # Utilizzare gli schemi di dati in Campaign{#data-schemas}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come strutturare uno schema di gestione dei contenuti con tipi di dati, proprietà, elementi della raccolta e riferimenti agli elementi in modo da poter fattorizzare la definizione di un elemento e riutilizzarla su altri elementi con la stessa struttura.
+
+>[!ENDSHADEBOX]
+
 Di seguito sono riportati alcuni principi generali relativi all’utilizzo degli schemi di dati in Adobe Campaign.
 
-Per ulteriori informazioni sulla creazione e la configurazione di schemi di dati in Adobe Campaign, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} (documentazione di Campaign v8).
+Per ulteriori informazioni sulla creazione e la configurazione di schemi di dati in Adobe Campaign, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} (documentazione di Campaign v8).
 
 ## Struttura dello schema {#schema-structure}
 

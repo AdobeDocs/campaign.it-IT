@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '592'
 ht-degree: 2%
 ---
 # Creare un grafico{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un grafico, scegliere tra grafici a torta, curve e aree, istogrammi e tipi di funnel, nonché come calcolare le statistiche in modo da poter raccogliere e visualizzare i dati nel database in un grafico.
+
+>[!ENDSHADEBOX]
 
 I dati nel database possono anche essere raccolti e visualizzati in un grafico. Adobe Campaign fornisce una serie di rappresentazioni grafiche. La loro configurazione è descritta di seguito.
 
@@ -143,7 +147,7 @@ Questo tipo di grafico consente di tenere traccia del tasso di conversazione deg
 
 Puoi definire un’azione quando l’utente fa clic sul grafico. Aprire la finestra **[!UICONTROL Interaction events]** e selezionare l&#39;azione che si desidera eseguire.
 
-I possibili tipi di interazione e le relative configurazioni sono descritti in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (documentazione di Campaign v8).
+I possibili tipi di interazione e le relative configurazioni sono descritti in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (documentazione di Campaign v8).
 
 ![](assets/s_ncs_advuser_report_wizard_017.png)
 

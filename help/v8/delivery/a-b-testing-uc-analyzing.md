@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '144'
 ht-degree: 2%
 ---
 # Test AB: analizzare il risultato {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come controllare i destinatari a cui è destinata ogni consegna di test, vedere se è stata aperta e confrontarla con l&#39;altra consegna in modo da poter individuare quale contenuto viene utilizzato per la consegna finale.
+
+>[!ENDSHADEBOX]
 
 Una volta inviate le consegne di test, puoi verificare a quali destinatari sono state inviate e se sono state aperte o meno.
 

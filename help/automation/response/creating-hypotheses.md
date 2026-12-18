@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # Creare ipotesi{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare un&#39;ipotesi su una consegna, come fare riferimento a una consegna in una campagna in modo che venga avviata automaticamente una volta inviata la consegna e come creare un&#39;ipotesi su un&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 Esistono diverse possibilità per creare/collegare ipotesi a un’offerta o a una consegna di una campagna:
 
@@ -173,7 +177,7 @@ La query ereditata dal modello verrà quindi perfezionata per formulare un’ipo
 
    >[!NOTE]
    >
-   >Per ulteriori informazioni, consulta la [Documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=it#add-a-control-group){target="_blank"}.
+   >Per ulteriori informazioni, consulta la [Documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html#add-a-control-group){target="_blank"}.
 
 1. Apri **[!UICONTROL Direct mail delivery]** e fai clic sull&#39;icona **[!UICONTROL Delivery measurement]**, quindi fai clic su **[!UICONTROL Add]**.
 
@@ -195,7 +199,7 @@ La query ereditata dal modello verrà quindi perfezionata per formulare un’ipo
 
    ![Sezione Misurazione campagna, scheda Ipotesi di misurazione, elenco Ipotesi sugli acquisti per una consegna](assets/response_hypothesis_delivery_example_008.png)
 
-1. Avvia il flusso di lavoro di targeting ed esegui i controlli necessari fino al termine della campagna. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html?lang=it#start-a-delivery){target=_blank}.
+1. Avvia il flusso di lavoro di targeting ed esegui i controlli necessari fino al termine della campagna. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html#start-a-delivery){target=_blank}.
 
    ![Dashboard di Campaign con consegna direct mailing in corso e relativo stato, popolazione target e bozze](assets/response_hypothesis_delivery_example_009.png)
 

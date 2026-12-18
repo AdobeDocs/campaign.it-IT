@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2636'
+source-wordcount: '2662'
 ht-degree: 1%
 ---
 # Impostare e gestire il processo di approvazione {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come abilitare le approvazioni, selezionare i revisori e rivedere e approvare le consegne in modo da poter avvisare gli operatori quando è necessaria un&#39;azione.
+
+>[!ENDSHADEBOX]
 
 I metodi e le persone coinvolte nella creazione e nell’approvazione di campagne di marketing sono specifici per ogni organizzazione. Il processo di approvazione della campagna prevede il coordinamento di più parti interessate: esperti di marketing digitale, responsabili della consegna, responsabili del contenuto e proprietari esterni come partner o fornitori.
 

@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2783'
+source-wordcount: '2822'
 ht-degree: 4%
 ---
 # Best practice per i modelli di dati {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come decidere quali dati inviare ad Adobe Campaign, gestire identificatori e collegamenti e applicare le prestazioni e i consigli sulle tabelle di grandi dimensioni in modo da gettare solide basi durante la progettazione del modello dati di Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Questo documento illustra i consigli chiave durante la progettazione del modello dati di Adobe Campaign.
 

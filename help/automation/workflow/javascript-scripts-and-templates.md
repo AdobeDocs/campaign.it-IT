@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1377'
+source-wordcount: '1415'
 ht-degree: 2%
 ---
 # Script e modelli JavaScript{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare gli oggetti globali, l&#39;istanza, le variabili di attività ed eventi e lo script di inizializzazione nel flusso di lavoro di JavaScript in modo da poter calcolare i valori e scambiare dati tra diverse attività nel processo.
+
+>[!ENDSHADEBOX]
 
 Gli script consentono di calcolare i valori, scambiare dati tra diverse attività nel processo ed eseguire operazioni specifiche utilizzando chiamate SOAP.
 

@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 1%
+source-wordcount: '1172'
+ht-degree: 2%
 ---
 # Pubblicare, tracciare e utilizzare i dati raccolti{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare il dashboard dei sondaggi, tenere traccia delle risposte nei registri e nei report ed esportare le risposte in modo da poterle elaborare in un secondo momento e recuperare i dati raccolti in un flusso di lavoro di targeting.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -181,4 +187,4 @@ Modifica la casella di divisione per configurarla:
 
 ## Standardizzazione dei dati {#standardizing-data}
 
-È possibile impostare processi di standardizzazione in Adobe Campaign per i dati raccolti utilizzando gli alias. Ciò ti consente di standardizzare i dati memorizzati nel database: a questo scopo, definisci gli alias negli elenchi dettagliati che contengono le informazioni pertinenti. Scopri come **utilizzare le enumerazioni** nella [documentazione di Adobe Campaign v8 (console)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/config/settings/enumerations){target=_blank}.
+È possibile impostare processi di standardizzazione in Adobe Campaign per i dati raccolti utilizzando gli alias. Ciò ti consente di standardizzare i dati memorizzati nel database: a questo scopo, definisci gli alias negli elenchi dettagliati che contengono le informazioni pertinenti. Scopri come **utilizzare le enumerazioni** nella [documentazione di Adobe Campaign v8 (console)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/settings/enumerations){target=_blank}.

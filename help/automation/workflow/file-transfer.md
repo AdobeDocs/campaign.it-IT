@@ -28,15 +28,21 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '709'
+source-wordcount: '749'
 ht-degree: 0%
 ---
 # Trasferimento file{#file-transfer}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scaricare, caricare, verificare la presenza di file e elencarli con l&#39;attività di trasferimento dei file in modo da poter ricevere o inviare file su un server utilizzando Azure Blob Storage, S3, FTP o SFTP.
+
+>[!ENDSHADEBOX]
+
 L&#39;attività **Trasferimento file** consente di ricevere o inviare file, verificare la presenza di file o elencare file in un server. Il protocollo utilizzato è Azure Blob Storage, Amazon Simple Storage Service (S3), FTP o SFTP.
-Con la connessione S3, Azure Blob Storage o SFTP, puoi anche importare i dati dei segmenti in Adobe Campaign con Adobe Real-time Customer Data Platform. Per ulteriori informazioni, consulta questa [documentazione](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=it){target="_blank"}.
+Con la connessione S3, Azure Blob Storage o SFTP, puoi anche importare i dati dei segmenti in Adobe Campaign con Adobe Real-time Customer Data Platform. Per ulteriori informazioni, consulta questa [documentazione](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}.
 
 ## Proprietà {#properties}
 

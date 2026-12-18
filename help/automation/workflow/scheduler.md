@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 7%
+source-wordcount: '509'
+ht-degree: 6%
 ---
 # Modulo di pianificazione {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come applicare le best practice per la pianificazione, ad esempio limitare la frequenza per evitare un peggioramento delle prestazioni del sistema e una congestione del database, e configurare la frequenza di attivazione e il periodo di validità dell&#39;attività di pianificazione.
+
+>[!ENDSHADEBOX]
 
 L&#39;**Utilità di pianificazione** è un&#39;attività persistente che attiva la relativa transizione nei momenti specificati dalla pianificazione.
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 7%
+source-wordcount: '740'
+ht-degree: 6%
 ---
 # Progettazione e invio di e-mail
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna e-mail con dati personalizzati, un collegamento tracciato e una pagina mirror, quindi testarla e convalidarla in modo da poter inviare e-mail personalizzate alla popolazione target.
+
+>[!ENDSHADEBOX]
 
 Con Adobe Campaign, crea consegne e-mail per inviare e-mail personalizzate alla popolazione target. [Ulteriori informazioni](../send/send.md)
 
@@ -59,9 +65,9 @@ Nell’esempio seguente, scoprirai i passaggi per progettare una consegna e-mail
 
    ![Elenco delle consegne nella scheda Campagne con il nodo Consegne ed il pulsante Crea evidenziati](assets/delivery_step_1.png)
 
-1. **Seleziona il modello**
+1. **Select il modello**
 
-   Seleziona un modello di consegna, quindi assegna un nome alla consegna. Questo nome sarà visibile solo agli utenti della console Adobe Campaign e non ai destinatari, tuttavia questa intestazione verrà visualizzata nell’elenco delle consegne. Fai clic su **[!UICONTROL Continue]**.
+   Select un modello di consegna, quindi assegna un nome alla consegna. Questo nome sarà visibile solo agli utenti della console Adobe Campaign e non ai destinatari, tuttavia questa intestazione verrà visualizzata nell’elenco delle consegne. Fai clic su **[!UICONTROL Continue]**.
 
    ![Finestra di dialogo per la nuova consegna con il modello di consegna e-mail selezionato e un&#39;etichetta inserita, quindi Continua](assets/dce_delivery_model.png)
 
@@ -111,16 +117,16 @@ Nell’esempio seguente, scoprirai i passaggi per progettare una consegna e-mail
 
 La prima consegna e-mail è pronta. Ora devi definire il pubblico, convalidare la consegna e inviarla.
 
-Scopri come creare un flusso di lavoro per importare un contenuto e-mail in questo [caso d&#39;uso](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/load-delivery-content.html?lang=it){target="_blank"}.
+Scopri come creare un flusso di lavoro per importare un contenuto e-mail in questo [caso d&#39;uso](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/load-delivery-content.html){target="_blank"}.
 
 >[!MORELIKETHIS]
 >
 >* [Creare una consegna](../start/create-message.md)
 >* [Creare e utilizzare un modello di posta elettronica](create-templates.md)
->* [Seleziona il pubblico della tua e-mail](../audiences/gs-audiences.md)
+>* [Select il pubblico della tua e-mail](../audiences/gs-audiences.md)
 >* [Convalidare una consegna e inviare bozze](preview-and-proof.md)
 >* [Configura e invia la consegna](configure-and-send.md)
->* [Best practice per la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/delivery-best-practices.html?lang=it){target="_blank"}
+>* [Best practice per la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/delivery-best-practices.html){target="_blank"}
 
 ## Verifica e convalida le e-mail
 

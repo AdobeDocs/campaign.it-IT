@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 3%
+source-wordcount: '443'
+ht-degree: 2%
 ---
 # Query incrementale{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come pianificare una query incrementale e impostarne la cronologia in giorni in modo da poter selezionare periodicamente una destinazione in base a un criterio, escludendo le persone già sottoposte a targeting.
+
+>[!ENDSHADEBOX]
 
 Una query incrementale consente di selezionare periodicamente un target in base a un criterio, escludendo le persone già interessate da questo criterio.
 

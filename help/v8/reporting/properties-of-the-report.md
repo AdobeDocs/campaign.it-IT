@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
+source-wordcount: '496'
 ht-degree: 3%
 ---
 # Proprietà del rapporto{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come modificare le proprietà generali, controllare l&#39;accesso, tradurre il report e personalizzare il rendering di HTML e la pagina di errore in modo da poter configurare il report in base alle tue esigenze.
+
+>[!ENDSHADEBOX]
 
 Puoi personalizzare e configurare completamente il rapporto in base alle tue esigenze. A questo scopo, modificane le proprietà. Le proprietà dei report sono accessibili tramite il pulsante **[!UICONTROL Properties]** sopra il grafico della sequenza di attività.
 
@@ -57,7 +61,7 @@ Nella scheda **[!UICONTROL General]** delle proprietà del report, è possibile 
 
   ![](assets/s_ncs_advuser_report_properties_02.png)
 
-* Parametri del controllo di accesso **&#x200B;**. Queste impostazioni sono descritte di seguito.
+* Parametri del controllo di accesso ****. Queste impostazioni sono descritte di seguito.
 
 ## Controllare l’accesso al rapporto {#report-accessibility}
 
@@ -69,7 +73,7 @@ Le opzioni possibili sono:
 
 * **[!UICONTROL Anonymous access]**: questa opzione consente l&#39;accesso illimitato al report. Tuttavia, non è possibile alcuna manipolazione.
 
-  Le autorizzazioni dell’operatore tecnico &quot;webapp&quot; vengono utilizzate per visualizzare gli elementi del rapporto. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
+  Le autorizzazioni dell’operatore tecnico &quot;webapp&quot; vengono utilizzate per visualizzare gli elementi del rapporto. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
 
 * **[!UICONTROL Access control]**: questa opzione consente agli operatori Adobe Campaign di accedervi dopo l&#39;accesso.
 * **[!UICONTROL Specific account]**: questa opzione consente di eseguire il report con i diritti dell&#39;operatore selezionato nel campo **[!UICONTROL Operator]**.
@@ -86,7 +90,7 @@ La lingua di modifica è la lingua in cui si scrive. Quando aggiungi una lingua,
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulla localizzazione delle pagine web in Campaign, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentazione di Campaign v8).
+>Per ulteriori informazioni sulla localizzazione delle pagine web in Campaign, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentazione di Campaign v8).
 
 ## Personalizzare il rendering di HTML {#personalizing-html-rendering}
 

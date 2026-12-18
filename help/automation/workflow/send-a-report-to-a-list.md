@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '834'
 ht-degree: 2%
 ---
 # Inviare un rapporto a un elenco{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un elenco di destinatari, un modello di consegna e un flusso di lavoro in modo da poter generare mensilmente il report degli indicatori di tracciamento in formato PDF e inviarlo a un elenco di destinatari.
+
+>[!ENDSHADEBOX]
 
 Questo caso d&#39;uso descrive come generare un report **[!UICONTROL Tracking indicators]** predefinito mensile in formato PDF e come inviarlo a un elenco di destinatari.
 

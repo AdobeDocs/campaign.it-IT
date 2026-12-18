@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '733'
 ht-degree: 0%
 ---
 # Regole di presentazione{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare una regola di tipo di presentazione di offerta e applicarla in modo che un&#39;offerta rifiutata da un destinatario non venga più offerta a quel destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Creazione di una regola di presentazione {#creating-a-presentation-rule}
 
@@ -54,7 +58,7 @@ Stiamo per configurare la nostra regola in modo che il viaggio in Canada venga o
 
 1. Fare clic sul collegamento **[!UICONTROL Edit expression]** e scegliere il nodo **[!UICONTROL Category]** come espressione.
 
-   ![Finestra Query con la finestra di dialogo Seleziona un&#39;espressione aperta per scegliere il campo Categoria](assets/offer_typology_example_004.png)
+   ![Finestra di query con Select è stata aperta una finestra di dialogo di espressione per scegliere il campo Categoria](assets/offer_typology_example_004.png)
 
 1. Scegli la categoria corrispondente alla tua offerta di viaggio per il Canada e fai clic su **[!UICONTROL OK]** per chiudere la finestra della query.
 
@@ -72,11 +76,11 @@ Stiamo per configurare la nostra regola in modo che il viaggio in Canada venga o
 
    ![Scheda Presentazione offerte con il campo Quantità massima di proposte impostato su 1](assets/offer_typology_example_008.png)
 
-1. Selezionare il filtro **[!UICONTROL Offers for the same category]** per escludere tutte le offerte dalla categoria **Canada**.
+1. Select il filtro **[!UICONTROL Offers for the same category]** per escludere tutte le offerte dalla categoria **Canada**.
 
    ![Elenco a discesa delle offerte nelle proposte da contare con offerte selezionate per la stessa categoria](assets/offer_typology_example_020.png)
 
-1. Selezionare il filtro **[!UICONTROL Rejected propositions]** per tenere conto solo delle proposte rifiutate dal destinatario.
+1. Select il filtro **[!UICONTROL Rejected propositions]** per tenere conto solo delle proposte rifiutate dal destinatario.
 
    ![Elenco a discesa dello stato della proposta in Proposte da contare con proposte rifiutate selezionate](assets/offer_typology_example_021.png)
 
@@ -107,13 +111,13 @@ Desideriamo inviare una proposta di prima offerta appartenente alla categoria Ca
    ![Scheda proposte destinatario, scheda secondaria Anteprima, elenco delle offerte idonee per la categoria Americhe](assets/offer_typology_example_015.png)
 
 1. Inizia creando una consegna e-mail che eseguirà il targeting dei **destinatari frequenti** con le offerte.
-1. Seleziona i parametri di richiamo del motore di offerta.
+1. Select i parametri di richiamo del motore di offerta.
 
    Nel nostro esempio, viene scelta la categoria **Viaggi in America**, che contiene le sottocategorie **Canada** e **Stati Uniti**.
 
    ![Finestra di dialogo per la gestione delle offerte di una consegna e-mail con la categoria delle Americhe e 2 proposte per messaggio](assets/offer_typology_example_016.png)
 
-1. Inserisci le offerte nel corpo del messaggio e invia la consegna. Per ulteriori informazioni, consulta [Informazioni sui canali in uscita](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"} (documentazione di Campaign v8).
+1. Inserisci le offerte nel corpo del messaggio e invia la consegna. Per ulteriori informazioni, consulta [Informazioni sui canali in uscita](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"} (documentazione di Campaign v8).
 
    Il destinatario ha ricevuto l’offerta per la quale è idoneo.
 

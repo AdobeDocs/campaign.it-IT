@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # Passaggio al nuovo connettore SMS v2
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri perché passare al nuovo connettore SMS v2 in modo da poter beneficiare di una latenza inferiore, una velocità effettiva maggiore e un processo SMS che semplifica la risoluzione dei problemi, e come richiedere la migrazione da Adobe con Managed Cloud Services.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8 introduce un nuovo **connettore di elaborazione SMS dedicato** (v2), che offre prestazioni e affidabilità migliorate rispetto al connettore SMS basato su MTA legacy.
 

@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
+source-wordcount: '1864'
 ht-degree: 1%
 ---
 # Modelli di ipotesi{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un modello di ipotesi e impostarne le impostazioni di esecuzione, le transazioni e l&#39;ambito in modo da poter definire il contesto per la misurazione delle reazioni, sia per una consegna che per un&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 ## Creare un modello di ipotesi {#creating-a-hypothesis-model}
 
@@ -53,7 +57,7 @@ Per creare un modello di ipotesi, effettua le seguenti operazioni:
 1. Specifica se il modello è destinato a ipotesi su offerte o consegne tramite **[!UICONTROL Hypothesis type]**.
 1. Per i modelli di tipo **[!UICONTROL Delivery]**, specificare se le misurazioni devono essere eseguite con o senza un gruppo di controllo. [Ulteriori informazioni](#properties-of-a-hypothesis-template)
 1. Per i modelli di tipo **[!UICONTROL Delivery]**, è possibile scegliere un canale specifico o decidere di applicare il modello a tutti i canali disponibili in Adobe Campaign utilizzando l&#39;elenco a discesa **[!UICONTROL Channel]**. [Ulteriori informazioni](#properties-of-a-hypothesis-template)
-1. Selezionare **[!UICONTROL Execution folder]** in cui si desidera creare ed eseguire automaticamente le ipotesi create da questo modello.
+1. Select **[!UICONTROL Execution folder]** in cui si desidera creare ed eseguire automaticamente le ipotesi create da questo modello.
 1. Scegli le impostazioni di esecuzione. [Ulteriori informazioni](#hypothesis-template-execution-settings)
 1. Specifica il periodo di calcolo dell’ipotesi. [Ulteriori informazioni](#hypothesis-template-execution-settings)
 
@@ -84,7 +88,7 @@ La scheda **[!UICONTROL General]** del modello consente di specificare le opzion
   >
   >Se il modello è configurato per tenere conto di un gruppo di controllo, ma non è definito alcun gruppo nella consegna che le ipotesi riguardano, i risultati saranno basati solo sui destinatari target.
 
-  Per ulteriori informazioni sulla definizione e la configurazione di un gruppo di controllo, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=it#add-a-control-group){target=_blank}.
+  Per ulteriori informazioni sulla definizione e la configurazione di un gruppo di controllo, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html#add-a-control-group){target=_blank}.
 
 * **[!UICONTROL Channel]**: è possibile scegliere un canale specifico o rendere disponibile il modello di ipotesi per tutti i canali nella console Adobe Campaign selezionando **[!UICONTROL All channels]** nell&#39;elenco a discesa. Se configuri il modello per un canale specifico, questo ti consente di filtrare automaticamente le consegne per canale durante la creazione dell’ipotesi. [Ulteriori informazioni](creating-hypotheses.md)
 
@@ -134,7 +138,7 @@ La scheda **[!UICONTROL General]** del modello consente inoltre di specificare i
 
 ### Transazioni {#transactions}
 
-Questa scheda contiene i vari campi e tabelle che consentono di salvare la cronologia delle reazioni dei destinatari in termini di transazioni. Per ulteriori informazioni sulle tabelle dedicate alla gestione delle risposte, consulta questa [sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+Questa scheda contiene i vari campi e tabelle che consentono di salvare la cronologia delle reazioni dei destinatari in termini di transazioni. Per ulteriori informazioni sulle tabelle dedicate alla gestione delle risposte, consulta questa [sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
 * **[!UICONTROL Schema (reaction log storage)]**: selezionare la tabella di reazione del destinatario. La tabella predefinita in Adobe Campaign è **NmsRemaMatchRcp**.
 * **[!UICONTROL Transaction schema]**: scegliere la tabella che le ipotesi riguarderanno, ovvero la transazione o la tabella acquisti.

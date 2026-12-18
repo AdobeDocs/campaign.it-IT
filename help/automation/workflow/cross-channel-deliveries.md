@@ -23,16 +23,22 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
+source-wordcount: '378'
 ht-degree: 2%
 ---
 # Consegne cross-channel{#cross-channel-deliveries}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un flusso di lavoro per una campagna che esegue il targeting dei destinatari con un&#39;attività Query, li divide con un&#39;attività Split e seleziona le consegne, con un&#39;attività Wait in modo che i destinatari non ricevano troppe consegne contemporaneamente.
+
+>[!ENDSHADEBOX]
+
 Le consegne cross-channel sono disponibili nella scheda **[!UICONTROL Deliveries]** delle attività del [flusso di lavoro della campagna](campaign-workflows.md).
 
-Seleziona il modello su cui desideri basare la consegna e definirne il contenuto.
+Select il modello su cui desideri basare la consegna e definirne il contenuto.
 
 Puoi specificare un target per la consegna a monte del flusso di lavoro utilizzando le diverse attività di targeting.
 
@@ -62,10 +68,10 @@ Nell’esempio seguente, scopri come creare un flusso di lavoro per inviare un�
 1. Aggiungere e configurare un&#39;attività **[!UICONTROL Wait]** in modo che i destinatari non ricevano troppe consegne contemporaneamente.
 1. Aggiungi un&#39;attività **[!UICONTROL Split]** per dividere gli abbonati di un&#39;app mobile iOS o Android.
 
-   Selezionare un servizio per ciascun sistema operativo.
+   Select un servizio per ciascuno dei sistemi operativi.
 
    ![Finestra di dialogo per query con le applicazioni in abbonamento come dimensione di targeting e i sottoscrittori di un&#39;app mobile Android selezionata.](assets/cross_channel_delivery_4.png)
 
-1. Seleziona e configura la consegna di un’app mobile per ciascuno dei sistemi operativi.
+1. Select e configurare la distribuzione di un’app mobile per ciascuno dei sistemi operativi.
 
    ![Flusso di lavoro con consegne e-mail e SMS che si uniscono a un&#39;attività Attendi, quindi una suddivisione per inviare le consegne iOS e Android push.](assets/cross_channel_delivery_5.png)

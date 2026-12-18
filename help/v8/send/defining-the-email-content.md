@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
+source-wordcount: '2529'
 ht-degree: 1%
 ---
 # Definire il contenuto dell’e-mail {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come definire il contenuto del mittente, dell&#39;oggetto e del messaggio, inserire emoticon e immagini e aggiungere un codice a barre personalizzato, quindi controlla il contenuto nella scheda Anteprima per evitare errori.
+
+>[!ENDSHADEBOX]
 
 ## Mittente {#sender}
 
@@ -179,7 +185,7 @@ Le consegne e-mail in formato HTML possono contenere immagini. Dall&#39;assisten
 
 Per evitare problemi di prestazioni, le immagini incluse nelle e-mail non possono superare i 100 KB. Questo limite, impostato per impostazione predefinita, può essere modificato dall&#39;opzione `NmsDelivery_MaxDownloadedImageSize`. Tuttavia, Adobe consiglia vivamente di evitare le immagini di grandi dimensioni nelle consegne e-mail.
 
-Ulteriori informazioni sull&#39;elenco delle opzioni di Campaign sono disponibili nella [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=it#delivery).
+Ulteriori informazioni sull&#39;elenco delle opzioni di Campaign sono disponibili nella [documentazione di Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery).
 
 ### Tipi di immagini {#img-types}
 

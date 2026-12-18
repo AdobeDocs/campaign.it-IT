@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
+source-wordcount: '3171'
 ht-degree: 0%
 ---
 # Aggiungere campi a un modulo web{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come aggiungere campi di input, elenchi a discesa, caselle di controllo, pulsanti di scelta, griglie e didascalie a un modulo Web in modo da consentire agli utenti di immettere informazioni e selezionare opzioni.
+
+>[!ENDSHADEBOX]
 
 In un modulo Web, i campi consentono agli utenti di immettere informazioni e selezionare opzioni. I moduli web possono offrire campi di input, campi di selezione e contenuto statico e avanzato (captcha, abbonamenti, ecc.).
 

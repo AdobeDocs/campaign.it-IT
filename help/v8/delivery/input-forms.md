@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
+source-wordcount: '935'
 ht-degree: 3%
 ---
 # Moduli di input{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come strutturare un modulo di input in modo da ottenere un controllo di modifica che si adatta automaticamente al tipo di dati corrispondente e utilizza l&#39;etichetta definita nello schema, quindi formattarlo e utilizzare controlli e contenitori di tipo elenco.
+
+>[!ENDSHADEBOX]
 
 Di seguito sono riportati alcuni principi generali relativi all’utilizzo dei moduli di input in Adobe Campaign.
 
@@ -105,7 +111,7 @@ Per impostazione predefinita, ogni campo viene visualizzato su una riga e occupa
 
 La disposizione dei controlli l&#39;uno rispetto all&#39;altro è simile alla disposizione utilizzata nelle tabelle di HTML, con la possibilità di dividere un controllo in più colonne, di elementi interlacciati o di specificare l&#39;occupazione dello spazio disponibile. Tenete presente, tuttavia, che la formattazione autorizza solo la distribuzione delle proporzioni; non potete specificare dimensioni fisse per un oggetto.
 
-Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"} (documentazione di Campaign v8).
+Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"} (documentazione di Campaign v8).
 
 ## Controlli del tipo di elenco {#list-type-controls}
 
@@ -214,7 +220,7 @@ Utilizzare i pulsanti della barra degli strumenti per aggiungere o eliminare ele
 
 I contenitori consentono di raggruppare un insieme di controlli. Esistono tramite l&#39;elemento **`<container>`**. Sono già stati utilizzati per formattare i controlli in diverse colonne e per il controllo dell&#39;elenco di schede.
 
-Per ulteriori informazioni sui contenitori e su come utilizzarli nei moduli di input, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"} (documentazione di Campaign v8).
+Per ulteriori informazioni sui contenitori e su come utilizzarli nei moduli di input, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"} (documentazione di Campaign v8).
 
 ## Modifica dei moduli {#editing-forms}
 

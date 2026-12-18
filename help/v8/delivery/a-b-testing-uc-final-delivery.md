@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '110'
-ht-degree: 5%
+source-wordcount: '144'
+ht-degree: 4%
 ---
 # Test AB: definire la consegna finale {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come collegare l&#39;attività Codice JavaScript all&#39;attività Consegna rimanente e terminare il flusso di lavoro con essa in modo da poter approvare la consegna preparata e avviare l&#39;invio.
+
+>[!ENDSHADEBOX]
 
 Una volta creato lo script per selezionare il vincitore del test A/B, puoi definire i parametri della consegna finale.
 

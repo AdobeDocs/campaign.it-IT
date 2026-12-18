@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 10%
+source-wordcount: '785'
+ht-degree: 9%
 ---
 # Utilizzare la funzionalità di unione dell’attività Deduplicazione {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come attivare la funzionalità di unione, configurare le regole per i campi da unire e rivedere il record unito in modo da poter definire un gruppo di campi da unire in un singolo record di dati risultante.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni su questo caso d’uso {#about-this-use-case}
 

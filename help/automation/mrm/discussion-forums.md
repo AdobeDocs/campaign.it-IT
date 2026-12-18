@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '601'
 ht-degree: 0%
 ---
 # Forum di discussione{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere e pubblicare su un forum, abbonarti in modo da poter ricevere un&#39;e-mail di notifica ogni volta che viene pubblicato un messaggio e risolvere eventuali problemi di consegna delle notifiche.
+
+>[!ENDSHADEBOX]
 
 Gli operatori Adobe Campaign possono utilizzare i forum di discussione per condividere informazioni. Ognuno dei seguenti elementi ha un proprio forum: piani, programmi, campagne, risorse di marketing, simulazioni, stock. Ogni operatore ha anche un forum personale. Tutte le discussioni sono pubbliche, anche sui forum personali.
 

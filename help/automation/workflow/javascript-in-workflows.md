@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1817'
 ht-degree: 7%
 ---
 # Esempi di codice JavaScript nei flussi di lavoro{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scrivere nel database, eseguire query sul database e attivare un flusso di lavoro con il codice JavaScript e l&#39;estensione E4X in modo da poter combinare le chiamate JavaScript e le primitive XML nello stesso script.
+
+>[!ENDSHADEBOX]
 
 Questi esempi mostrano come utilizzare il codice JavaScript in un flusso di lavoro:
 
@@ -71,7 +77,7 @@ Per scrivere nel database, è possibile utilizzare il metodo statico `Write` nel
    1. Chiama il metodo `Write` nello schema `xtk:session`.
 
       >[!IMPORTANT]
-      > Se utilizzi Adobe Campaign v8, ti consigliamo di utilizzare il meccanismo di gestione temporanea con le API **Ingestion** e **Data update/delete** per il metodo `Write` in una tabella Snowflake. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}.
+      > Se utilizzi Adobe Campaign v8, ti consigliamo di utilizzare il meccanismo di gestione temporanea con le API **Ingestion** e **Data update/delete** per il metodo `Write` in una tabella Snowflake. [Ulteriori informazioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}.
 
    1. Passa il codice XML come argomento per la richiesta di scrittura.
 
@@ -581,7 +587,7 @@ for each (var w in res.recipient)
 * Operazione `delete`
 
 >[!IMPORTANT]
-> Se utilizzi Adobe Campaign v8, ti consigliamo di utilizzare il meccanismo di gestione temporanea con le API **Ingestion** e **Data update/delete** per il metodo `Write` in una tabella Snowflake. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}.
+> Se utilizzi Adobe Campaign v8, ti consigliamo di utilizzare il meccanismo di gestione temporanea con le API **Ingestion** e **Data update/delete** per il metodo `Write` in una tabella Snowflake. [Ulteriori informazioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}.
 
 #### Esempio 1: inserire o aggiornare un record
 

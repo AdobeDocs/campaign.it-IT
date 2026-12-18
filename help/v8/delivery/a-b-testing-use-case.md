@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '258'
+source-wordcount: '300'
 ht-degree: 4%
 ---
 # Test AB: test A/B per questo caso d’uso {#ab-testing-use-case}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come confrontare due contenuti di consegna e-mail con un flusso di lavoro di targeting e un periodo di attesa di 5 giorni, in modo da poter inviare il contenuto con il punteggio più alto alla popolazione che non è stata utilizzata come gruppo di test.
+
+>[!ENDSHADEBOX]
 
 In questo caso d’uso, confronteremo due contenuti di consegna e-mail tramite un flusso di lavoro di targeting. Il messaggio e il testo sono identici in entrambe le consegne: cambia solo il layout.
 

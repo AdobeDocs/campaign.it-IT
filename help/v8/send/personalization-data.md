@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '664'
 ht-degree: 0%
 ---
 # Origini dati di Personalization{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare i dati di personalizzazione del database di Campaign, di un file esterno e di un&#39;origine FDA e come ottimizzare la personalizzazione in modo da migliorare le prestazioni dell&#39;analisi della consegna durante l&#39;elaborazione di grandi volumi di dati.
+
+>[!ENDSHADEBOX]
 
 I dati di Personalization possono essere recuperati da vari tipi di origini: origine dati del database di Campaign, origine dati di file esterno o origine dati del database esterno.
 

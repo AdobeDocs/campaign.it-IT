@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 3%
+source-wordcount: '165'
+ht-degree: 2%
 ---
 # Flussi di lavoro della campagna {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare flussi di lavoro dalla scheda Targeting e flussi di lavoro di una campagna e come trovarli nel nodo Flussi di lavoro di Campaign in modo da poter creare e configurare le consegne per tutti i canali disponibili.
+
+>[!ENDSHADEBOX]
 
 Per ogni campagna è possibile creare flussi di lavoro da eseguire dalla scheda **[!UICONTROL Targeting and workflows]**. Questi flussi di lavoro sono specifici per la campagna.
 

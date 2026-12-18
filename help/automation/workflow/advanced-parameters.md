@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '566'
 ht-degree: 4%
 ---
 # Parametri avanzati{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare la scheda Avanzate per controllare l&#39;esecuzione, impostare un avviso per i casi in cui l&#39;attività richiede troppo tempo senza influire sull&#39;operazione del flusso di lavoro e definire l&#39;azione da eseguire quando l&#39;attività presenta errori.
+
+>[!ENDSHADEBOX]
 
 La schermata delle proprietà di un&#39;attività include una scheda **[!UICONTROL Advanced]** che consente di definire un comportamento in caso di errori, il periodo di esecuzione dell&#39;attività e di immettere uno script di inizializzazione. Questa scheda è disponibile in due versioni:
 

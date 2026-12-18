@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '694'
 ht-degree: 0%
 ---
 # Arricchimento del contenuto{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare gli aggregatori per aggiungere query generiche, collegare contenuti o tabelle esterne e arricchire i collegamenti con uno script di JavaScript, in modo da arricchire il contenuto con dati esterni.
+
+>[!ENDSHADEBOX]
 
 Gli aggregatori consentono di arricchire il contenuto con dati esterni. Questi dati provengono da query generiche o tabelle collegate.
 

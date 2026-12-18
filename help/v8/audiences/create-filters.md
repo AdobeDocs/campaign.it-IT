@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
+source-wordcount: '2431'
 ht-degree: 0%
 ---
 # Utilizzare i filtri{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare filtri predefiniti, filtri rapidi e filtri avanzati per accedere rapidamente a un sottoinsieme definito, creare filtri personalizzati su campi specifici e salvare e condividere filtri avanzati con altri utenti di Campaign.
+
+>[!ENDSHADEBOX]
 
 Il filtro dei dati consiste nel restringere un set di dati solo ai record che corrispondono a criteri specifici. Questo sottoinsieme può quindi essere utilizzato per azioni mirate (come aggiornamenti o creazione di tipi di pubblico) o per l’analisi.
 
@@ -121,7 +127,7 @@ Ad esempio, per i profili, sono disponibili i seguenti filtri incorporati:
 >
 >Per tutti gli altri elenchi di dati, i filtri predefiniti sono memorizzati nel nodo **[!UICONTROL Administration > Configuration > Predefined filters]**.
 
-Seleziona un filtro per visualizzarne la definizione.
+Select un filtro per visualizzarne la definizione.
 
 ![Nodo filtri predefinito in Esplora risorse con il filtro Aperto selezionato e le relative condizioni di filtro visualizzate](assets/predefined-filter-list.png)
 
@@ -256,7 +262,7 @@ Per tutti gli altri tipi di dati, configurare il filtro predefinito tramite il n
 
 Applica i seguenti passaggi:
 
-1. Seleziona il filtro da utilizzare per impostazione predefinita.
+1. Select il filtro che desideri utilizzare per impostazione predefinita.
 1. Fare clic sulla scheda **[!UICONTROL Parameters]** e selezionare **[!UICONTROL Default filter for the associated document type]**.
 
    ![Scheda Parametri di un filtro predefinito con filtro predefinito per il tipo di documento associato selezionato](assets/change-default-filter.png)
@@ -287,7 +293,7 @@ Per creare un **filtro rapido**, eseguire la procedura seguente:
 
    ![Elenco destinatari con un filtro Lingua uguale a Inglese aggiunto sopra l&#39;elenco](assets/quick-filter-above-list.png)
 
-1. Seleziona le opzioni del filtro.
+1. Select le opzioni del filtro.
 1. Se necessario, utilizza l’icona grigia sul lato destro di un filtro per rimuoverlo.
 1. Puoi combinare i filtri per perfezionare il filtro.
 
@@ -300,7 +306,7 @@ Se devi filtrare in base a un campo non disponibile nel modulo ma incluso nelle 
 
    ![Elenco destinatari con l&#39;icona Configura elenco nella parte inferiore destra dell&#39;elenco](assets/configure-list.png)
 
-1. Selezionare la colonna da visualizzare, ad esempio l&#39;età dei destinatari, e fare clic su **Ok**.
+1. Select la colonna da visualizzare, ad esempio l&#39;età dei destinatari, quindi fare clic su **Ok**.
 
    ![Finestra di dialogo per la configurazione dell&#39;elenco con il campo Age aggiunto alle colonne Output](assets/add-age-column.png)
 
@@ -330,12 +336,12 @@ Definisci le condizioni di filtro. Nell’esempio seguente, filtrerai in base ai
 
    ![Finestra di dialogo Filtro avanzato con icona Modifica espressione nella colonna Espressione](assets/edit-exp.png)
 
-1. Seleziona il campo su cui filtrare.
-1. Seleziona l’operatore da applicare dall’elenco a discesa.
+1. Select il campo su cui filtrare.
+1. Select operatore da applicare dall’elenco a discesa.
 
    ![Finestra di dialogo Filtro avanzato con l&#39;espressione Account # e il menu a discesa Operatore aperto](assets/select-operator.png)
 
-1. Selezionare un valore previsto dalla colonna **[!UICONTROL Value]**. Puoi combinare diversi filtri per perfezionare la query. Per aggiungere una condizione di filtro, fare clic su **[!UICONTROL Add]**.
+1. Select: previsto valore dalla colonna **[!UICONTROL Value]**. Puoi combinare diversi filtri per perfezionare la query. Per aggiungere una condizione di filtro, fare clic su **[!UICONTROL Add]**.
 
    ![La finestra di dialogo del filtro avanzato con N. account inizia con NL e viene aggiunta una nuova riga E](assets/add-an-exp.png)
 
@@ -407,9 +413,9 @@ Per eseguire funzionalità di filtro avanzate, utilizza le funzioni per definire
 
 Scopri come creare query avanzate in questi esempi end-to-end:
 
-* Scopri come eseguire il targeting sugli attributi dei destinatari semplici in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=it){target="_blank"}.
-* Scopri come filtrare i destinatari non contattati negli ultimi 7 giorni in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/query-many-to-many-relationship.html?lang=it){target="_blank"}.
-* Scopri come recuperare l&#39;elenco degli operatori che possono essere filtrati dagli account attivi in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=it){target="_blank"}.
+* Scopri come eseguire il targeting sugli attributi dei destinatari semplici in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}.
+* Scopri come filtrare i destinatari non contattati negli ultimi 7 giorni in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/query-many-to-many-relationship.html){target="_blank"}.
+* Scopri come recuperare l&#39;elenco degli operatori che possono essere filtrati dagli account attivi in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}.
 * Scopri come creare un pubblico di e-mail di compleanno in [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/send-a-birthday-email.html?lang=it){target="_blank"}.
 
 

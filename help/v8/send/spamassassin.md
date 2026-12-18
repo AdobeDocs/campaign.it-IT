@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '315'
+source-wordcount: '354'
 ht-degree: 2%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare un destinatario nella scheda Anteprima e leggere la sezione Punti/Regola/Descrizione per valutare le e-mail e vedere se un messaggio corre il rischio di essere considerato come spam.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign può essere configurato per funzionare con [SpamAssassin](https://spamassassin.apache.org){target="_blank"}, un servizio di terze parti utilizzato per il filtro della posta indesiderata. Ciò ti consente di valutare le e-mail per determinare se un messaggio corre il rischio di essere considerato come spam dagli strumenti anti-spam utilizzati al momento della ricezione.
 
@@ -50,7 +56,7 @@ Per ulteriori informazioni sulla creazione e la progettazione di una consegna, c
 
 
 1. Vai alla scheda **[!UICONTROL Preview]**.
-1. Seleziona un destinatario per visualizzare l’anteprima della consegna.
+1. Select è un destinatario per visualizzare in anteprima la consegna.
 
    ![Scheda Anteprima consegna con l&#39;elenco dei destinatari aperto per scegliere un destinatario per il controllo anti-spam](assets/s_tn_del_preview_spamassassin_recipient.png)
 

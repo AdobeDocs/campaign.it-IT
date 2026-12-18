@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '563'
+source-wordcount: '600'
 ht-degree: 2%
 ---
 # Pubblicare il pacchetto della campagna{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come assegnare un revisore, aggiungere altri revisori, impostare la timeline di approvazione con i promemoria e approvare tramite la console client in modo da poter pubblicare le campagne che desideri offrire alle entità locali.
+
+>[!ENDSHADEBOX]
 
 Gli operatori di entità centrali pubblicano le campagne che desiderano offrire alle entità locali in **[!UICONTROL list of campaign packages]**.
 

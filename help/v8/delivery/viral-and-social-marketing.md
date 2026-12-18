@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 2%
+source-wordcount: '621'
+ht-degree: 1%
 ---
 # Marketing virale e social marketing{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere collegamenti di condivisione social network, impostare l&#39;inoltro di un messaggio a un amico e tenere traccia della condivisione social network in modo da consentire ai destinatari della consegna o ai visitatori del sito Web di condividere informazioni con la propria rete.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di impostare strumenti per incoraggiare il marketing virale.
 
@@ -108,7 +114,7 @@ Applica le seguenti fasi:
    >
    >Questa configurazione può essere adattata. A tale scopo, è necessario modificare l&#39;applicazione Web **Destinatario sottoscrizione** memorizzata nel nodo **[!UICONTROL Resources > Online > Web applications]**.
    >
-   >Per ulteriori informazioni sulle applicazioni Web, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (documentazione di Campaign v8).
+   >Per ulteriori informazioni sulle applicazioni Web, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (documentazione di Campaign v8).
 
    Una volta convalidate, viene inviato loro un messaggio di conferma: saranno registrate per sempre solo dopo che avranno attivato il collegamento nel messaggio di conferma. Il messaggio viene creato in base al modello **[!UICONTROL Registration confirmation]**, memorizzato nel nodo **[!UICONTROL Administration > Campaign management > Technical delivery templates]**.
 

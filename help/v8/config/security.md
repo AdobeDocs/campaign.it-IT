@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 41%
 ---
 # Best practice per la sicurezza di Campaign {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare l&#39;elenco di controllo per la sicurezza, gestire la privacy e il tracciamento e applicare le linee guida per la gestione degli accessi e la codifica in modo da allineare la configurazione con i valori predefiniti sicuri consigliati.
+
+>[!ENDSHADEBOX]
 
 In Adobe, prendiamo la sicurezza della tua esperienza digitale molto seriamente. Le procedure di sicurezza sono profondamente radicate nei nostri processi e strumenti interni di sviluppo e gestione del software e sono rigorosamente seguite dai nostri team interfunzionali per prevenire, rilevare e rispondere agli incidenti in modo rapido.
 
@@ -241,7 +247,7 @@ Grazie alle sue funzionalità di tracciamento, Adobe Campaign consente di monito
 * Un cookie di **sessione**: il cookie **nlid** contiene l’identificatore dell’e-mail inviata al contatto (**broadlogId**) e l’identificatore del modello del messaggio (**deliveryId**). Viene aggiunto quando il contatto fa clic su un URL incluso in un’e-mail inviata da Adobe Campaign e ti consente di tracciarne il comportamento sul web. Questo cookie di sessione viene cancellato automaticamente alla chiusura del browser. Il contatto può configurare il browser per rifiutare i cookie.
 
 * Due cookie **permanenti**:
-  * Il cookie **UUID** (Universal Unique IDentifier) è condiviso tra [!DNL CX Enterprise] soluzioni. Viene impostato una volta fino a quando non scompare dal browser client quando viene generato un nuovo valore. Questo cookie consente di identificare gli utenti che interagiscono con le soluzioni [!DNL CX Enterprise] quando visitano un sito Web. Può essere depositato da una pagina di destinazione (per associare a un destinatario le attività cliente sconosciute) o da una consegna. La descrizione di questo cookie è disponibile in [questa pagina](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html?lang=it#ec-cookies).
+  * Il cookie **UUID** (Universal Unique IDentifier) è condiviso tra [!DNL CX Enterprise] soluzioni. Viene impostato una volta fino a quando non scompare dal browser client quando viene generato un nuovo valore. Questo cookie consente di identificare gli utenti che interagiscono con le soluzioni [!DNL CX Enterprise] quando visitano un sito Web. Può essere depositato da una pagina di destinazione (per associare a un destinatario le attività cliente sconosciute) o da una consegna. La descrizione di questo cookie è disponibile in [questa pagina](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html#ec-cookies).
   * Il cookie **nllastdelid** (introdotto in Campaign Classic 20.3) è un cookie permanente che contiene il **deliveryId** dell’ultima consegna da cui l’utente ha fatto clic sul collegamento. Questo cookie viene utilizzato quando manca il cookie di sessione, per identificare la tabella di tracciamento che verrà utilizzata.
 
 Normative quali il Regolamento generale sulla protezione dei dati (GDPR) affermano che le aziende necessitano del consenso degli utenti del sito web per installare i cookie.
@@ -313,7 +319,7 @@ Durante lo sviluppo in Adobe Campaign (flussi di lavoro, JavaScript, JSSP, ecc.)
 * **Convalida e bonifica dell&#39;input** - Convalida e bonifica dell&#39;input utente nelle applicazioni Web e nei parametri del flusso di lavoro per ridurre i rischi di iniezione e XSS.
 * **Utilizzare l&#39;elenco consentiti per SQL**. Quando è richiesta l&#39;esecuzione di SQL o script, utilizzare l&#39;elenco consentiti per le funzioni SQL consentite ed evitare di creare query dall&#39;input utente tramite la concatenazione di stringhe.
 
-Ulteriori informazioni sono disponibili nella [documentazione di Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html?lang=it#installing-campaign-classic){target="_blank"}.
+Ulteriori informazioni sono disponibili nella [documentazione di Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html#installing-campaign-classic){target="_blank"}.
 
 
 ## Personalizzazione

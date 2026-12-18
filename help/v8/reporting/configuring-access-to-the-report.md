@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # Configurare l’accesso al rapporto{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare il contesto di visualizzazione e l&#39;autorizzazione di accesso, creare un collegamento a un report, visualizzarlo in anteprima e pubblicarlo in modo da poterlo condividere con altri operatori e visualizzarlo nell&#39;elenco dei report disponibili.
+
+>[!ENDSHADEBOX]
 
 ## Contesto di visualizzazione del rapporto {#report-display-context}
 
@@ -141,7 +145,7 @@ Per ulteriori informazioni, consulta [Contesto di visualizzazione del report](#r
 
 Impostazioni specifiche consentono di controllare gli errori. L&#39;impostazione **_uuid** si trova nell&#39;URL del report. È possibile aggiungere le impostazioni **&amp;_preview** o **&amp;_debug**.
 
-Per ulteriori informazioni su queste impostazioni, consulta la sezione **Definizione delle proprietà del modulo web** del capitolo [Moduli web](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentazione di Campaign v8).
+Per ulteriori informazioni su queste impostazioni, consulta la sezione **Definizione delle proprietà del modulo web** del capitolo [Moduli web](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentazione di Campaign v8).
 
 ## Pubblicare il rapporto {#publishing-the-report}
 

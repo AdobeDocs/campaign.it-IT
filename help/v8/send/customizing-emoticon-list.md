@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '568'
 ht-degree: 1%
 ---
 # Personalizzare l’elenco delle emoticon {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere una nuova emoticon all&#39;enumerazione dell&#39;elenco Emoticon e sceglierne l&#39;ordine di visualizzazione in modo da poter rendere disponibili emoticon aggiuntive nella finestra Inserisci emoticon delle consegne.
+
+>[!ENDSHADEBOX]
 
 L&#39;elenco di emoticon visualizzato nel pop-up è governato da un&#39;enumerazione che consente di visualizzare i valori in un elenco per limitare le scelte dell&#39;utente per un determinato campo.
 L’ordine dell’elenco delle emoticon può essere personalizzato, puoi anche aggiungere altre emoticon all’elenco.

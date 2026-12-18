@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '426'
 ht-degree: 6%
 ---
 # Utilizzare Campaign e Experience Cloud Triggers
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come rivedere l&#39;architettura dei trigger e i prerequisiti, quindi creare un progetto OAuth, aggiungerne le credenziali in Adobe Campaign e configurare la pipeline in modo da poter eseguire azioni di marketing subito dopo un&#39;azione dell&#39;utente.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -42,7 +49,7 @@ Puoi utilizzare Experience Cloud Triggers per collegare i dati tra Adobe Campaig
 
 I trigger eseguono azioni di marketing entro un breve intervallo di tempo dopo l’azione di un utente. Il tempo di risposta tipico è inferiore a un&#39;ora. Triggers consente integrazioni più agili, poiché la configurazione è minima e non è coinvolta una terza parte. Supportano inoltre elevati volumi di traffico senza influire sulle prestazioni delle attività di marketing: ad esempio, l’integrazione può elaborare un milione di trigger all’ora.
 
-Scopri come [creare un trigger di Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=it){target="_blank"} e identificare, definire e monitorare i comportamenti critici dei consumatori.
+Scopri come [creare un trigger di Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html){target="_blank"} e identificare, definire e monitorare i comportamenti critici dei consumatori.
 
 ## Architettura dei trigger {#triggers-architecture}
 
@@ -57,7 +64,7 @@ Il processo pipeline accede a Adobe CX Enterprise utilizzando un servizio di aut
 Prima di avviare questa implementazione, verifica di disporre di:
 
 * Un **identificatore organizzazione** valido: l&#39;ID organizzazione è l&#39;identificatore univoco all&#39;interno di Adobe CX Enterprise, utilizzato ad esempio per il servizio ID visitatore e il Single Sign-On (SSO) IMS. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=it){target="_blank"}
-* **Accesso per sviluppatori** all&#39;organizzazione. L&#39;amministratore di sistema dell&#39;organizzazione deve seguire la procedura **Aggiungi sviluppatori a un singolo profilo di prodotto** dettagliata [in questa pagina](https://helpx.adobe.com/it/enterprise/using/manage-developers.html){target="_blank"} per fornire agli sviluppatori l&#39;accesso al profilo di prodotto `Analytics - {tenantID}` del prodotto Adobe Analytics associato a Triggers.
+* **Accesso per sviluppatori** all&#39;organizzazione. L&#39;amministratore di sistema dell&#39;organizzazione deve seguire la procedura **Aggiungi sviluppatori a un singolo profilo di prodotto** dettagliata [in questa pagina](https://helpx.adobe.com/enterprise/using/manage-developers.html){target="_blank"} per fornire agli sviluppatori l&#39;accesso al profilo di prodotto `Analytics - {tenantID}` del prodotto Adobe Analytics associato a Triggers.
 
 ## Passaggi di implementazione {#implement}
 

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 2%
+source-wordcount: '301'
+ht-degree: 1%
 ---
 # Ambito della simulazione{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare le impostazioni obbligatorie nella scheda Ambito e aggiungere assi di reporting nella scheda Calcoli in modo da migliorare l&#39;analisi di simulazione.
+
+>[!ENDSHADEBOX]
 
 ## Definizione del campo di applicazione {#definition-of-the-scope}
 
@@ -66,4 +70,4 @@ Puoi anche scegliere di eseguire la simulazione su tutte le offerte o solo su qu
 
 A tale scopo, fare clic sul pulsante **[!UICONTROL Add]** e scegliere i campi appropriati. Gli assi vengono utilizzati per il calcolo della simulazione e vengono visualizzati nel rapporto di analisi. Per ulteriori informazioni, consulta [Tracciamento della simulazione](simulation-tracking.md).
 
-![Scheda Calcoli con la finestra di dialogo Seleziona espressione che sceglie Data di fine per aggiungere un asse di reporting dell&#39;offerta](assets/offer_simulation_011.png)
+![Scheda Calcoli con la finestra di dialogo di espressione di Select che sceglie Data di fine per aggiungere un asse di reporting dell&#39;offerta](assets/offer_simulation_011.png)

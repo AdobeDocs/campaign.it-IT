@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # Caricamento dati (RDBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come selezionare un&#39;origine dati e una tabella, scegliere i dati da raccogliere e definire un filtro in modo da poter accedere direttamente al database esterno e raccogliere solo i dati necessari per il targeting.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Data loading (RDBMS)]** ti consente di accedere direttamente a questo database esterno e di raccogliere solo i dati necessari per il targeting.
 

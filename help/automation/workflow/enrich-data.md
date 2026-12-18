@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1067'
+source-wordcount: '1101'
 ht-degree: 0%
 ---
 # Arricchire i dati{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come eseguire il targeting dei destinatari, aggiungere il punteggio più alto della concorrenza con l&#39;attività Enrichment e suddividerli per punteggio in modo da poter inviare consegne personalizzate in base ai punteggi più alti.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sull’arricchimento dei dati {#about-enriching-data}
 
@@ -88,7 +92,7 @@ In questo esempio, scopri come personalizzare le consegne in base al campo **[!U
 
 1. Selezionare quindi l&#39;opzione **[!UICONTROL Data linked to the filtering dimension]**, selezionare la tabella **[!UICONTROL Competition results]** e fare clic su **[!UICONTROL Next]**.
 
-   ![Selezionare i campi da aggiungere alla schermata con il collegamento dei risultati della concorrenza selezionato in Dati collegati alla dimensione filtro.](assets/uc1_enrich_7.png)
+   ![Campi Select da aggiungere alla schermata con il collegamento Risultati concorrenza selezionato in Dati collegati alla dimensione filtro.](assets/uc1_enrich_7.png)
 
 1. Immettere un ID e un&#39;etichetta e selezionare l&#39;opzione **[!UICONTROL Limit the line count]** nel campo **[!UICONTROL Data collected]**. Nel campo **[!UICONTROL Lines to retrieve]**, selezionare &#39;1&#39; come valore. Per ogni destinatario, l&#39;attività di arricchimento aggiungerà una singola riga dalla tabella **[!UICONTROL Competition results]** alla tabella di lavoro del flusso di lavoro. Fai clic su **[!UICONTROL Next]**.
 

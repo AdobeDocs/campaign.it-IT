@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '317'
 ht-degree: 0%
 ---
 # Eseguire il calcolo aggregato {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come definire un conteggio e un raggruppamento nei dati da estrarre, filtrare i dati in base a una condizione e visualizzare in anteprima i risultati in modo da poter contare i destinatari in base a un campo come il genere.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo contare il numero di destinatari che vivono a Londra, in base al genere.
 

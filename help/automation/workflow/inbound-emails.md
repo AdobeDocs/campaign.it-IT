@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 1%
+source-wordcount: '419'
+ht-degree: 0%
 ---
 # E-mail in entrata{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come immettere i parametri del server POP3, creare uno script per l&#39;elaborazione di ogni messaggio e impostare una pianificazione e una scadenza in modo da poter scaricare ed elaborare i messaggi e-mail da un server di posta POP3.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Inbound emails** ti consente di scaricare ed elaborare messaggi di posta elettronica da un server di posta POP3.
 

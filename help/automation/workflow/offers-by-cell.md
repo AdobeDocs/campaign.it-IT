@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 6%
+source-wordcount: '211'
+ht-degree: 5%
 ---
 # Offerte per cella{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come selezionare lo spazio dell&#39;offerta, definire sottoinsiemi con regole di filtro e limitazione e scegliere l&#39;offerta per ogni sottoinsieme in Interazione in modo da poter specificare un&#39;offerta da presentare per ogni segmento.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Offers by cell]** consente di distribuire il gruppo in entrata (ad esempio da una query) in più segmenti e di specificare un&#39;offerta da presentare per ciascuno di questi segmenti.
 

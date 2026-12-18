@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,18 +28,24 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '244'
+source-wordcount: '282'
 ht-degree: 4%
 ---
 # Creare filtri predefiniti{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare filtri predefiniti scegliendo un campo, un operatore e un valore e visualizzando in anteprima il risultato, in modo da poter definire regole di idoneità facilmente riutilizzabili durante la creazione dell&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 Crea filtri predefiniti per definire le regole di idoneità per la popolazione target, che possono essere facilmente riutilizzate durante la creazione dell’offerta. Sono specifici per ogni ambiente e tengono conto dei parametri dell’offerta.
 
 >[!NOTE]
 >
->L’interfaccia web di Adobe Campaign offre un’interfaccia intuitiva per gestire e personalizzare facilmente i filtri predefiniti in base alle tue esigenze specifiche. Crea una sola volta e salva per un utilizzo futuro. Per ulteriori informazioni sui filtri predefiniti per l&#39;interfaccia utente Web, consulta la [documentazione dell&#39;interfaccia utente Web di Adobe Campaign](https://experienceleague.adobe.com/it/docs/campaign-web/v8/start/predefined-filters){target=_blank}.
+>L’interfaccia web di Adobe Campaign offre un’interfaccia intuitiva per gestire e personalizzare facilmente i filtri predefiniti in base alle tue esigenze specifiche. Crea una sola volta e salva per un utilizzo futuro. Per ulteriori informazioni sui filtri predefiniti per l&#39;interfaccia utente Web, consulta la [documentazione dell&#39;interfaccia utente Web di Adobe Campaign](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/predefined-filters){target=_blank}.
 
 
 Per creare un filtro predefinito, applica il seguente processo:
@@ -55,11 +62,11 @@ Per creare un filtro predefinito, applica il seguente processo:
 
    ![Finestra di dialogo Filtro applicazioni con il campo Etichetta impostato su Canale e-mail](assets/offer_filter_create_002.png)
 
-1. Seleziona il campo che verrà interessato dalla condizione di filtro.
+1. Select il campo che verrà interessato dalla condizione di filtro.
 
-   ![Seleziona una finestra di dialogo di espressione con il campo E-mail scelto tra i campi Destinatario](assets/offer_filter_create_003.png)
+   ![Select è una finestra di dialogo di espressione con il campo E-mail scelto tra i campi Destinatario](assets/offer_filter_create_003.png)
 
-1. Seleziona un operatore e un valore, se necessario, quindi salva la query.
+1. Select un operatore e un valore, se necessario, quindi salva la query.
 
    ![La condizione del filtro nell&#39;espressione e-mail con l&#39;operatore impostato su non è vuota](assets/offer_filter_create_004.png)
 

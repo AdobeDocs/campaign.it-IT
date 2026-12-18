@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 2%
 ---
 # Migrazione degli operatori di Campaign ad Adobe Identity Management System (IMS) {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scoprire se sei interessato, segui i passaggi chiave della migrazione e aggiungi e-mail agli operatori nativi in modo che i tuoi ambienti siano sicuri e standardizzati su Adobe Identity Management System.
+
+>[!ENDSHADEBOX]
 
 A partire dalla versione 8.6 di Campaign, il processo di autenticazione a Campaign v8 viene migliorato. Tutti gli operatori utilizzeranno [Adobe Identity Management System (IMS)](https://helpx.adobe.com/it/enterprise/using/identity.html){target="_blank"} **only** per connettersi a Campaign. La connessione con utente/password (o autenticazione nativa) non sarà più consentita. Adobe consiglia di eseguire questa migrazione in Campaign v8.5.2 per eseguire in modo fluido la migrazione a Campaign v8.6.
 
@@ -40,7 +46,7 @@ La migrazione a [Adobe Identity Management System (IMS)](https://helpx.adobe.com
 >
 >Dopo aver trasferito gli utenti a IMS, tieni presente che qualsiasi profilo di prodotto nel Adobe Admin Console che contiene la parola &quot;admin&quot; nel nome (ad esempio &quot;Administrators&quot;, &quot;admin&quot;, &quot;admins&quot;, &quot;approval admin&quot;, ecc.) concederà automaticamente l’accesso al Pannello di controllo Campaign Campaign. Pannelli di controllo Campaign è uno strumento self-service che consente di apportare modifiche significative alle istanze di Campaign.
 >
->Esamina attentamente le convenzioni di denominazione del profilo di prodotto per assicurarti che solo gli utenti autorizzati abbiano accesso al Pannello di controllo Campaign. Per ulteriori informazioni sulla gestione delle autorizzazioni di Pannello di controllo Campaign, consulta la [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=it){target="_blank"}.
+>Esamina attentamente le convenzioni di denominazione del profilo di prodotto per assicurarti che solo gli utenti autorizzati abbiano accesso al Pannello di controllo Campaign. Per ulteriori informazioni sulla gestione delle autorizzazioni di Pannello di controllo Campaign, consulta la [documentazione del Pannello di controllo Campaign](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html){target="_blank"}.
 
 ## Come effettuare la migrazione?{#ims-migration-procedure}
 
@@ -94,7 +100,7 @@ In qualità di amministratore di Campaign, puoi concedere autorizzazioni agli ut
 In qualità di amministratore di Campaign, devi aggiungere gli ID e-mail a tutti gli utenti nativi dalla console client. A tale scopo, segui i passaggi indicati di seguito:
 
 1. Connettersi alla console client e passare a **Amministrazione > Gestione degli accessi > Operatori**.
-1. Selezionare l&#39;operatore da aggiornare nell&#39;elenco degli operatori.
+1. Select l’operatore da aggiornare nell’elenco degli operatori.
 1. Immetti l&#39;e-mail dell&#39;operatore nella sezione **Punti di contatto** del modulo dell&#39;operatore.
 1. Salva le modifiche.
 

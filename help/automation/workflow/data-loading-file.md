@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 12%
+source-wordcount: '1325'
+ht-degree: 11%
 ---
 # Caricamento dati (file){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come pre-elaborare i file, definire il formato del file e aggiornare il database da un file raccolto in modo da poter accedere direttamente a un&#39;origine di dati esterni e utilizzarla in Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Utilizzo {#use}
 
@@ -45,7 +49,7 @@ La sezione superiore della finestra di configurazione per questa attività ti co
 
 >[!CAUTION]
 >
->Sono supportati solo i file con struttura &quot;flat&quot; (ad esempio CSV, TXT, ecc.). Non è consigliabile utilizzare il formato XML. Con la console client, puoi caricare file fino a una dimensione massima di 150 MB. Nell’interfaccia utente web, l’attività Load file ha un limite di 50 MB. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html?lang=it){target="_blank"}
+>Sono supportati solo i file con struttura &quot;flat&quot; (ad esempio CSV, TXT, ecc.). Non è consigliabile utilizzare il formato XML. Con la console client, puoi caricare file fino a una dimensione massima di 150 MB. Nell’interfaccia utente web, l’attività Load file ha un limite di 50 MB. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html){target="_blank"}
 
 ![Attività di caricamento dati (file) con un file di esempio, anteprima delle colonne, opzioni dei nomi dei file e gestione dei rifiuti.](assets/s_advuser_wf_etl_file.png)
 

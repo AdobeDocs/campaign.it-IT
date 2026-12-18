@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '245'
 ht-degree: 2%
 ---
 # Filtrare i destinatari duplicati {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come eseguire una query sul registro di consegna del destinatario con esistente, ad esempio operatore, e come combinare una condizione per ogni consegna con AND in modo da poter recuperare i destinatari che compaiono due o più volte in una consegna.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo filtrare i destinatari che compaiono due o più volte in una consegna per recuperare i profili duplicati.
 

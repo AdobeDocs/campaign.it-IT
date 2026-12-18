@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '856'
 ht-degree: 0%
 ---
 # Configurare Campaign Response Manager{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come configurare schemi e gestire indicatori per Campaign Response Manager in modo da adattare il modello dati standard alla natura specifica di una tabella di transazioni esterna ad Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Questa sezione è destinata alle persone responsabili della configurazione della gestione della risposta. È necessario disporre di una certa quantità di conoscenze sull&#39;estensione degli schemi, la definizione dei flussi di lavoro e la programmazione SQL.
 

@@ -5,6 +5,7 @@ feature: Monitoring
 role: User, Developer
 level: Beginner
 exl-id: ed88e1d6-c0d5-4a85-9f3e-be670f4bcc10
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/VeDV3OsmWKOlAGNhUiDb5uDmjX0lXWa1RnA3KHm6F-w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 6%
+source-wordcount: '654'
+ht-degree: 5%
 ---
 # Configurare collegamenti tracciati {#how-to-configure-tracked-links}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come visualizzare gli URL, impostare la modalità e la categoria di tracciamento di ciascun collegamento e racchiudere gli URL tra delimitatori in modo da poter tenere traccia del comportamento dei destinatari ed evitare collegamenti interrotti.
+
+>[!ENDSHADEBOX]
 
 Per ogni consegna, puoi tracciare la ricezione dei messaggi e l’attivazione dei collegamenti inseriti nel contenuto del messaggio. In questo modo puoi tracciare il comportamento dei destinatari in seguito alle azioni di consegna per le quali sono stati oggetto di targeting.
 
@@ -43,7 +50,7 @@ Per ogni consegna, puoi tracciare la ricezione dei messaggi e l’attivazione de
 
 Il tracciamento dei messaggi è abilitato per impostazione predefinita. Per personalizzare il tracciamento degli URL, effettua le seguenti operazioni:
 
-1. Seleziona l’opzione **[!UICONTROL Display URLs]** nella sezione inferiore dell’assistente alla consegna, sotto il contenuto del messaggio.
+1. Select l&#39;opzione **[!UICONTROL Display URLs]** nella sezione inferiore dell&#39;assistente alla consegna, sotto il contenuto del messaggio.
 
    ![Contenuto HTML di consegna con l&#39;opzione URL di visualizzazione sotto il contenuto, non ancora selezionato](assets/s_ncs_user_email_del_display_urls.png)
 
@@ -88,8 +95,8 @@ Si consiglia vivamente di includere gli URL nei delimitatori nella scheda **[!UI
 * Parentesi [ ]
 * Parentesi graffe { }
 
-In questo esempio, l&#39;URL https://www.adobe.com/it è seguito da un punto e virgola. Il punto e virgola può essere interpretato dai client e-mail dei destinatari come parte dell’URL. Di conseguenza, il collegamento potrebbe essere interrotto. Per evitare questo problema, puoi racchiudere l’URL nei delimitatori in uno dei seguenti modi:
+In questo esempio, l&#39;URL https://www.adobe.com è seguito da un punto e virgola. Il punto e virgola può essere interpretato dai client e-mail dei destinatari come parte dell’URL. Di conseguenza, il collegamento potrebbe essere interrotto. Per evitare questo problema, puoi racchiudere l’URL nei delimitatori in uno dei seguenti modi:
 
-* (https://www.adobe.com/it)
-* [https://www.adobe.com/it];
-* {https://www.adobe.com/it};
+* (https://www.adobe.com)
+* [https://www.adobe.com];
+* {https://www.adobe.com};

@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '524'
+source-wordcount: '563'
 ht-degree: 6%
 ---
-# Selezionare il pubblico della consegna SMS {#sms-audience}
+# Select il pubblico della consegna SMS {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come selezionare una destinazione dal database di Adobe Campaign e aggiungere filtri di restrizione o utilizzare un file esterno per inviare una consegna a un pubblico che non è nel relativo database.
+
+>[!ENDSHADEBOX]
 
 Prima di selezionare il pubblico, [ulteriori informazioni sul pubblico](../../audiences/gs-audiences.md).
 
@@ -45,9 +51,9 @@ Per selezionare il pubblico della consegna, segui i passaggi seguenti:
 
 1. Poiché il pubblico è archiviato nel database di Adobe Campaign, nella scheda **[!UICONTROL Main target]** scegliere l&#39;opzione **[!UICONTROL Defined in the database]**.
 
-   ![Finestra di dialogo Seleziona destinazione con l&#39;opzione Definito nel database selezionata, aperta dal collegamento A](assets/audience_to.png){zoomable="yes"}
+   ![Finestra di dialogo di destinazione di Select con l&#39;opzione Definito nel database selezionata, aperta dal collegamento A](assets/audience_to.png){zoomable="yes"}
 
-1. Selezionare **[!UICONTROL Target mapping]** nell&#39;elenco a discesa. La mappatura di destinazione predefinita di Adobe Campaign è Destinatari, basata sullo schema **[!UICONTROL nms:recipient]**.
+1. Select **[!UICONTROL Target mapping]** nell&#39;elenco a discesa. La mappatura di destinazione predefinita di Adobe Campaign è Destinatari, basata sullo schema **[!UICONTROL nms:recipient]**.
 
    Sono disponibili altre mappature di destinazione, alcune delle quali possono essere correlate alla configurazione specifica. Per ulteriori informazioni sui mapping di destinazione, fare riferimento a [Operazioni con i mapping di destinazione](../../audiences/target-mappings.md).
 
@@ -55,7 +61,7 @@ Per selezionare il pubblico della consegna, segui i passaggi seguenti:
 
    Puoi quindi selezionare il tipo di filtro da applicare:
 
-   ![Finestra di dialogo Seleziona elemento di destinazione in cui sono elencati i tipi di destinazione e i filtri utente tra cui scegliere](assets/audience_filters.png){zoomable="yes"}
+   ![Finestra di dialogo dell&#39;elemento di destinazione di Select in cui sono elencati i tipi di destinazione e i filtri utente tra cui scegliere](assets/audience_filters.png){zoomable="yes"}
 
    Per utilizzare un tipo di destinazione, selezionarlo e fare clic sul pulsante **[!UICONTROL Next]**.
 
@@ -88,7 +94,7 @@ Di seguito sono riportati i passaggi da seguire:
 
 1. Scegli l’opzione **[!UICONTROL Defined in an external file]**.
 
-   ![Finestra di dialogo Seleziona destinazione con l&#39;opzione Definito in un file esterno selezionata e collegamento alla definizione del formato file](assets/audience_externalfile.png){zoomable="yes"}
+   ![Finestra di dialogo di destinazione di Select con l&#39;opzione Definito in un file esterno selezionata e collegamento alla definizione del formato di file](assets/audience_externalfile.png){zoomable="yes"}
 
 1. Per impostazione predefinita, i destinatari vengono importati nel database. Selezionare **[!UICONTROL Target mapping]** in questo caso. Per ulteriori informazioni sui mapping di destinazione, fare riferimento a [Operazioni con i mapping di destinazione](../../audiences/target-mappings.md).
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 5%
+source-wordcount: '546'
+ht-degree: 4%
 ---
 # Monitorare i flussi di lavoro tecnici {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare il dashboard di monitoraggio delle istanze, controllare i flussi di lavoro tecnici, impostare la supervisione dei flussi di lavoro e pianificare e automatizzare il monitoraggio in modo da migliorare l&#39;efficienza e ridurre il sovraccarico delle risorse.
+
+>[!ENDSHADEBOX]
 
 I flussi di lavoro tecnici devono essere monitorati e, in caso di errore, è necessario intervenire.
 

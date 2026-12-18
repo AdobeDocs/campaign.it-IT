@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '308'
 ht-degree: 1%
 ---
 # Monitorare le campagne di marketing {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare la scheda Tracciamento e l&#39;elenco delle consegne per visualizzare tutti i processi e i relativi stati e accedere agli indicatori chiave come lo stato e il numero di destinatari di destinazione.
+
+>[!ENDSHADEBOX]
 
 ## Tracciare una campagna {#tracking-a-campaign}
 

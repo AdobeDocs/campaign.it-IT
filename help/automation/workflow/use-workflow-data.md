@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
+source-wordcount: '919'
 ht-degree: 5%
 ---
 # Utilizzare i dati del flusso di lavoro{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come visualizzare e analizzare la tabella di lavoro temporanea del flusso di lavoro, utilizzare i campi targetData in una consegna e aggiornare gli elenchi e il database in modo da poter personalizzare i messaggi con i dati del flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 È possibile utilizzare le attività del flusso di lavoro per eseguire più attività. Di seguito sono riportati alcuni esempi di utilizzo per aggiornare il database creando elenchi, gestire gli abbonamenti, inviare messaggi tramite un flusso di lavoro o arricchire le consegne e i relativi tipi di pubblico.
 

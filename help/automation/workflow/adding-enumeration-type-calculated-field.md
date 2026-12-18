@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 # Aggiungere un campo calcolato di tipo enumerazione {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere un campo calcolato di tipo Enumerazioni a una query e gestire i valori di enumerazione mancanti con un avviso o un errore, in modo da semplificare la lettura del risultato della query.
+
+>[!ENDSHADEBOX]
 
 Si desidera creare una query con un campo calcolato di tipo **[!UICONTROL Enumerations]**. Questo campo genera una colonna aggiuntiva nella finestra di anteprima dati. Questa colonna specifica i valori numerici restituiti come risultato per ciascun destinatario (0, 1 e 2). A ciascun valore della nuova colonna verrà assegnato un genere: &quot;Maschio&quot; per &quot;1&quot;, &quot;Femmina&quot; per &quot;2&quot; oppure &quot;Non indicato&quot; se il valore è uguale a &quot;0&quot;.
 

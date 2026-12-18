@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2232'
+source-wordcount: '2272'
 ht-degree: 1%
 ---
 # Creare una campagna locale{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un modello di campagna locale, creare il pacchetto della campagna e ordinare una campagna in modo da soddisfare le esigenze di comunicazione locale utilizzando un modello di campagna configurato e configurato dall&#39;entità centrale.
+
+>[!ENDSHADEBOX]
 
 Una campagna locale è un&#39;istanza creata da un modello a cui si fa riferimento nell&#39;elenco di **[!UICONTROL campaign packages]** con una **pianificazione di esecuzione specifica**. Il suo obiettivo è soddisfare una necessità di comunicazione locale utilizzando un modello di campagna configurato e configurato dall’entità centrale. Le fasi principali per l&#39;attuazione di un&#39;operazione locale sono le seguenti:
 
@@ -98,7 +102,7 @@ Sono disponibili quattro tipi di interfacce web:
 ### Valori predefiniti {#default-values}
 
 
-Selezionare **[!UICONTROL Default values]** che deve essere completato dalle entità locali. Ad esempio:
+Select **[!UICONTROL Default values]** che deve essere completato dalle entità locali. Ad esempio:
 
 * date di contatto e di estrazione,
 * caratteristiche del target (segmento di età, ecc.).
@@ -161,7 +165,7 @@ L’icona **[!UICONTROL Scheduling]** ti consente di configurare il contatto e l
 
 Se necessario, configura la dimensione massima della consegna:
 
-![Finestra di dialogo delle impostazioni di esclusione con il campo Limita consegna a, aperta dalla scheda Seleziona esclusioni di destinazione](assets/mkg_dist_local_op_creation4e.png)
+![Finestra di dialogo delle impostazioni di esclusione con il campo Limita consegna a, aperta dalla scheda Esclusioni di destinazione di Select](assets/mkg_dist_local_op_creation4e.png)
 
 Individua il HTML della consegna. Ad esempio, in **[!UICONTROL Delivery > Current order > Additional fields]**, utilizza il campo **[!UICONTROL Age segment]** per individuare la consegna in base all&#39;età della destinazione.
 

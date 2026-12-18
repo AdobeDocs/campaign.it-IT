@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '146'
-ht-degree: 4%
+source-wordcount: '180'
+ht-degree: 3%
 ---
 # SMS in entrata{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come selezionare l&#39;account esterno per il routing SMS e impostare le schede script, pianificazione e scadenza in modo da poter scaricare ed elaborare messaggi di testo da un account esterno.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Inbound SMS** ti consente di scaricare ed elaborare messaggi di testo da un account esterno.
 

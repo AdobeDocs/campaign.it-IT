@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1037'
 ht-degree: 1%
 ---
 # Creare un cubo{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare la tabella di lavoro, definire dimensioni e creare indicatori per un cubo in modo da poter esportare i dati direttamente in un report o inserire una tabella pivot basata su un cubo.
+
+>[!ENDSHADEBOX]
 
 ## Area di lavoro del cubo {#cube-workspace}
 
@@ -81,14 +87,14 @@ Prima di creare un report cubo, identificare le dimensioni e le misure rilevanti
 
 Per creare un cubo, attenersi alla procedura descritta di seguito.
 
-1. Selezionare la tabella di lavoro. [Ulteriori informazioni](#select-the-work-table).
+1. Select il tavolo di lavoro. [Ulteriori informazioni](#select-the-work-table).
 1. Definite le quote. [Ulteriori informazioni](#define-dimensions).
 1. Definire le misure. [Ulteriori informazioni](#build-indicators).
 1. Creare aggregati (facoltativo). [Ulteriori informazioni](customize-cubes.md#calculate-and-use-aggregates).
 
 Nell’esempio seguente, scopri come creare rapidamente un cubo semplice in un rapporto per esportare le relative misure.
 
-### Seleziona la tabella di lavoro {#select-the-work-table}
+### Select il tavolo di lavoro {#select-the-work-table}
 
 Per creare un cubo, effettuare le seguenti operazioni:
 
@@ -96,7 +102,7 @@ Per creare un cubo, effettuare le seguenti operazioni:
 
    ![Finestra di dialogo Nuovo cubo con le opzioni relative all&#39;origine dei fatti, il campo Schema dei fatti, un&#39;etichetta e il pulsante Salva](assets/create-a-cube.png)
 
-1. Seleziona lo schema contenente gli elementi da esplorare (noto anche come &quot;schema dei fatti&quot;). In questo esempio, selezionare la tabella predefinita **Destinatario**.
+1. Select lo schema che contiene gli elementi che desideri esplorare (noto anche come &quot;schema dei fatti&quot;). In questo esempio, selezionare la tabella predefinita **Destinatario**.
 1. Fare clic su **[!UICONTROL Save]** per creare il cubo, che verrà aggiunto all&#39;elenco dei cubi. Ora puoi utilizzare le schede per configurarlo.
 
 1. Fare clic sul collegamento **[!UICONTROL Filter the source data...]** per applicare i calcoli del cubo ai dati del database.
@@ -129,7 +135,7 @@ Nel nostro esempio, vogliamo visualizzare solo anni, mesi e giorni. Tieni presen
 
 È possibile abilitare il binning per semplificare la lettura delle informazioni e collegare i valori a una [enumerazione](../config/enumerations.md).
 
-Seleziona l’enumerazione dall’elenco a discesa. Questa enumerazione deve essere definita come **[!UICONTROL Reserved for binning]**.
+Select l’enumerazione dall’elenco a discesa. Questa enumerazione deve essere definita come **[!UICONTROL Reserved for binning]**.
 
 ![Dimensione città con abilitazione binning, collega dinamicamente i valori a un&#39;enumerazione e Label degli altri valori](assets/cube-dimension-with-enum.png)
 
@@ -146,7 +152,7 @@ A tale scopo, creare gli indicatori nella scheda **[!UICONTROL Measures]**. Crea
 Per creare gli indicatori, effettua le seguenti operazioni:
 
 1. Passare alla scheda **[!UICONTROL Measures]** e fare clic sul pulsante **[!UICONTROL Add]**.
-1. Selezionare il tipo di misura e la formula da applicare. In questo esempio, stiamo contando il numero di donne tra i destinatari. La misura si basa sullo schema dei fatti e utilizza l&#39;operatore **[!UICONTROL Count]**.
+1. Select tipo di misura e formula da applicare. In questo esempio, stiamo contando il numero di donne tra i destinatari. La misura si basa sullo schema dei fatti e utilizza l&#39;operatore **[!UICONTROL Count]**.
 
    ![Finestra di dialogo Nuova misura con la misura definita utilizzando lo schema dei fatti, l&#39;operatore Count e il collegamento Filtra dati misura](assets/cube-new-measure.png)
 

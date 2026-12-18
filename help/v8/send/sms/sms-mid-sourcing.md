@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
+source-wordcount: '801'
 ht-degree: 0%
 ---
 # SMS in un’infrastruttura mid-sourcing {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare l&#39;operatore SMS, l&#39;account esterno SMS e l&#39;account esterno SMPP e configurare un modello di consegna che faccia riferimento all&#39;account esterno per semplificare il processo di invio in un&#39;infrastruttura mid-sourcing.
+
+>[!ENDSHADEBOX]
 
 L’invio di consegne SMS con un’infrastruttura mid-sourcing richiede:
 
@@ -128,7 +134,7 @@ A questo scopo, segui la procedura indicata di seguito:
 
    ![Scheda Mobile con il connettore SMPP generico esteso e invio di messaggi tramite un processo dedicato selezionato](assets/sms_extaccount_connector.png){zoomable="yes"}
 
-   Per impostare la connessione, è necessario compilare le schede di questo modulo. Per ulteriori informazioni sull&#39;account esterno SMPP[&#128279;](smpp-external-account.md#smpp-connection-settings), vedere .
+   Per impostare la connessione, è necessario compilare le schede di questo modulo. Per ulteriori informazioni sull&#39;account esterno SMPP](smpp-external-account.md#smpp-connection-settings), vedere [.
 
 ## Configurare il modello di consegna {#sms-delivery-template}
 

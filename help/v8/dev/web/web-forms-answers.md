@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
+source-wordcount: '1107'
 ht-degree: 0%
 ---
 # Risposte ai moduli web{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come memorizzare le risposte in un campo di database o in una variabile locale, riutilizzare le informazioni raccolte in campi ed etichette e salvare le risposte con una casella di archiviazione in modo da poter utilizzare i dati del modulo in più pagine.
+
+>[!ENDSHADEBOX]
 
 ## Campi di archiviazione delle risposte {#response-storage-fields}
 
@@ -85,7 +90,7 @@ Nell&#39;esempio precedente, il contenitore che include i dati relativi ai veico
 
 Se l’utente seleziona un veicolo privato, il modulo web offre le seguenti opzioni:
 
-![Pagina del modulo per la prenotazione di un&#39;auto che mostra l&#39;elenco a discesa Tipo di auto con Seleziona, Compatta, Intermedia e Standard.](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Pagina del modulo per la prenotazione di un&#39;auto che mostra l&#39;elenco a discesa Tipo di auto con Select, Compact, Intermediate e Standard.](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 Il contenitore contenente i dati relativi ai veicoli commerciali sarà visualizzato se si seleziona l&#39;opzione Professionista, come espresso nella condizione di visibilità:
 
@@ -153,4 +158,4 @@ Puoi selezionare una cartella di ricerca per la riconciliazione e la cartella di
 >
 >Operazioni possibili: **[!UICONTROL Simple reconciliation]**, **[!UICONTROL Update or insertion]**, **[!UICONTROL Insertion]**, **[!UICONTROL Update]**, **[!UICONTROL Deletion]**.\
 >La cartella predefinita dell&#39;operatore è la prima cartella per la quale l&#39;operatore dispone dell&#39;autorizzazione di scrittura.\
->Fai riferimento a [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+>Fai riferimento a [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.

@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '369'
 ht-degree: 1%
 ---
 # Gestire le autorizzazioni del flusso di lavoro{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare i gruppi di operatori del flusso di lavoro e l&#39;autorizzazione WORKFLOW denominata per creare, avviare e arrestare flussi di lavoro e impostare un account di esecuzione in modo da poter mappare le autorizzazioni indipendentemente dall&#39;operatore che avvia l&#39;esecuzione.
+
+>[!ENDSHADEBOX]
 
 Se non sono amministratori, gli operatori Adobe Campaign devono disporre dei diritti di accesso per creare, eseguire o modificare i flussi di lavoro.
 

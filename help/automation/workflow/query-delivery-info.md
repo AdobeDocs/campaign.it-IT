@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1775'
+source-wordcount: '1815'
 ht-degree: 5%
 ---
 # Eseguire una query sulle informazioni di consegna {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come contare i clic per una consegna specifica, trovare i destinatari che hanno aperto o meno una consegna e dividere i destinatari per comportamento, in modo da poter seguire una prima consegna in base al comportamento del destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Numero di clic per una consegna specifica {#number-of-clicks-for-a-specific-delivery}
 
@@ -62,7 +66,7 @@ Per eseguire questo esempio, attieniti alla seguente procedura:
 
    * Nella finestra **[!UICONTROL Formula type]** eseguire un processo sulla funzione di aggregazione. Questo processo sarà un conteggio di chiavi primarie.
 
-     Selezionare **[!UICONTROL Process on an aggregate function]** nella sezione **[!UICONTROL Aggregate]** e fare clic su **[!UICONTROL Count]**.
+     Select **[!UICONTROL Process on an aggregate function]** nella sezione **[!UICONTROL Aggregate]** e fare clic su **[!UICONTROL Count]**.
 
      ![Finestra del tipo di formula con Elabora su una funzione di aggregazione e Conteggio selezionato.](assets/query_editor_nveau_18.png)
 
@@ -72,7 +76,7 @@ Per eseguire questo esempio, attieniti alla seguente procedura:
 
      ![Dati da estrarre nella finestra con la colonna di output count(primary key) configurata.](assets/query_editor_nveau_19.png)
 
-1. Selezionare l&#39;altro campo da visualizzare nella colonna di output. Nella colonna **[!UICONTROL Available fields]** aprire il nodo **[!UICONTROL Recipient]** e scegliere **[!UICONTROL Email]**. Selezionare la casella **[!UICONTROL Group]** in **[!UICONTROL Yes]** per raggruppare i registri di tracciamento per indirizzo e-mail: questo gruppo collega ogni registro al relativo destinatario.
+1. Select l&#39;altro campo da visualizzare nella colonna di output. Nella colonna **[!UICONTROL Available fields]** aprire il nodo **[!UICONTROL Recipient]** e scegliere **[!UICONTROL Email]**. Selezionare la casella **[!UICONTROL Group]** in **[!UICONTROL Yes]** per raggruppare i registri di tracciamento per indirizzo e-mail: questo gruppo collega ogni registro al relativo destinatario.
 
    ![Dati per estrarre la finestra con E-mail (destinatario) aggiunta come seconda colonna di output e Gruppo impostato su Sì.](assets/query_editor_nveau_20.png)
 

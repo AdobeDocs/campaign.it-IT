@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 0%
 ---
 # Utilizzare il contesto nei rapporti{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come filtrare i dati direttamente nelle tabelle e nei grafici e utilizzare i dati del contesto del report in modo da poter selezionare i dati da visualizzare in un report senza utilizzare in precedenza un&#39;altra query.
+
+>[!ENDSHADEBOX]
 
 Quando si desidera rappresentare dati in formato **[!UICONTROL tables]** o **[!UICONTROL charts]**, è possibile ricavarli da due origini: una nuova query (fare riferimento a [Definire un filtro diretto sui dati](#defining-a-direct-filter-on-data)) o il contesto del report (fare riferimento a [Utilizzare dati contestuali](#using-context-data)).
 
@@ -55,7 +59,7 @@ A tale scopo, fare clic sul collegamento **[!UICONTROL Filter data...]** nella s
 
 Nell’esempio seguente, vogliamo che il grafico mostri solo i profili dei destinatari che vivono in Francia e che hanno effettuato un acquisto durante l’anno.
 
-Per definire questo filtro, inserisci una pagina nel grafico e modificala. Fare clic sul collegamento **[!UICONTROL Filter data]** e creare il filtro corrispondente ai dati che si desidera visualizzare. Per ulteriori informazioni sulla creazione di query in Adobe Campaign, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
+Per definire questo filtro, inserisci una pagina nel grafico e modificala. Fare clic sul collegamento **[!UICONTROL Filter data]** e creare il filtro corrispondente ai dati che si desidera visualizzare. Per ulteriori informazioni sulla creazione di query in Adobe Campaign, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
 
 ![](assets/s_ncs_advuser_report_wizard_029.png)
 

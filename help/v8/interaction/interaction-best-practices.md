@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
+source-wordcount: '1302'
 ht-degree: 0%
 ---
 # Best practice di interazione {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come seguire le best practice per le regole di idoneità e la tabella delle proposte e come impostare gli spazi delle offerte in un messaggio e-mail, per evitare problemi e migliorare le prestazioni.
+
+>[!ENDSHADEBOX]
 
 ## Consigli generali {#general-recommendations}
 

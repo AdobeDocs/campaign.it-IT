@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 3%
+source-wordcount: '213'
+ht-degree: 2%
 ---
 # Motore di offerta{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire una chiamata al motore di offerta con lo spazio dell&#39;offerta, la data di contatto e il numero di offerte da mantenere in modo da arricchire i dati della popolazione in entrata con un&#39;offerta calcolata dal motore prima di una consegna.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Offer engine]** ti consente di definire una chiamata al motore di offerta prima di una consegna.
 

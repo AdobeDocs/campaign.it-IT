@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 8%
+source-wordcount: '834'
+ht-degree: 7%
 ---
 # Rendering della casella in entrata{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare il rendering della casella in entrata, comprendere i token Litmus e leggere il rapporto sul rendering della casella in entrata in modo da poter verificare che il messaggio venga visualizzato in modo ottimale in diversi client web, servizi di posta sul web e dispositivi.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sul rendering della casella in entrata {#about-inbox-rendering}
 
@@ -85,7 +91,7 @@ Per ulteriori informazioni sulla creazione, progettazione e targeting di una con
 
 1. Nella barra superiore della consegna, fai clic sul pulsante **[!UICONTROL Inbox rendering]**.
 
-1. Selezionare **[!UICONTROL Analyze]** per avviare il processo di acquisizione.
+1. Select **[!UICONTROL Analyze]** per avviare il processo di acquisizione.
 
    ![Pulsante di rendering della casella in entrata nella barra degli strumenti di consegna e il pulsante Analizza nella finestra di dialogo di rendering della casella in entrata](assets/s_tn_inbox_rendering_button.png)
 

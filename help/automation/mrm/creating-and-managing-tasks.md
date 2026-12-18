@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4562'
+source-wordcount: '4600'
 ht-degree: 0%
 ---
 # Creare e gestire le attività{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare attività, assegnare partecipanti e revisori e utilizzare i diversi tipi di attività in modo da suddividere l&#39;implementazione di programmi e campagne in attività assegnate a operatori o fornitori di servizi esterni.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di creare attività e gestirne il ciclo di vita completo direttamente all’interno dell’applicazione. L’implementazione del programma e della campagna può essere suddivisa in attività assegnate ad operatori Adobe Campaign o a fornitori di servizi esterni. Questa modalità operativa consente di creare un ambiente di collaborazione aperto che includa tutti i partecipanti al programma e i partecipanti esterni.
 
@@ -216,7 +222,7 @@ Un fornitore di servizi esterno può essere coinvolto nella gestione di un&#39;a
 
 A tale scopo, modificare le proprietà dell&#39;attività e selezionare il provider di servizi interessato. Le categorie di costo associate al fornitore di servizi vengono elencate automaticamente nella sezione centrale della finestra.
 
-Selezionare le categorie di costo correlate all&#39;esecuzione del task. A tale scopo, selezionare il tipo di costo e, se necessario, aggiungere un importo alla maggiorazione.
+Select le categorie di costo relative all&#39;esecuzione del task. A tale scopo, selezionare il tipo di costo e, se necessario, aggiungere un importo alla maggiorazione.
 
 ![Finestra delle proprietà dell&#39;attività con il campo Provider di servizi e le categorie di costi elencate con un importo di maggiorazione.](assets/s_ncs_user_task_edit_simple_costs_tab.png)
 

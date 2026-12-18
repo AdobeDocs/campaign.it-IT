@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '862'
 ht-degree: 0%
 ---
 # Caso d’uso: creare un modulo di riferimento{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un modulo Web con un blocco di riferimento, collegare il referente all&#39;arbitro in uno script e inviare un messaggio all&#39;arbitro in modo da consentire ai destinatari di fare riferimento a un amico per indirizzo e-mail.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -99,9 +105,9 @@ Per configurare e creare il blocco di riferimento, attieniti alla seguente proce
 
    Questo modello presenta le seguenti caratteristiche:
 
-   * Seleziona la tabella dei visitatori come mappatura di destinazione.
+   * Select la tabella dei visitatori come mappatura di destinazione.
 
-     ![Finestra di dialogo Seleziona destinazione con i visitatori (nms:visitor) selezionati come mappatura di destinazione della consegna](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     ![Finestra di dialogo di destinazione di Select con i visitatori (nms:visitor) selezionati come mappatura di destinazione della consegna](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * Le informazioni di contatto dell’arbitro e quelle sul referente vengono ricavate dalla tabella dei visitatori. Viene inserito utilizzando il pulsante di personalizzazione.
 
@@ -115,7 +121,7 @@ Per configurare e creare il blocco di riferimento, attieniti alla seguente proce
 
    >[!NOTE]
    >
-   >Per ulteriori informazioni sui modelli di consegna, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=it){target="_blank"}.
+   >Per ulteriori informazioni sui modelli di consegna, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html){target="_blank"}.
 
 1. Crea il secondo script per la consegna dei messaggi di abbonamento.
 

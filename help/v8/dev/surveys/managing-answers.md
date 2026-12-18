@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1205'
 ht-degree: 0%
 ---
 # Gestire le risposte{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come memorizzare le risposte raccolte nei campi archiviati, archiviare le risposte non elaborate e assegnare punteggi in modo da poter salvare una copia non elaborata delle risposte raccolte e utilizzare i punteggi nei test o negli script.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -76,7 +82,7 @@ Nella scheda **[!UICONTROL General]** del campo, il collegamento **[!UICONTROL I
 
 Per memorizzare diversi tipi di contratti in un campo, creare un campo di input **[!UICONTROL Text]** e selezionare l&#39;opzione **[!UICONTROL Store answers to a question]**.
 
-Fai clic sul collegamento **[!UICONTROL New field...]** e immetti le proprietà del campo. Selezionare l&#39;opzione **[!UICONTROL Multiple values]** per consentire la memorizzazione di più valori.
+Fai clic sul collegamento **[!UICONTROL New field...]** e immetti le proprietà del campo. Select l&#39;opzione **[!UICONTROL Multiple values]** per abilitare la memorizzazione di diversi valori.
 
 ![Finestra di dialogo Crea nuovo campo archiviato per Contratti con l&#39;opzione Più valori selezionata.](assets/s_ncs_admin_survey_storage_multi_ex1.png)
 
@@ -112,7 +118,7 @@ Per ogni modulo è possibile utilizzare le risposte fornite nei campi o nelle et
 
 >[!NOTE]
 >
->Per altri tipi di campi, la sintassi è descritta in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
+>Per altri tipi di campi, la sintassi è descritta in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
 
 ### Impostazioni di archiviazione {#storage-settings}
 

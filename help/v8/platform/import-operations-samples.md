@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1001'
+source-wordcount: '1042'
 ht-degree: 1%
 ---
 # Esempi di importazione generica {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come importare un elenco di destinatari, importare nuovi record da un file di testo e aggiornare, inserire o arricchire i record in modo da poter dare priorità ai valori nel database o nel file di testo.
+
+>[!ENDSHADEBOX]
 
 ## Importa da un elenco di destinatari {#example--import-from-a-list-of-recipients}
 
@@ -95,7 +99,7 @@ Per importare nel database di Adobe Campaign nuovi profili dei destinatari memor
 1. Riconciliazione
 
    * Vai alla tabella **Destinatari (nms:recipient)**.
-   * Selezionare l&#39;operazione **[!UICONTROL Insertion]** e lasciare i valori predefiniti negli altri campi.
+   * Select l&#39;operazione **[!UICONTROL Insertion]** e lasciare i valori predefiniti negli altri campi.
 
      ![](assets/s_ncs_user_import_example04_01.png)
 

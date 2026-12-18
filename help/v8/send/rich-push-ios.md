@@ -25,16 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 7%
+source-wordcount: '1373'
+ht-degree: 6%
 ---
 # Progettare una consegna push iOS avanzata {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire i contenuti push avanzati di iOS con i modelli Predefinito, Base, Carosello e Timer e impostare audio, badge e opzioni avanzate in modo da poter personalizzare ulteriormente le notifiche push.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->Prima di progettare una notifica push potenziata, è necessario configurare il connettore V2. Per la procedura dettagliata, consulta [questa pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application).
+>Prima di progettare una notifica push potenziata, è necessario configurare il connettore V2. Per la procedura dettagliata, consulta [questa pagina](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application).
 
 ## Definire il contenuto di una notifica iOS {#push-message}
 
@@ -190,7 +196,7 @@ Dopo aver definito il contenuto del messaggio, puoi utilizzare gli abbonati di p
 | **[!UICONTROL Clean Badge]** | Abilita questa opzione per aggiornare il valore del badge. |
 | **[!UICONTROL Value]** | Impostare un numero che verrà utilizzato per visualizzare direttamente sull&#39;icona dell&#39;applicazione il numero di nuove informazioni non lette. |
 | **[!UICONTROL Critical alert mode]** | Abilita questa opzione per aggiungere un suono alla notifica anche se il telefono dell’utente è impostato sulla modalità di attivazione o se l’iPhone è disattivato. |
-| **[!UICONTROL Name]** | Selezionare il suono che verrà riprodotto dal terminale mobile alla ricezione della notifica. |
+| **[!UICONTROL Name]** | Select il suono che il terminale mobile deve riprodurre quando viene ricevuta la notifica. |
 | **[!UICONTROL Volume]** | Impostare il volume dell&#39;audio da 0 a 100. I suoni devono essere inclusi nell&#39;applicazione e definiti al momento della creazione del servizio. |
 
 ### Opzioni avanzate {#notification-options}

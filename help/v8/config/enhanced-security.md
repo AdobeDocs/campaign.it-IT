@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Componente aggiuntivo Sicurezza avanzata di Campaign {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come impostare l&#39;integrazione della chiave gestita dal cliente sicura e il tunneling della rete privata virtuale sicura in modo da rendere più sicura la tua connessione di rete e fornire una maggiore sicurezza per le tue risorse.
+
+>[!ENDSHADEBOX]
 
 Questa pagina fa parte delle [linee guida per la configurazione protetta consigliata](security.md#public-guidance) da Adobe per Campaign v8, disponibili pubblicamente.
 

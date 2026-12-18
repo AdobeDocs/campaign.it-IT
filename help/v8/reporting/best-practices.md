@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
+source-wordcount: '899'
 ht-degree: 6%
 ---
 # Best practice per la generazione di rapporti{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come analizzare le tue esigenze di reporting, quindi ottimizzare il volume dei dati, le query e le prestazioni in modo da migliorare la creazione, l&#39;utilizzo e la durata di un rapporto.
+
+>[!ENDSHADEBOX]
 
 ## Analizzare le proprie esigenze{#analyzing-needs}
 
@@ -126,7 +130,7 @@ Inoltre, Adobe Campaign consiglia di apportare i seguenti miglioramenti:
 
   Per trovare rapidamente un campo indicizzato, osserva il nome della colonna nell’interfaccia di Adobe Campaign: se il campo è indicizzato, la freccia di ordinamento è sottolineata in rosso.
 
-  Per ulteriori informazioni sugli indici, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Per ulteriori informazioni sugli indici, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Assicurati che il rapporto sia scalabile: il volume dei dati potrebbe aumentare in modo significativo nel tempo.
 

@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # Configurare la pipeline {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un progetto Adobe Developer, configurare l&#39;opzione pipeline e il parametro Consumer e convalidare la configurazione in modo che i trigger vengano utilizzati per il targeting da un flusso di lavoro della campagna che invia e-mail.
+
+>[!ENDSHADEBOX]
 
 I parametri di autenticazione come l’ID cliente, la chiave privata e l’endpoint di autenticazione sono configurati nei file di configurazione dell’istanza.
 
@@ -56,7 +62,7 @@ I trigger vengono utilizzati per il targeting da un flusso di lavoro della campa
 Prima di avviare questa configurazione, verifica di disporre di:
 
 * Un progetto Adobe Developer
-* Un ID organizzazione valido. Per trovare l&#39;ID organizzazione, fare riferimento a [questa pagina](https://experienceleague.adobe.com/it/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* Un ID organizzazione valido. Per trovare l&#39;ID organizzazione, fare riferimento a [questa pagina](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * Accesso per sviluppatori all’organizzazione
 * Una configurazione dei trigger valida in Adobe Analytics
 
@@ -66,7 +72,7 @@ Autenticazione richiesta perché la pipeline è ospitata in [!DNL Adobe CX Enter
 
 Abilita la tua organizzazione con i token di account Adobe Developer per l’integrazione Triggers.
 
-Scopri come creare il tuo account tecnico Adobe in [questa pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. È necessario selezionare **[!UICONTROL Adobe Analytics]** durante l&#39;aggiunta dell&#39;API alle credenziali di Adobe Developer.
+Scopri come creare il tuo account tecnico Adobe in [questa pagina](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. È necessario selezionare **[!UICONTROL Adobe Analytics]** durante l&#39;aggiunta dell&#39;API alle credenziali di Adobe Developer.
 
 ## Passaggio 2: configurare l’opzione pipeline {#configuring-nmspipeline}
 

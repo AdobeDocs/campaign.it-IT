@@ -36,12 +36,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '650'
-ht-degree: 3%
+source-wordcount: '686'
+ht-degree: 2%
 ---
 # Utilizzare una tabella dei destinatari personalizzata{#gs-ac-custom-recipient}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri quando utilizzare una tabella dei destinatari personalizzata in modo da evitare flussi di aggiornamento da e verso il database di Campaign, come configurare la tua istanza e quali consigli e limitazioni applicare.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign viene fornito con una tabella di profilo integrata: **nmsRecipient**. Questa tabella contiene una serie di campi e tabelle predefiniti che possono essere facilmente estesi. Ulteriori informazioni su questa tabella sono disponibili nella [tabella del profilo incorporata](datamodel.md#ootb-profiles).
 

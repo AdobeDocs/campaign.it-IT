@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '407'
+source-wordcount: '450'
 ht-degree: 1%
 ---
 # Estrazione dati (file){#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come assegnare un nome al file di output, selezionare i dati e aggiungere colonne con funzioni di aggregazione e aggiungere un processo di post-elaborazione per comprimere o crittografare i file in modo da poter estrarre i dati da una tabella del flusso di lavoro in un file esterno.
+
+>[!ENDSHADEBOX]
 
 È possibile estrarre dati da una tabella del flusso di lavoro in un file esterno utilizzando l&#39;attività **[!UICONTROL Data extraction (file)]**.
 

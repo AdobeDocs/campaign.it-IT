@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1238'
 ht-degree: 0%
 ---
 # Gestione della presentazione delle offerte{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare e fare riferimento a una regola di presentazione delle offerte e impostarne i criteri di applicazione, il periodo e le proposte da conteggiare, in modo da poter escludere le offerte in base alla cronologia delle proposte già effettuate.
+
+>[!ENDSHADEBOX]
 
 ## Panoramica delle regole di presentazione {#presentation-rules-overview}
 
@@ -87,7 +91,7 @@ Nella scheda **[!UICONTROL Offer presentation]** è necessario specificare per l
 
 >[!NOTE]
 >
->È inoltre possibile utilizzare tabelle non standard. Se desideri utilizzare una dimensione di targeting specifica, dovrai creare tabelle e un ambiente dedicato utilizzando la mappatura di destinazione. Per ulteriori informazioni, consulta [Creazione di un ambiente di offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} (documentazione di Campaign v8).
+>È inoltre possibile utilizzare tabelle non standard. Se desideri utilizzare una dimensione di targeting specifica, dovrai creare tabelle e un ambiente dedicato utilizzando la mappatura di destinazione. Per ulteriori informazioni, consulta [Creazione di un ambiente di offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} (documentazione di Campaign v8).
 
 ### Periodo {#period}
 

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
+source-wordcount: '1606'
 ht-degree: 3%
 ---
 # Inviare un’offerta{#send}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire le offerte in una consegna, selezionare una categoria o dei temi in modo da poter perfezionare la scelta delle offerte da parte del motore e presentare le offerte nei flussi di lavoro con le attività Arricchimento, Motore di offerta e Offerte in base alle celle.
+
+>[!ENDSHADEBOX]
 
 Affinché un&#39;offerta possa essere selezionata dal motore di offerta, deve essere approvata e disponibile in un ambiente **Live**. [Ulteriori informazioni](interaction-offer.md#approve-offers)
 
@@ -43,7 +50,7 @@ Per inserire le proposte di offerta in una consegna, segui i passaggi seguenti:
 
    ![Invia e-mail con il pulsante Offerte, aprendo la finestra di dialogo Gestione offerte con un campo Spazio offerte vuoto](assets/offer_delivery_001.png)
 
-1. Seleziona lo spazio corrispondente all’ambiente delle offerte.
+1. Select lo spazio corrispondente all’ambiente delle offerte.
 
    ![Elenco a discesa dello spazio dell&#39;offerta nella finestra di dialogo Gestione delle offerte in cui sono elencati gli spazi dell&#39;offerta e-mail disponibili](assets/offer_delivery_002.png)
 
@@ -57,7 +64,7 @@ Per inserire le proposte di offerta in una consegna, segui i passaggi seguenti:
 
    ![Finestra di dialogo Gestione delle offerte con il campo Numero di proposte per messaggio impostato su 2](assets/offer_delivery_005.png)
 
-1. Selezionare l&#39;opzione **[!UICONTROL Exclude non-eligible recipients]** se necessario. [Ulteriori informazioni](#parameters-for-calling-offer-engine)
+1. Select l&#39;opzione **[!UICONTROL Exclude non-eligible recipients]**, se necessario. [Ulteriori informazioni](#parameters-for-calling-offer-engine)
 
    ![Finestra di dialogo Gestione delle offerte con l&#39;opzione Escludi destinatari non idonei selezionata](assets/offer_delivery_006.png)
 
@@ -93,7 +100,7 @@ Diverse attività di flusso di lavoro ti consentono di definire il modo in cui v
 
 ### Arricchimento {#enrichment}
 
-L&#39;attività **Enrichment** ti consente di aggiungere offerte o collegamenti alle offerte per i destinatari della consegna.[Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html?lang=it){target="_blank"}.
+L&#39;attività **Enrichment** ti consente di aggiungere offerte o collegamenti alle offerte per i destinatari della consegna.[Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html){target="_blank"}.
 
 Ad esempio, puoi arricchire i dati di una query del destinatario prima di una consegna.
 
@@ -110,7 +117,7 @@ Dopo aver configurato l&#39;attività **Query**:
 
 1. Aggiungi e apri un&#39;attività **Enrichment**.
 1. Nella scheda **[!UICONTROL Enrichment]**, selezionare **[!UICONTROL Add data]**.
-1. Selezionare **[!UICONTROL An offer proposition]** nei tipi di dati da aggiungere.
+1. Select **[!UICONTROL An offer proposition]** nei tipi di dati da aggiungere.
 
    ![Creazione guidata dati aggiuntivi con l&#39;opzione di proposta di offerta selezionata](assets/int_enrichment_offer2.png)
 
@@ -170,7 +177,7 @@ Tuttavia, è possibile memorizzare queste informazioni come segue:
 
 1. Aggiungi le colonne **[!UICONTROL @rank]** per la classificazione e **[!UICONTROL @weight]** per il peso dell&#39;offerta.
 
-   ![Finestra di dialogo Seleziona colonne aggiuntive con le colonne di output Peso e Classificazione aggiunte nella proposta](assets/ita_enrichment_rankweight_2.png)
+   ![Finestra di dialogo delle colonne aggiuntive di Select con le colonne di output Peso e Classificazione aggiunte nella proposta](assets/ita_enrichment_rankweight_2.png)
 
 1. Conferma l’aggiunta e salva il flusso di lavoro.
 
@@ -180,7 +187,7 @@ La consegna memorizza automaticamente la classificazione e il peso delle offerte
 
 L&#39;attività **[!UICONTROL Offer engine]** consente inoltre di specificare una chiamata al motore di offerta prima della consegna.
 
-Per ulteriori informazioni sull&#39;attività del **motore di offerta**, consulta [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html?lang=it){target="_blank"}.
+Per ulteriori informazioni sull&#39;attività del **motore di offerta**, consulta [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html){target="_blank"}.
 
 Questa attività funziona sullo stesso principio dell&#39;attività **Enrichment** con una chiamata al motore, arricchendo i dati della popolazione in entrata con un&#39;offerta calcolata dal motore, prima di una consegna.
 
@@ -203,7 +210,7 @@ Dopo aver configurato l&#39;attività **Query**:
 
 L&#39;attività **[!UICONTROL Offers by cell]** consente di distribuire il gruppo in entrata (ad esempio da una query) in più segmenti e di specificare un&#39;offerta da presentare per ciascuno di questi segmenti.
 
-Per ulteriori informazioni sull&#39;attività **Offerta per cella**, fare riferimento a [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=it){target="_blank"}.
+Per ulteriori informazioni sull&#39;attività **Offerta per cella**, fare riferimento a [questa pagina](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html){target="_blank"}.
 
 A questo scopo, utilizza il seguente processo:
 

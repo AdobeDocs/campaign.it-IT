@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # Estensione esemplificativa{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come estendere lo schema nms:interaction con nuovi attributi, utilizzarli nei criteri di idoneità e farvi riferimento nelle chiamate di SOAP in modo da poter arricchire i criteri di idoneità delle offerte.
+
+>[!ENDSHADEBOX]
 
 Nel caso di un contatto in entrata (call center o sito web), le offerte più rilevanti sono suggerite a un determinato contatto utilizzando una serie di regole di idoneità. Per arricchire i criteri di idoneità delle offerte, estendere lo schema **nms:interaction**.
 
@@ -49,4 +53,4 @@ Nel caso di un contatto in entrata (call center o sito web), le offerte più ril
 
   ![Editor query di idoneità con i campi Codice paese e Interazione ultima pagina visitata selezionabili come criteri.](assets/s_ncs_configuration_offer_context.png)
 
-* Durante la configurazione delle chiamate di SOAP, inserisci l&#39;elemento XML **context** per fare riferimento alle informazioni di contesto aggiunte nello schema di interazione. Per ulteriori informazioni, consulta [Integrazione tramite SOAP (lato server)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"} (documentazione di Campaign v8).
+* Durante la configurazione delle chiamate di SOAP, inserisci l&#39;elemento XML **context** per fare riferimento alle informazioni di contesto aggiunte nello schema di interazione. Per ulteriori informazioni, consulta [Integrazione tramite SOAP (lato server)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"} (documentazione di Campaign v8).

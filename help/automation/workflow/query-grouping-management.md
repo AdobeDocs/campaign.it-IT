@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 3%
+source-wordcount: '367'
+ht-degree: 2%
 ---
 # Eseguire query tramite gestione dei raggruppamenti {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come aprire l&#39;editor di query generico, selezionare le colonne di output con un conteggio di chiave primaria e applicare Raggruppa per + Avere in modo da poter raggruppare i dati e selezionare gli elementi raggruppati.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, desideri eseguire una query per trovare tutti i domini e-mail target oltre 30 volte durante le consegne precedenti.
 

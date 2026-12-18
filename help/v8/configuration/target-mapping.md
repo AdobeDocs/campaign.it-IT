@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # Mappatura del target{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare gli schemi collegati alla tabella personalizzata, eseguire l&#39;assistente alla creazione della mappatura di destinazione e utilizzare la mappatura come destinazione di una consegna in modo da poter utilizzare la tabella personalizzata.
+
+>[!ENDSHADEBOX]
 
 La creazione della mappatura target è necessaria in due casi:
 
@@ -50,7 +56,7 @@ A questo scopo, esegui i seguenti passaggi:
 
 1. Crea un nuovo schema di dati che integra i campi della tabella personalizzata che desideri utilizzare.
 
-   Per ulteriori informazioni, fare riferimento a [Riferimento schema (xtk:srcSchema)](https://experienceleague.adobe.com/it/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+   Per ulteriori informazioni, fare riferimento a [Riferimento schema (xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
    Nel nostro esempio, creeremo uno schema cliente, una tabella molto semplice contenente i seguenti campi: ID, nome, cognome, indirizzo e-mail, numero di telefono cellulare. L’obiettivo è quello di poter inviare avvisi e-mail o SMS alle persone memorizzate in questa tabella.
 

@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 
 # Opzione pipeline NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come impostare l&#39;opzione NmsPipeline_Config con i nomi dei trigger o un carattere jolly e assegnare un parametro consumer univoco a ogni ambiente in modo da poter inviare una copia del messaggio a ogni istanza.
+
+>[!ENDSHADEBOX]
 
 Una volta completata l&#39;autenticazione, [!DNL pipelined] può recuperare gli eventi ed elaborarli. Elabora solo i trigger configurati in Adobe Campaign, ignorando gli altri. Il trigger deve essere stato generato da Analytics e inviato in precedenza alla pipeline.
 È inoltre possibile configurare l’opzione con un carattere jolly per acquisire tutti i trigger, indipendentemente dal nome.

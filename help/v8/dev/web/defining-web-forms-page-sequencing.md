@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '977'
 ht-degree: 0%
 ---
 # Definire la sequenza di pagine dei moduli web{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come inserire un collegamento a un&#39;altra pagina o modulo, utilizzare la casella Test e aggiungere script in modo da poter sequenziare un modulo e visualizzare pagine diverse a seconda delle risposte fornite dagli utenti.
+
+>[!ENDSHADEBOX]
 
 Il modulo può contenere una o più pagine. Viene creato tramite un diagramma che consente di sequenziare le pagine, testare, eseguire script, passare da una pagina all’altra e registrare i passaggi. La modalità di progettazione dei diagrammi globali è la stessa di un flusso di lavoro di Campaign.
 
@@ -114,7 +118,7 @@ Nel diagramma del modulo inserire una casella di prova per definire le condizion
 
 ![Finestra di dialogo di test con i rami Ordini +10 e Ordini 1—>9 e finestra di dialogo Modifica ramo che definiscono le relative condizioni.](assets/s_ncs_admin_survey_test_ex2.png)
 
-Selezionare l&#39;opzione **[!UICONTROL Activate the default branching]** per aggiungere una transizione per i casi in cui nessuna delle condizioni è vera. Questa opzione non è necessaria se le condizioni definite riguardano tutti i casi possibili.
+Select l&#39;opzione **[!UICONTROL Activate the default branching]** per aggiungere una transizione nei casi in cui nessuna delle condizioni è vera. Questa opzione non è necessaria se le condizioni definite riguardano tutti i casi possibili.
 
 Quindi, definisci la sequenza di pagine quando una delle due condizioni è vera, ad esempio:
 

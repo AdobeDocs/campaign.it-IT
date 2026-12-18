@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1473'
 ht-degree: 7%
 ---
 # Configurare e inviare la consegna {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come impostare la priorità di consegna, inviarla utilizzando più scaglioni, confermare la consegna e pianificare l&#39;invio in modo da bilanciare il carico ed evitare di sollecitare eccessivamente una popolazione.
+
+>[!ENDSHADEBOX]
 
 Accedi ai parametri di consegna per configurare altre impostazioni e definire la modalità di invio dei messaggi. Puoi definire la consegna [priority](#delivery-priority), configurare [scaglioni](#sending-using-multiple-waves) e verificare l&#39;invio della consegna. Al termine della configurazione, puoi confermare l&#39;invio come descritto in [Conferma la consegna](#confirm-delivery). I messaggi vengono quindi inviati immediatamente o in base alla [pianificazione](#schedule-delivery-sending) della consegna.
 
@@ -54,7 +61,7 @@ Utilizzare l&#39;opzione **[!UICONTROL Test SMTP delivery]** per verificare l&#3
 >
 >* Questa opzione non deve essere impostata nel mid-sourcing.
 >
->* Ulteriori informazioni sulla configurazione del server SMTP nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html?lang=it#smtp-relay){target="_blank"}.
+>* Ulteriori informazioni sulla configurazione del server SMTP nella [documentazione di Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html#smtp-relay){target="_blank"}.
 
 ## Inviare in più scaglioni {#sending-using-multiple-waves}
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # Modificare i contenuti{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come definire le condizioni di visibilità, collegare i campi del modulo ai campi del database e aggiungere azioni e collegamenti in modo da poter visualizzare gli elementi della pagina in base a una condizione.
+
+>[!ENDSHADEBOX]
 
 ## Definizione di una condizione di visibilità {#defining-a-visibility-condition}
 
@@ -47,7 +51,7 @@ Per aggiungere una condizione di visibilità, selezionare un blocco e immetterla
 
 >[!NOTE]
 >
->La modifica avanzata delle espressioni è presentata in [questa pagina](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
+>La modifica avanzata delle espressioni è presentata in [questa pagina](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} (documentazione di Campaign v8).
 
 ![Finestra di dialogo dell&#39;editor di espressioni con l&#39;elenco Campi disponibili, l&#39;elenco delle funzioni e il pulsante Inserisci](assets/dce_popup_visibilitycondition.png)
 
@@ -173,7 +177,7 @@ L&#39;opzione **Collega a un&#39;applicazione Web** consente di accedere a un&#3
 
 ![Inserisci una finestra di dialogo di collegamento per un&#39;applicazione Web con l&#39;applicazione Web e i campi di destinazione](assets/dce_toolbar_imgblock_appweb.png)
 
-Selezionare l&#39;applicazione Web dal campo corrispondente.
+Select l&#39;applicazione Web dal campo corrispondente.
 
 L&#39;elenco delle applicazioni Web suggerite corrisponde alle applicazioni disponibili nel nodo **[!UICONTROL Resources > Online > Web Applications]**.
 
@@ -237,7 +241,7 @@ Per inserire un&#39;immagine, seleziona un blocco di tipo Immagine e fai clic su
 
 ![Barra degli strumenti per blocchi di immagini con l&#39;icona Immagine evidenziata per l&#39;inserimento di un&#39;immagine](assets/dce_insert_image.png)
 
-Selezionare un file di immagine salvato localmente.
+Select un file di immagine salvato localmente.
 
 ![Finestra di dialogo per la selezione delle immagini con il pulsante Sfoglia per scegliere un file di immagine locale](assets/dce_popup_imgupload.png)
 
@@ -280,4 +284,4 @@ L&#39;opzione **Blocco Personalization** consente di inserire blocchi dinamici e
 
 Una volta inserito, il nome del blocco di personalizzazione viene visualizzato nell’editor ed evidenziato in giallo. Viene adattato automaticamente al profilo del destinatario quando viene generata la personalizzazione.
 
-Per ulteriori informazioni sui blocchi di personalizzazione incorporati e su come definire blocchi di personalizzazione personalizzati, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=it){target="_blank"}.
+Per ulteriori informazioni sui blocchi di personalizzazione incorporati e su come definire blocchi di personalizzazione personalizzati, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}.

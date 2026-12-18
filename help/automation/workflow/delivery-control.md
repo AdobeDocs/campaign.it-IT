@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 2%
+source-wordcount: '215'
+ht-degree: 1%
 ---
 # Controllo della consegna{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come avviare, mettere in pausa o interrompere una consegna e generare una transizione in uscita in modo da evitare di ripetere i passaggi già eseguiti da un&#39;attività del flusso di lavoro precedente al momento del suo avvio.
+
+>[!ENDSHADEBOX]
 
 Un&#39;azione di tipo **Controllo di consegna** consente di avviare, mettere in pausa o interrompere una consegna.
 

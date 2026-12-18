@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1364'
 ht-degree: 1%
 ---
 # Casi di utilizzo dei rapporti di analisi {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare l&#39;Assistente all&#39;analisi descrittiva per esplorare una popolazione, analizzare dati qualitativi e quantitativi e analizzare i registri di tracciamento dei destinatari in modo da poter generare rapporti su altre tabelle di lavoro.
+
+>[!ENDSHADEBOX]
 
 ## Analisi di una popolazione {#analyzing-a-population}
 

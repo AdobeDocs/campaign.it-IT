@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 22%
+source-wordcount: '484'
+ht-degree: 21%
 ---
 # Utilizzare le mappature target{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come rivedere le mappature di destinazione integrate e creare una mappatura di destinazione personalizzata in modo da poter indirizzare le consegne su una tabella dei destinatari personalizzata o su una dimensione di filtro diversa.
+
+>[!ENDSHADEBOX]
 
 Per impostazione predefinita, i modelli di consegna e-mail e SMS sono destinati a **[!UICONTROL Recipients]**. La mappatura di destinazione utilizza pertanto i campi della tabella **nms:recipient**.
 
@@ -79,7 +86,7 @@ la procedura guidata per la creazione di Adobe Campaign target mapping consente 
 
 1. Crea una nuova mappatura di destinazione e seleziona lo schema personalizzato come dimensione di targeting.
 
-   ![Selezionare il passaggio della dimensione di targeting della nuova procedura guidata di mappatura destinazione, con Contratti della dimensione di targeting e Client etichette.](assets/new-target-mapping.png)
+   ![Passaggio dimensione targeting Select della nuova procedura guidata di mappatura destinazione, con Client etichette e Contratti dimensione targeting.](assets/new-target-mapping.png)
 
 
 1. Indica i campi in cui sono memorizzate le informazioni del profilo: cognome, nome, e-mail, indirizzo, ecc.

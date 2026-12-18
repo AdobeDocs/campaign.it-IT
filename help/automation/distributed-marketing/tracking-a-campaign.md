@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 1%
+source-wordcount: '610'
+ht-degree: 0%
 ---
 # Tracciare una campagna{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come filtrare i pacchetti, modificarli, annullarli e reinizializzare un pacchetto in modo da poter tenere traccia degli ordini delle campagne in base all&#39;entità e allo stato locali.
+
+>[!ENDSHADEBOX]
 
 Gli operatori di entità centrali possono tenere traccia degli ordini delle campagne nell’elenco dei pacchetti di campagne.
 

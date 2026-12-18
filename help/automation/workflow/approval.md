@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
+source-wordcount: '646'
 ht-degree: 0%
 ---
 # Approvazione{#approval}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come assegnare un&#39;attività Approvazione agli operatori, personalizzare il messaggio ricevuto e definire le possibili risposte in modo da consentire al flusso di lavoro di eseguire altre attività in attesa di una risposta.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività **Approval** richiede la partecipazione di un operatore. All’operatore viene assegnata un’attività e può rispondere tramite e-mail, utilizzando la pagina web collegata nel messaggio e-mail o tramite la console.
 

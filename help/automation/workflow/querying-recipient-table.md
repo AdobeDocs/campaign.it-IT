@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '528'
+source-wordcount: '564'
 ht-degree: 2%
 ---
 # Eseguire una query sulla tabella dei destinatari {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come scegliere le colonne di output, ordinare i risultati, combinare le condizioni di filtro e visualizzare in anteprima i risultati della query nell&#39;editor di query generico in modo da poter recuperare i destinatari che soddisfano diverse condizioni.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo recuperare i nomi e le e-mail dei destinatari il cui dominio e-mail è &quot;orange.co.uk&quot; e che non vivono a Londra.
 

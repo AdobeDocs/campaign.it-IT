@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '435'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # Limitare la visualizzazione di dati personali{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come applicare l&#39;attributo accessibleIf ai campi dello schema e proteggere le tabelle di registro in modo da poter nascondere le informazioni personali dei destinatari agli utenti del marketing e impedire l&#39;utilizzo improprio dei dati.
+
+>[!ENDSHADEBOX]
 
 ## Panoramica {#overview}
 

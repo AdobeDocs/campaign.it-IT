@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '688'
 ht-degree: 0%
 ---
 # Caso d’uso: visualizzare un rapporto sulle risposte a un sondaggio online{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un flusso di lavoro che raccoglie le risposte ai sondaggi in un elenco, crea un cubo dall&#39;elenco e crea un report con una tabella pivot che ti consenta di visualizzare la suddivisione delle risposte.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '457'
 ht-degree: 10%
 ---
 # Creare contenuti condizionali{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare contenuto condizionale con if, else e else if espressioni e creare un messaggio e-mail multilingue in modo da poter creare una personalizzazione avanzata.
+
+>[!ENDSHADEBOX]
 
 Configurando i campi di contenuto condizionale puoi creare una personalizzazione avanzata. I blocchi di testo completi e/o le immagini vengono sostituiti quando viene soddisfatta una particolare condizione.
 
@@ -48,13 +54,13 @@ Per creare contenuto condizionale in base al valore di un campo, effettua le seg
 
 1. Immettere i parametri dell&#39;espressione **if**.
 
-   * Selezionare il primo elemento dell&#39;espressione, **`<FIELD>`**, quindi fare clic sull&#39;icona di personalizzazione per sostituirlo con il campo di test.
+   * Select il primo elemento dell&#39;espressione, **`<FIELD>`**, e fare clic sull&#39;icona di personalizzazione per sostituirlo con il campo di test.
    * Sostituire **`<VALUE>`** con il valore del campo per il quale verrà soddisfatta la condizione. Questo valore deve essere racchiuso tra virgolette.
    * Specifica il contenuto da inserire quando la condizione viene soddisfatta. Può trattarsi di un testo, un’immagine, un modulo, un collegamento ipertestuale, ecc.
 
    ![Condizione in un messaggio e-mail](assets/condition-in-email.png)
 
-1. Fare clic sulla scheda **[!UICONTROL Preview]** per visualizzare il contenuto del messaggio in base al destinatario della consegna. Seleziona un destinatario per il quale la condizione è true per verificare il contenuto. Quindi seleziona un altro destinatario per il quale è false e controlla di nuovo.
+1. Fare clic sulla scheda **[!UICONTROL Preview]** per visualizzare il contenuto del messaggio in base al destinatario della consegna. Select è un destinatario la cui condizione è true per verificare il contenuto. Quindi seleziona un altro destinatario per il quale è false e controlla di nuovo.
 
 Puoi aggiungere altri casi e definire contenuti diversi in base ai valori di uno o più campi. Per eseguire questa operazione, utilizzare **[!UICONTROL Conditional content > Else]** e **[!UICONTROL Conditional content > Else if]**. Queste espressioni sono configurate nello stesso modo dell&#39;espressione **if**.
 
@@ -99,4 +105,4 @@ Nell’esempio seguente, scopri come creare un’e-mail multilingue. Il contenut
 
 Scopri come aggiungere contenuti condizionali a una consegna sull’esempio di una newsletter multilingue.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446719?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12)

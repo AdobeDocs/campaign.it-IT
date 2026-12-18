@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 3%
+source-wordcount: '471'
+ht-degree: 2%
 ---
 # Gestione dati SQL{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come verificare i prerequisiti, configurare l&#39;attività di gestione dei dati SQL e utilizzare gli esempi di script in modo da poter scrivere script SQL personalizzati per creare e popolare le tabelle di lavoro.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Gestione dati SQL** consente di scrivere script SQL personalizzati per creare e popolare tabelle di lavoro.
 
@@ -57,7 +63,7 @@ Per ulteriori dettagli e best practice, consulta [Codice SQL](sql-code-and-javas
 ## Configurazione dell&#39;attività di gestione dati SQL {#configuring-the-sql-data-management-activity}
 
 1. Specificare l&#39;attività **[!UICONTROL Label]**.
-1. Seleziona **[!UICONTROL External account]** da utilizzare, quindi seleziona **[!UICONTROL Outbound schema]** collegato a questo account esterno.
+1. Select **[!UICONTROL External account]** da utilizzare, quindi selezionare **[!UICONTROL Outbound schema]** collegato a questo account esterno.
 
    >[!CAUTION]
    >

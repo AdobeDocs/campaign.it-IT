@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # Azioni sui rapporti{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come esportare un report in formato Excel, PDF o OpenOffice, stamparlo e creare archivi di report in modo da poter visualizzare il report in vari periodi.
+
+>[!ENDSHADEBOX]
 
 Quando visualizzi un rapporto, la barra degli strumenti ti consente di eseguire un certo numero di azioni. Tali informazioni sono descritte di seguito.
 
@@ -102,9 +106,9 @@ In alcune istanze, il valore predefinito **maxMB** (**SKMS** per le istanze ospi
 
 Per applicare le modifiche apportate alla configurazione, è necessario riavviare il servizio **nlserver**.
 
-Per ulteriori informazioni sul file **serverConf.xml**, vedere [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Per ulteriori informazioni sul file **serverConf.xml**, vedere [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Per ulteriori informazioni sul servizio **nlserver**, vedere [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Per ulteriori informazioni sul servizio **nlserver**, vedere [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Stampare un rapporto {#printing-a-report}
 

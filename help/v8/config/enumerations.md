@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '854'
 ht-degree: 1%
 ---
 # Utilizzare le enumerazioni {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare i tipi di enumerazioni e impostare la pulizia degli alias in modo da standardizzare i valori dei campi, rendere più coerente l&#39;immissione dei dati e semplificare le query.
+
+>[!ENDSHADEBOX]
 
 Un’enumerazione (detta anche elenco dettagliato) è un elenco predefinito di valori che è possibile utilizzare per compilare determinati campi. Le enumerazioni consentono di standardizzare i valori dei campi, rendendo più coerente l&#39;immissione dei dati e semplificando le query.
 
@@ -102,14 +108,14 @@ Per tutti i campi basati su questa enumerazione, quando un utente immette il val
 
    ![Convertire un valore in un alias](assets/convert-into-aliases.png)
 
-1. Selezionare i valori da convertire in alias e fare clic su **[!UICONTROL Next]**.
+1. Select i valori da convertire in alias e fare clic su **[!UICONTROL Next]**.
 1. Fare clic su **[!UICONTROL Start]** per eseguire la conversione.
 
    Al termine dell&#39;esecuzione, gli alias vengono aggiunti all&#39;elenco nella scheda **Alias**. È possibile associare un valore corretto per sostituire le voci errate. Per eseguire questa operazione:
 
-1. Selezionate un valore da pulire.
+1. Select un valore da pulire.
 1. Fare clic sul pulsante **Dettagli...**.
-1. Seleziona il nuovo valore nell’elenco a discesa.
+1. Select il nuovo valore nell’elenco a discesa.
 
    ![Crea un nuovo alias](assets/define-new-alias.png)
 

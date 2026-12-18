@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 2%
+source-wordcount: '374'
+ht-degree: 1%
 ---
 # Unione{#union}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come combinare i risultati di più query con un&#39;attività Union, scegliere il metodo di riconciliazione Solo chiavi e limitare la dimensione della popolazione finale in modo da poter raggruppare i risultati in un&#39;unica destinazione.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Union]** raggruppa il risultato di diverse attività in entrata in un&#39;unica destinazione. Il target viene creato con tutti i risultati ricevuti: tutte le attività precedenti devono quindi essere completate affinché l&#39;unione possa essere eseguita.
 
@@ -40,7 +46,7 @@ Nell’esempio seguente, i risultati di due query sono stati combinati per aggio
 
 1. Inserire un&#39;attività di tipo **[!UICONTROL Union]** subito dopo le due query e prima di un&#39;attività di tipo aggiornamento dell&#39;elenco, quindi aprirla.
 1. È possibile immettere un&#39;etichetta.
-1. Selezionare il metodo di riconciliazione **[!UICONTROL Keys only]** poiché, in questo esempio, il gruppo risultante dalle query contiene dati coerenti.
+1. Select il metodo di riconciliazione **[!UICONTROL Keys only]** poiché, in questo esempio, la popolazione risultante dalle query contiene dati coerenti.
 1. Se hai aggiunto dati aggiuntivi per le query, puoi decidere di mantenere solo i dati condivisi.
 1. Se si desidera limitare la dimensione della popolazione finale, selezionare l&#39;opzione **[!UICONTROL Limit size of generated population]**.
 

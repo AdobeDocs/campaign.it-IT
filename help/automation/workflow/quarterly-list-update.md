@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
+source-wordcount: '326'
 ht-degree: 4%
 ---
 # Aggiornamento dell’elenco trimestrale tramite una query incrementale {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare una cronologia su una query incrementale, pianificarne l&#39;esecuzione ricorrente e aggiornare un elenco in modo da poter intervallare la frequenza di idoneità dei destinatari.
+
+>[!ENDSHADEBOX]
 
 Nell&#39;esempio seguente viene utilizzata una [query incrementale](incremental-query.md) per aggiornare automaticamente un elenco di destinatari. Questi destinatari sono destinatari delle campagne di marketing stagionali.
 

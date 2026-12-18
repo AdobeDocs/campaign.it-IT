@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '570'
 ht-degree: 3%
 ---
 # Raccogliere dati da analizzare{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come raccogliere i dati dei report da uno schema di database, un elenco importato o un cubo e filtrare le query per evitare di eseguire query sull&#39;intero database.
+
+>[!ENDSHADEBOX]
 
 I dati da utilizzare per la creazione del report possono essere selezionati direttamente nella pagina del report (per ulteriori informazioni, consulta [Utilizzo del contesto](using-the-context.md)) o raccolti tramite una o più query.
 

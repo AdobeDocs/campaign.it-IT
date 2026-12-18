@@ -33,16 +33,22 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1613'
 ht-degree: 2%
 ---
 # Creare consegne LINE
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come impostare il canale LINE, creare una consegna, definire il tipo di contenuto e accedere ai rapporti in modo da poter inviare messaggi LINE e misurare l&#39;efficacia della consegna.
+
+>[!ENDSHADEBOX]
+
 LINE è un’applicazione per la messaggistica istantanea gratuita, chiamate vocali e video, disponibile su tutti i dispositivi mobili e su PC. Puoi utilizzare Adobe Campaign per inviare messaggi LINE.
 
-È inoltre possibile combinare [!DNL LINE] con il modulo dei messaggi transazionali per inviare messaggi in tempo reale sull&#39;app [!DNL LINE] installata nei dispositivi mobili di consumo. Per ulteriori informazioni, consulta questa [pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) nella documentazione di Campaign Classic v7.
+È inoltre possibile combinare [!DNL LINE] con il modulo dei messaggi transazionali per inviare messaggi in tempo reale sull&#39;app [!DNL LINE] installata nei dispositivi mobili di consumo. Per ulteriori informazioni, consulta questa [pagina](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) nella documentazione di Campaign Classic v7.
 
 ![Conversazione nell&#39;app LINE con un messaggio di testo ricevuto da un account di un negozio](assets/line_message.png)
 
@@ -73,7 +79,7 @@ Per creare il servizio [!DNL LINE]:
 
 1. Aggiungi **[!UICONTROL Label]** e **[!UICONTROL Internal name]** al nuovo servizio.
 
-1. Selezionare **[!UICONTROL LINE]** dal menu a discesa **[!UICONTROL Type]**.
+1. Select **[!UICONTROL LINE]** dal menu a discesa **[!UICONTROL Type]**.
 
    ![Finestra di dialogo per la creazione del servizio con LINE selezionata nel menu a discesa Tipo](assets/line_service_2.png)
 
@@ -87,7 +93,7 @@ Dopo aver creato il servizio [!DNL LINE], devi configurare l&#39;account esterno
 
 1. Nella struttura ad albero **[!UICONTROL Administration]** > **[!UICONTROL Platform]**, fare clic sulla scheda **[!UICONTROL External Accounts]**.
 
-1. Selezionare l&#39;account esterno predefinito **[!UICONTROL LINE V2 routing]**.
+1. Select l&#39;account esterno predefinito **[!UICONTROL LINE V2 routing]**.
 
    ![Elenco account esterni con l&#39;account di routing LINE V2 predefinito selezionato](assets/line_config.png)
 
@@ -120,7 +126,7 @@ Per creare una consegna [!DNL LINE], è necessario seguire questi passaggi:
 
    ![Elenco delle consegne nella scheda Campagne con il pulsante Crea evidenziato](assets/line_message_07.png)
 
-1. Seleziona il modello di consegna **[!UICONTROL LINE V2 delivery]**.
+1. Modello di consegna di Select **[!UICONTROL LINE V2 delivery]**.
 
    ![Finestra di dialogo per una nuova consegna con il modello di consegna LINE V2 selezionato](assets/line_message_01.png)
 
@@ -136,11 +142,11 @@ Per creare una consegna [!DNL LINE], è necessario seguire questi passaggi:
 
 1. Fai clic su **[!UICONTROL Add]** per selezionare **[!UICONTROL Delivery target population]**.
 
-   ![Finestra di dialogo Seleziona destinazione, scheda Destinazione principale, con il pulsante Aggiungi per la popolazione target della consegna](assets/line_message_09.png)
+   ![Finestra di dialogo di destinazione di Select, scheda Destinazione principale, con il pulsante Aggiungi per la popolazione target della consegna](assets/line_message_09.png)
 
 1. Scegliere se si desidera eseguire il targeting diretto di [!DNL LINE] sottoscrittori o se si desidera eseguire il targeting degli utenti in base alla sottoscrizione di [!DNL LINE] e fare clic su **[!UICONTROL Next]**. In questo esempio abbiamo selezionato **[!UICONTROL By LINE V2 subscription]**.
 
-1. Seleziona **[!UICONTROL Line-V2]** nel menu a discesa **[!UICONTROL Folder]** e quindi il tuo servizio [!DNL LINE]. Fai clic su **[!UICONTROL Finish]** e quindi su **[!UICONTROL Ok]** per iniziare a personalizzare la consegna.
+1. Select **[!UICONTROL Line-V2]** nel menu a discesa **[!UICONTROL Folder]**, quindi il servizio [!DNL LINE]. Fai clic su **[!UICONTROL Finish]** e quindi su **[!UICONTROL Ok]** per iniziare a personalizzare la consegna.
 
    ![Finestra di dialogo elemento di destinazione con la cartella LINE-V2 e il servizio LINESVC selezionato](assets/line_message_10.png)
 
@@ -254,7 +260,7 @@ In questo esempio creeremo e configureremo un messaggio di testo e un’immagine
 
    ![Elenco delle consegne nella scheda Campagne con il pulsante Crea evidenziato](assets/line_usecase.png)
 
-1. Seleziona il modello di consegna **[!UICONTROL LINE V2 delivery]** e assegna un nome alla consegna.
+1. Select il modello di consegna **[!UICONTROL LINE V2 delivery]** e assegna un nome alla consegna.
 
    ![Finestra di dialogo per una nuova consegna con il modello di consegna LINE V2 selezionato nel menu a discesa](assets/line_usecase_01.png)
 
@@ -262,7 +268,7 @@ In questo esempio creeremo e configureremo un messaggio di testo e un’immagine
 
    Per ulteriori informazioni, vedere [Identificazione delle popolazioni target](../../start/create-message.md#target-population).
 
-   ![Consegna con il collegamento A e la finestra di dialogo Seleziona destinazione che mostra il pulsante Aggiungi per definire la popolazione target](assets/line_usecase_02.png)
+   ![Consegna con il collegamento A e la finestra di dialogo di destinazione di Select che mostra il pulsante Aggiungi per definire la popolazione target](assets/line_usecase_02.png)
 
 1. Fare clic su **[!UICONTROL Add]** per creare il messaggio e selezionare **[!UICONTROL Content type]**.
 

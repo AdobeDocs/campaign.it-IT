@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
+source-wordcount: '634'
 ht-degree: 2%
 ---
 # Importazione ed esportazione di tipi di pubblico{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come importare tipi di pubblico da Audience Manager in Adobe Campaign ed esportare un pubblico di Campaign con un flusso di lavoro in modo da poter trovare e utilizzare il nuovo pubblico dopo la sincronizzazione.
+
+>[!ENDSHADEBOX]
 
 ## Importare un pubblico {#importing-an-audience}
 
@@ -69,7 +73,7 @@ La sincronizzazione del processo di importazione richiede 24-36 ore, quando i se
 >
 >Se importi tipi di pubblico da Adobe Analytics ad Adobe Campaign, questi devono essere prima condivisi in Audience Manager. Questo processo richiede 12-24 ore, che devono essere aggiunte alla sincronizzazione di 24-36 ore con Campaign.
 >
->In questo caso specifico, l’arco temporale di condivisione del pubblico può essere fino a 60 ore. Per ulteriori informazioni sulla condivisione del pubblico di Adobe Analytics in Audience Manager, consulta la [documentazione di Adobe Analytics](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/seg-publish.html?lang=it){target="_blank"}.
+>In questo caso specifico, l’arco temporale di condivisione del pubblico può essere fino a 60 ore. Per ulteriori informazioni sulla condivisione del pubblico di Adobe Analytics in Audience Manager, consulta la [documentazione di Adobe Analytics](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/seg-publish.html){target="_blank"}.
 
 I dati del pubblico vengono completamente sostituiti ogni volta che vengono sincronizzati. È possibile importare solo i segmenti. I dati granulari, comprese coppie chiave-valore, caratteristiche e regole, non sono supportati.
 
@@ -91,7 +95,7 @@ Puoi esportare un pubblico da Adobe Campaign ad Audience Manager utilizzando un 
 
    Completare l&#39;operazione facendo clic sul simbolo di spunta in alto a destra della finestra, quindi sul pulsante **[!UICONTROL OK]**.
 
-1. Selezionare **[!UICONTROL AMC Data source]** per specificare il tipo di dati previsto. Lo schema viene determinato automaticamente.
+1. Select **[!UICONTROL AMC Data source]** per specificare il tipo di dati previsto. Lo schema viene determinato automaticamente.
 
    ![](assets/aam_export_audience_activity.png)
 
@@ -99,7 +103,7 @@ Puoi esportare un pubblico da Adobe Campaign ad Audience Manager utilizzando un 
 
 Il pubblico viene quindi esportato. L’attività Save audience dispone di due transizioni in uscita. La transizione principale contiene i destinatari esportati correttamente. La transizione aggiuntiva contiene i destinatari che non potevano essere mappati con un ID visitatore o un ID dichiarato.
 
-La sincronizzazione tra le soluzioni richiede 24-36 ore. Dopo questo periodo, potrai trovare il nuovo pubblico e riutilizzarlo in altre soluzioni [!DNL CX Enterprise]. Per ulteriori informazioni sull&#39;utilizzo di un pubblico condiviso di Adobe Campaign, consulta questa [documentazione](https://experienceleague.adobe.com/it/docs/core-services/interface/services/audiences/create){target="_blank"}.
+La sincronizzazione tra le soluzioni richiede 24-36 ore. Dopo questo periodo, potrai trovare il nuovo pubblico e riutilizzarlo in altre soluzioni [!DNL CX Enterprise]. Per ulteriori informazioni sull&#39;utilizzo di un pubblico condiviso di Adobe Campaign, consulta questa [documentazione](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/create){target="_blank"}.
 
 >[!NOTE]
 >

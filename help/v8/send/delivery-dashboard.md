@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 3%
 ---
 # Monitorare le consegne nell’interfaccia utente di Campaign {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere all&#39;elenco di consegna, utilizzare le schede del dashboard di consegna e risolvere i problemi relativi alle consegne lente in modo da poter monitorare le consegne e i problemi riscontrati durante l&#39;invio dei messaggi.
+
+>[!ENDSHADEBOX]
 
 Il monitoraggio delle consegne è essenziale per garantire l’efficienza delle campagne e raggiungere i clienti. Adobe Campaign fornisce gli strumenti per accedere alle consegne e monitorarne le prestazioni tramite l’elenco delle consegne e il dashboard di consegna.
 
@@ -56,7 +62,7 @@ Per impostazione predefinita, l’elenco delle consegne contiene i nomi e gli st
 
 >[!NOTE]
 >
->Per consegne di grandi dimensioni, potrebbe essere utile aggiornare questi valori. A questo scopo, seleziona la consegna in questione e fai clic con il pulsante destro del mouse su di essa. Selezionare **[!UICONTROL Action > Recompute delivery and tracking indicators...]**, quindi utilizzare l&#39;assistente per aggiornare queste informazioni.
+>Per consegne di grandi dimensioni, potrebbe essere utile aggiornare questi valori. A questo scopo, seleziona la consegna in questione e fai clic con il pulsante destro del mouse su di essa. Select **[!UICONTROL Action > Recompute delivery and tracking indicators...]** e quindi utilizzare l&#39;assistente per aggiornare queste informazioni.
 
 ## Panoramica del dashboard di consegna {#delivery-dashboard-overview}
 

@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 3%
+source-wordcount: '649'
+ht-degree: 2%
 ---
 # Funzionalità avanzate{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come fare riferimento a script esterni, aggiungere un&#39;attività Script e aggiungere un parametro URL per elaborare dati, creare query complesse e rendere un report più accessibile.
+
+>[!ENDSHADEBOX]
 
 In qualità di utente tecnico, oltre a [proprietà generali](properties-of-the-report.md), puoi sfruttare funzionalità avanzate per configurare i rapporti, ad esempio:
 
@@ -67,7 +71,7 @@ Per eseguire questa operazione:
 
    ![](assets/reporting_custom_js.png)
 
-Per la normale esecuzione sul lato client, gli script di riferimento devono essere scritti in JavaScript ed essere compatibili con i browser più diffusi. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} (documentazione di Campaign v8).
+Per la normale esecuzione sul lato client, gli script di riferimento devono essere scritti in JavaScript ed essere compatibili con i browser più diffusi. Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} (documentazione di Campaign v8).
 
 ### Aggiunta di un’attività Script {#script-activity}
 

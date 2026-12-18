@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1015'
+source-wordcount: '1050'
 ht-degree: 0%
 ---
 # Creare spazi dell’offerta{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare spazi di offerta, configurare lo stato della proposta al momento della creazione e dell&#39;accettazione e visualizzare in anteprima le offerte per spazio in modo che nei rapporti delle offerte vengano visualizzate le informazioni che desideri visualizzare.
+
+>[!ENDSHADEBOX]
 
 Il contenuto del catalogo delle offerte è configurato negli spazi dell’offerta. Per impostazione predefinita, il contenuto può includere i campi seguenti: **[!UICONTROL Title]**, **[!UICONTROL Destination URL]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]** e **[!UICONTROL Text content]**. La sequenza di campi viene configurata nello spazio dell’offerta.
 
@@ -45,7 +52,7 @@ Per creare un nuovo spazio dell’offerta, effettua le seguenti operazioni:
 
    ![Elenco di spazi dell&#39;offerta con il pulsante Nuovo evidenziato e uno spazio dell&#39;offerta e-mail selezionato](assets/offer_space_create_001.png)
 
-1. Seleziona il canale da utilizzare e cambia l’etichetta dello spazio dell’offerta.
+1. Select il canale che desideri utilizzare e cambia l’etichetta dello spazio dell’offerta.
 
    ![Scheda Proprietà spazio offerte con l&#39;etichetta impostata su E-mail/client e il canale impostato su E-mail](assets/offer_space_create_002.png)
 
@@ -57,7 +64,7 @@ Per creare un nuovo spazio dell’offerta, effettua le seguenti operazioni:
 
 1. Andare al nodo **[!UICONTROL Content]** e selezionare i campi nell&#39;ordine seguente: **[!UICONTROL Title]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]**, quindi **[!UICONTROL Destination URL]**.
 
-   ![Seleziona una finestra di dialogo di espressione in cui sono elencati i campi di contenuto, ad esempio URL immagine, Contenuto testo e Titolo](assets/offer_space_create_004.png)
+   ![Select è una finestra di dialogo di espressione in cui sono elencati i campi di contenuto, ad esempio URL immagine, contenuto testo e titolo](assets/offer_space_create_004.png)
 
 1. Selezionare l&#39;opzione **[!UICONTROL Required]** per rendere obbligatorio ogni campo.
 
@@ -114,7 +121,7 @@ Nell&#39;ambiente **[!UICONTROL Design]**, per ogni spazio delle offerte, config
 A questo scopo, segui la procedura indicata di seguito:
 
 1. Passare alla scheda **[!UICONTROL Storage]** dello spazio desiderato.
-1. Seleziona lo stato da applicare alla proposta al momento della sua creazione.
+1. Select lo stato da applicare alla proposta al momento della sua creazione.
 
    ![Scheda Archiviazione con l&#39;elenco Stato della proposta aperto e lo stato Presentato selezionato](assets/offer_update_status_001.png)
 
@@ -125,7 +132,7 @@ Una volta che una proposta di offerta è stata **accettata**, utilizza uno dei v
 A questo scopo, segui la procedura indicata di seguito:
 
 1. Passare alla scheda **[!UICONTROL Storage]** dello spazio desiderato.
-1. Seleziona lo stato da applicare alla proposta quando viene accettata.
+1. Select lo stato che desideri applicare alla proposta quando viene accettata.
 
    ![Scheda Archiviazione con l&#39;elenco Stato accettazione aperto e lo stato Accettato selezionato](assets/offer_update_status_002.png)
 

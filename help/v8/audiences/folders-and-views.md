@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '793'
+source-wordcount: '831'
 ht-degree: 1%
 ---
 # Gestire le cartelle e le visualizzazioni {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come applicare le best practice per le cartelle, creare una cartella e trasformare una cartella in una visualizzazione in modo da poter visualizzare i dati fisicamente archiviati in altre cartelle dello stesso tipo.
+
+>[!ENDSHADEBOX]
 
 Le cartelle di Campaign sono nodi nella struttura dell’Explorer. In base al tipo, contengono determinati tipi di dati.
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # Definire un contenuto condizionale{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare le condizioni di visibilità per gli elementi del report e utilizzare un&#39;attività Test per modificare la sequenza delle pagine in modo da poter controllare quali elementi e pagine vengono visualizzati in base alle condizioni.
+
+>[!ENDSHADEBOX]
 
 Puoi condizionare la visualizzazione di pagine o elementi del rapporto specifici.
 
@@ -49,7 +53,7 @@ Per rendere condizionale la visualizzazione di una parte di un rapporto, è nece
 
 Le condizioni di visibilità possono dipendere dallo stato dell’operatore, dagli elementi selezionati o immessi nella pagina del rapporto.
 
-Esempi che mostrano la visualizzazione condizionale degli elementi in una pagina sono forniti in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentazione di Campaign v8).
+Esempi che mostrano la visualizzazione condizionale degli elementi in una pagina sono forniti in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentazione di Campaign v8).
 
 Nell’esempio seguente, la condizione di visualizzazione dipende dalla lingua:
 
@@ -72,6 +76,6 @@ Questa attività si basa sul seguente principio di funzionamento:
 
 1. Select **[!UICONTROL Enable default transition]** per aggiungere una transizione, nel caso in cui una delle condizioni configurate non sia soddisfatta.
 
-   Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} (documentazione di Campaign v8).
+   Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} (documentazione di Campaign v8).
 
 È possibile inserire un&#39;attività **[!UICONTROL Test]** all&#39;inizio del grafico per condizionare la visualizzazione in base al contesto o al profilo dell&#39;operatore, ad esempio.

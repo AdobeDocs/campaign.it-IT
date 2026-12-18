@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '552'
 ht-degree: 4%
 ---
 # Generare documenti PDF personalizzati{#generating-personalized-pdf-documents}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come generare documenti PDF variabili per allegati e-mail, creare tabelle dinamiche e inserire immagini esterne in modo da poter personalizzare documenti con le stesse funzionalità di JavaScript utilizzate per la personalizzazione e-mail.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sui documenti PDF variabili {#about-variable-pdf-documents}
 

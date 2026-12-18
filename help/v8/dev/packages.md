@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2026'
+source-wordcount: '2060'
 ht-degree: 0%
 ---
 # Utilizzare i pacchetti di dati{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere un tipo di pacchetto, esportare pacchetti, gestire le definizioni dei pacchetti e importare pacchetti in modo da poter esportare una configurazione di dati e integrarla in un altro ambiente Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Introduzione ai pacchetti {#gs-data-packages}
 
@@ -126,7 +132,7 @@ Una volta esportato un pacchetto, puoi importarlo insieme a tutte le entità agg
 Per esportare un set di oggetti in un pacchetto di dati, eseguire la procedura seguente:
 
 1. Passare all&#39;Assistente all&#39;esportazione del pacchetto tramite il menu **[!UICONTROL Tools > Advanced > Export package...]** dell&#39;Explorer.
-1. Selezionare i [tipi di pacchetti](#types-of-packages).
+1. Select i [tipi di pacchetti](#types-of-packages).
 
    ![Esportazione guidata pacchetti con pacchetto utente, pacchetto piattaforma e opzioni pacchetto amministratore, pacchetto utente selezionato](assets/package_type.png)
 
@@ -134,7 +140,7 @@ Per esportare un set di oggetti in un pacchetto di dati, eseguire la procedura s
 
    >[!CAUTION]
    >
-   >Se si esporta una cartella di tipo **[!UICONTROL Offer category]**, **[!UICONTROL Offer environment]**, **[!UICONTROL Program]** o **[!UICONTROL Plan]**, non selezionare mai la cartella di tipo **xtk:folder** in quanto alcuni dati potrebbero andare persi. Seleziona l&#39;entità che corrisponde alla cartella: **nms:offerCategory** per le categorie di offerta, **nms:offerEnv** per gli ambienti di offerta, **nms:program** per i programmi e **nms:plan** per i piani.
+   >Se si esporta una cartella di tipo **[!UICONTROL Offer category]**, **[!UICONTROL Offer environment]**, **[!UICONTROL Program]** o **[!UICONTROL Plan]**, non selezionare mai la cartella di tipo **xtk:folder** in quanto alcuni dati potrebbero andare persi. Select l&#39;entità che corrisponde alla cartella: **nms:offerCategory** per le categorie di offerta, **nms:offerEnv** per gli ambienti di offerta, **nms:program** per i programmi e **nms:plan** per i piani.
 
    Il meccanismo di dipendenza controlla la sequenza di esportazione delle entità. Per ulteriori informazioni, consulta [Gestione delle dipendenze](#manage-dependencies).
 
@@ -261,7 +267,7 @@ Le entità possono essere aggiunte a una definizione di pacchetto direttamente d
 
 1. Fare clic con il pulsante destro del mouse sull&#39;entità desiderata, quindi selezionare **[!UICONTROL Actions > Export in a package]**.
 
-1. Selezionare **[!UICONTROL Add to a package definition]**, quindi selezionare la definizione del pacchetto a cui si desidera aggiungere l&#39;entità.
+1. Select **[!UICONTROL Add to a package definition]**, quindi selezionare la definizione del pacchetto a cui si desidera aggiungere l&#39;entità.
 
 1. L&#39;entità viene aggiunta alla definizione del pacchetto e verrà esportata con il pacchetto (vedere [Esporta pacchetti da una definizione del pacchetto](#export-packages-from-a-package-definition)).
 
@@ -285,7 +291,7 @@ La generazione del pacchetto può essere configurata dalla scheda Definizione pa
 
 Per esportare un pacchetto da una definizione di pacchetto, effettua le seguenti operazioni:
 
-1. Selezionare la definizione del pacchetto da esportare, fare clic sul pulsante **[!UICONTROL Actions]** e selezionare **[!UICONTROL Export the package]**.
+1. Select la definizione del pacchetto da esportare, fare clic sul pulsante **[!UICONTROL Actions]** e selezionare **[!UICONTROL Export the package]**.
 1. Controllare il nome e il percorso del file esportato.
 1. Fare clic sul pulsante **[!UICONTROL Start]** per avviare l&#39;esportazione.
 
@@ -298,7 +304,7 @@ L&#39;Assistente all&#39;importazione del pacchetto è accessibile tramite il me
 Per importare un pacchetto di dati esistente, effettua le seguenti operazioni:
 
 1. Accedere all&#39;Assistente all&#39;importazione tramite il menu principale **[!UICONTROL Tools > Advanced > Import package]** della console client.
-1. Selezionare il file XML e fare clic su **[!UICONTROL Open]**.
+1. Select il file XML e fare clic su **[!UICONTROL Open]**.
 
 Il contenuto del pacchetto da importare viene quindi visualizzato nella sezione centrale dell’editor.
 

@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '181'
 ht-degree: 2%
 ---
 # Inviare la consegna SMS al pubblico {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inviare una consegna SMS convalidata al pubblico, scegliere un&#39;azione di invio ed eseguire l&#39;analisi in modo da visualizzare il volume reale del pubblico prima che la consegna venga confermata.
+
+>[!ENDSHADEBOX]
 
 Quando l’SMS viene convalidato, ora puoi inviarlo al relativo pubblico.
 

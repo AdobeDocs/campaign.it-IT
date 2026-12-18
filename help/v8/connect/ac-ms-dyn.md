@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1472'
+source-wordcount: '1509'
 ht-degree: 2%
 ---
 # Utilizzare Campaign e Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare Microsoft Dynamics 365, creare l&#39;account esterno Campaign, selezionare le tabelle da sincronizzare e sincronizzare le enumerazioni in modo da poter passare i contatti ad Adobe Campaign e condividere i dati sulle prestazioni della campagna.
+
+>[!ENDSHADEBOX]
 
 Attiva i dati CRM sulla comunicazione cross-channel: scopri come trasferire i contatti da **Microsoft Dynamics 365** ad Adobe Campaign e condividere i dati sulle prestazioni della campagna (invii, aperture, clic e mancati recapiti) da Adobe Campaign a Microsoft Dynamics 365.
 
@@ -89,7 +95,7 @@ Per ottenere l&#39;**identificatore chiave del certificato (customKeyIdentifier)
 Segui i passaggi seguenti:
 
 1. Selezionare **Azure Active Directory > Registrazioni app** e quindi l&#39;applicazione creata in precedenza.
-1. Seleziona **Certificati e segreto**.
+1. Select su **certificati e segreto**.
 1. Dalla scheda **Certificati**, fai clic su **Carica certificato**
 1. Carica il certificato pubblico.
 1. Passare al collegamento **Manifesto** per ottenere l&#39;**identificatore chiave del certificato (customKeyIdentifier)** e l&#39;**ID chiave (keyId)**.
@@ -120,15 +126,15 @@ Ad esempio:
 
 1. Passare a **Azure Active Directory > Registrazioni app** e selezionare l&#39;applicazione creata in precedenza.
 1. Fai clic su **Impostazioni** in alto a sinistra.
-1. In **Autorizzazioni richieste**, fare clic su **Aggiungi** e **Seleziona un&#39;API > Dynamics CRM Online**.
-1. Fai clic su **Seleziona**, abilita **Access Dynamics 365 come utenti dell&#39;organizzazione**, seleziona la casella di controllo e fai clic su **Seleziona**.
+1. In **Autorizzazioni richieste**, fare clic su **Aggiungi** e **Select an API > Dynamics CRM Online**.
+1. Fare clic su **Select**, abilitare **Access Dynamics 365 come utenti dell&#39;organizzazione** e selezionare **Select**.
 1. Quindi, dall&#39;app, seleziona **Manifesto** nel menu **Gestisci**.
 1. Dall&#39;editor **Manifest**, impostare la proprietà `allowPublicClient` da `null` a `true` e fare clic su **Salva**.
 
 **Passaggio 2**: concedere il consenso dell&#39;amministratore
 
 1. Passa a **Azure Active Directory > Applicazioni aziendali**.
-1. Seleziona l’applicazione a cui desideri concedere il consenso dell’amministratore a livello di tenant.
+1. Select l’applicazione a cui desideri concedere il consenso dell’amministratore a livello di tenant.
 1. Dal menu del riquadro a sinistra, selezionare **Autorizzazioni** in **Sicurezza**.
 1. Fai clic su **Concedi il consenso dell&#39;amministratore**.
 
@@ -170,8 +176,8 @@ L’utente dell’app è l’utente che verrà utilizzato dall’applicazione re
 Innanzitutto, devi creare l’account esterno Microsoft Dynamics 365.
 
 1. Sfoglia il nodo **[!UICONTROL Administration > Platform > External accounts]** di Esplora campagne e crea un account esterno.
-1. Selezionare l&#39;account esterno **[!UICONTROL Microsoft Dynamics CRM]** nella sezione **Tipo**.
-1. Selezionare il metodo di autenticazione nell&#39;elenco a discesa **[!UICONTROL CRM O-Auth type]**.
+1. Account esterno Select **[!UICONTROL Microsoft Dynamics CRM]** nella sezione **Type**.
+1. Select il metodo di autenticazione nell&#39;elenco a discesa **[!UICONTROL CRM O-Auth type]**.
 
    ![Account esterno di Microsoft Dynamics CRM con server, account, tipo di CRM O-Auth, password e versione di CRM](assets/ms-dyn-external-account.png)
 
@@ -192,18 +198,18 @@ Innanzitutto, devi creare l’account esterno Microsoft Dynamics 365.
       * **Identificatore client**: ID dell&#39;applicazione (client) che è possibile trovare dal portale di gestione di Microsoft Azure come spiegato in [Ottieni ID client Dynamics 365](#get-client-id-microsoft).
       * **Versione CRM**: scegliere la versione CRM 365 di Dynamics CRM.
 
-1. Seleziona l&#39;opzione **Abilita** per attivare l&#39;account in Campaign.
+1. Select: opzione **Abilita** per attivare l&#39;account in Campaign.
 
 >[!NOTE]
 >
 >Per approvare la configurazione, disconnettiti e accedi di nuovo alla console client di Adobe Campaign.
 
-### Seleziona tabelle da sincronizzare{#ms-dyn-create-tables}
+### Tabelle Select da sincronizzare{#ms-dyn-create-tables}
 
 È ora possibile configurare le tabelle da sincronizzare.
 
 1. Fare clic su **[!UICONTROL Microsoft CRM configuration wizard...]**.
-1. Selezionare le tabelle da sincronizzare e avviare il processo.
+1. Select le tabelle da sincronizzare e avviare il processo.
 1. Controllare lo schema generato in Adobe Campaign nel nodo **[!UICONTROL Administration > Configuration > Data schemas]**.
 
 >[!NOTE]
@@ -215,7 +221,7 @@ Innanzitutto, devi creare l’account esterno Microsoft Dynamics 365.
 Una volta creato lo schema, puoi sincronizzare automaticamente le enumerazioni da Dynamics 365 ad Adobe Campaign.
 
 1. Apri l&#39;assistente dal collegamento **[!UICONTROL Synchronizing enumerations...]**.
-1. Seleziona l’enumerazione Adobe Campaign che corrisponde all’enumerazione Dynamics 365.
+1. Select l’enumerazione Adobe Campaign che corrisponde all’enumerazione Dynamics 365.
 È possibile sostituire tutti i valori di un&#39;enumerazione Adobe Campaign con quelli del CRM: a questo scopo, selezionare **[!UICONTROL Yes]** nella colonna **[!UICONTROL Replace]**.
 1. Fare clic su **[!UICONTROL Next]** e quindi su **[!UICONTROL Start]** per avviare l&#39;importazione delle enumerazioni.
 1. Sfoglia il nodo **[!UICONTROL Administration > Platform > Enumerations]** per controllare i valori importati.

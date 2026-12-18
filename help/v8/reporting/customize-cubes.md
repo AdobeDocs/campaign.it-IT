@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1820'
 ht-degree: 1%
 ---
 # Personalizzare i cubi{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come raggruppare i valori con il binning dei dati, utilizzare gli aggregati e definire e personalizzare le misure nei cubi in modo da semplificare la visualizzazione dei dati e manipolare grandi volumi di dati.
+
+>[!ENDSHADEBOX]
 
 ## Binning dati {#data-binning}
 
@@ -41,7 +47,7 @@ Utilizza il data binning per semplificare la visualizzazione dei dati raggruppan
 Nel complesso, sono disponibili tre tipi di binning:
 
 1. Utilizzo di intervalli di valori definiti manualmente. Ad esempio, età, carrello medio, numero di consegne aperte, ecc. Per ulteriori informazioni, fare riferimento a [Definizione di ogni contenitore](#defining-each-bin).
-1. Dinamicamente, a seconda dei valori di un&#39;enumerazione [&#128279;](../config/enumerations.md): visualizza solo i valori contenuti nell&#39;enumerazione, tutti gli altri valori sono raggruppati in &#39;Altri&#39;. Per ulteriori informazioni, consulta [Gestione dinamica dei contenitori](#dynamically-managing-bins).
+1. Dinamicamente, a seconda dei valori di un&#39;enumerazione [](../config/enumerations.md): visualizza solo i valori contenuti nell&#39;enumerazione, tutti gli altri valori sono raggruppati in &#39;Altri&#39;. Per ulteriori informazioni, consulta [Gestione dinamica dei contenitori](#dynamically-managing-bins).
 1. Utilizzando intervalli di valori, raggruppando tutti gli altri. Ad esempio, i giovani tra i 18 e i 25 anni, tra i 26 e i 59 anni e gli altri. Per ulteriori informazioni, consulta [Creazione di intervalli di valori](#creating-value-ranges).
 
 Per abilitare il binning, selezionate la casella appropriata durante la creazione della quota.
@@ -77,7 +83,7 @@ I valori possono essere gestiti dinamicamente tramite enumerazioni. Ciò signifi
 Per creare questo tipo di binning di valore, attieniti alla procedura seguente:
 
 1. Crea una nuova dimensione e abilita il binning.
-1. Selezionare l&#39;opzione **[!UICONTROL Dynamically link the values to an enumeration]** e l&#39;enumerazione corrispondente.
+1. Select l&#39;opzione **[!UICONTROL Dynamically link the values to an enumeration]** e selezionare l&#39;enumerazione corrispondente.
 
    ![Collegare dinamicamente i valori a un&#39;opzione di enumerazione selezionata, con l&#39;elenco delle enumerazioni disponibili aperto.](assets/cube-link-to-enum.png)
 
@@ -153,7 +159,7 @@ Per creare un nuovo aggregato, attenersi alla procedura descritta di seguito.
 
 1. Fare clic sulla scheda **[!UICONTROL Aggregates]** del cubo, quindi sul pulsante **[!UICONTROL Add]**.
 1. Inserisci un’etichetta per l’aggregato, quindi aggiungi le dimensioni da calcolare.
-1. Selezionate una quota e un livello. Ripetere questo processo per ogni dimensione e livello.
+1. Select una dimensione e un livello. Ripetere questo processo per ogni dimensione e livello.
 1. Fare clic sulla scheda **[!UICONTROL Workflow]** per creare il flusso di lavoro di aggregazione.
 
    * L&#39;attività **[!UICONTROL Scheduler]** consente di definire la frequenza degli aggiornamenti di calcolo. Il modulo di pianificazione è descritto in [Configurazione dell&#39;attività di pianificazione](../../automation/workflow/scheduler.md#configuring-scheduler-activity).
@@ -241,9 +247,9 @@ Per eseguire questa operazione:
 
    ![Barra degli strumenti dei report con l&#39;icona Aggiungi filtro evidenziata sopra la tabella pivot Client per società.](assets/cube_add_filter.png)
 
-1. Seleziona la dimensione interessata dal filtro
+1. Select la dimensione interessata dal filtro
 
-1. Selezionare il tipo di filtro e il relativo livello di precisione.
+1. Select il tipo di filtro e il relativo livello di precisione.
 
    ![Aggiungi una finestra di dialogo di filtro con caselle di controllo per selezionare gli intervalli di valori da mantenere, ad esempio gli intervalli di età.](assets/cube_ceate_filter.png)
 

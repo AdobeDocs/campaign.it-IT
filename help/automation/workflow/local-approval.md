@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '861'
 ht-degree: 2%
 ---
 # Approvazione locale{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare l&#39;attività di approvazione locale per le notifiche di approvazione di destinazione e i rapporti di feedback sulla consegna e approvare una consegna del flusso di lavoro, in modo da poter impostare un processo di approvazione del destinatario prima che la consegna venga inviata.
+
+>[!ENDSHADEBOX]
 
 Se integrata in un flusso di lavoro di targeting, l&#39;attività **[!UICONTROL Local approval]** ti consente di impostare un processo di approvazione del destinatario prima che la consegna venga inviata.
 

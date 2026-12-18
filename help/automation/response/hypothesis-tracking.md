@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
+source-wordcount: '569'
 ht-degree: 0%
 ---
 # Tracciamento delle ipotesi{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come leggere gli indicatori di un&#39;ipotesi, visualizzare le reazioni dei destinatari e aprire il rapporto Ipotesi in modo da visualizzare i risultati delle ipotesi eseguite sulle campagne e sulle consegne.
+
+>[!ENDSHADEBOX]
 
 Il risultato dei calcoli delle ipotesi è disponibile a vari livelli della piattaforma Adobe Campaign: gli indicatori calcolati dalle ipotesi e le reazioni delle popolazioni target sono visibili tramite l’ipotesi effettiva, nonché nei rapporti sulle ipotesi disponibili tramite campagne e consegne.
 
@@ -86,7 +90,7 @@ Gli indicatori forniscono le seguenti informazioni:
 Puoi visualizzare le reazioni dei destinatari alle ipotesi tramite la scheda **[!UICONTROL Reactions]**.
 
 1. Una volta completato il calcolo dell’ipotesi, passa al nodo **[!UICONTROL Campaign management > Measurement hypotheses]** della struttura Adobe Campaign.
-1. Selezionare l&#39;ipotesi desiderata e fare clic sulla scheda **[!UICONTROL Reactions]** per visualizzare l&#39;elenco dei destinatari che probabilmente acquisteranno qualcosa dopo la campagna di marketing.
+1. Select l&#39;ipotesi desiderata e fare clic sulla scheda **[!UICONTROL Reactions]** per visualizzare l&#39;elenco dei destinatari che probabilmente acquisteranno qualcosa dopo la campagna di marketing.
 
    ![Scheda Reazioni di un&#39;ipotesi che elenca i partecipanti e se ciascuno di essi appartiene al gruppo di controllo.](assets/response_hypothesis_reactions_001.png)
 

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '813'
 ht-degree: 0%
 ---
 # Caso di utilizzo: supervisione dei flussi di lavoro{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un flusso di lavoro di monitoraggio con una query JavaScript, un&#39;attività Test e un modello di consegna in modo da poter monitorare i flussi di lavoro sospesi, interrotti o con errori e inviare un messaggio a un supervisore.
+
+>[!ENDSHADEBOX]
 
 Questo caso d’uso descrive la creazione di un flusso di lavoro che consente di monitorare lo stato di un set di flussi di lavoro &quot;in pausa&quot;, &quot;interrotti&quot; o &quot;con errori&quot;.
 
