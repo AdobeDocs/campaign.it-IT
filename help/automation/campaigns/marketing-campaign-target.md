@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
+source-wordcount: '1882'
 ht-degree: 0%
 ---
 # Selezionare il pubblico delle campagne {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inviare a un gruppo, creare il pubblico in un flusso di lavoro della campagna e aggiungere un gruppo di controllo per monitorare il comportamento dei destinatari dopo la consegna dei messaggi.
+
+>[!ENDSHADEBOX]
 
 In una campagna di marketing, per ogni consegna, puoi definire:
 
@@ -87,7 +93,7 @@ La popolazione target viene estratta dal database di Adobe Campaign tramite una 
 
 Puoi avviare query e condividere popolazioni tramite caselle quali Unione, Intersezione, Condivisione, Esclusione e così via.
 
-Selezionate gli oggetti dagli elenchi a sinistra del workspace e collegateli per costruire la destinazione.
+Select gli oggetti dagli elenchi a sinistra del workspace e collegarli per costruire la destinazione.
 
 ![Scheda Targeting e flussi di lavoro con un diagramma: Query A e B, Unione, Deduplicazione, Arricchimento, Divisione, consegne](assets/campaign-wf.png)
 
@@ -113,7 +119,7 @@ Puoi creare diversi flussi di lavoro di targeting per una singola campagna. Per 
 
    ![Menu di scelta rapida del flusso di lavoro predefinito nella scheda Targeting e flussi di lavoro, con l&#39;opzione Aggiungi evidenziata](assets/add-a-wf.png)
 
-1. Selezionare il modello **[!UICONTROL New workflow]** e denominare il flusso di lavoro.
+1. Select il modello **[!UICONTROL New workflow]** e denominare questo flusso di lavoro.
 1. Fare clic su **[!UICONTROL OK]** per confermare la creazione del flusso di lavoro, quindi creare il diagramma per il flusso di lavoro.
 
 ### Eseguire il flusso di lavoro {#execute-a-workflow}

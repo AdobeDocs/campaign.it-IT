@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
+source-wordcount: '1768'
 ht-degree: 1%
 ---
 # Arricchimento{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come aggiungere dati, creare un collegamento, configurare la riconciliazione dei dati e inserire proposte di offerte con l&#39;attività Enrichment per aggiungere informazioni a un elenco di profili e collegarlo a una tabella esistente.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Enrichment]** consente di aggiungere informazioni a un elenco di profili e collegamenti a una tabella esistente (creare un nuovo join). È inoltre possibile definire i criteri di riconciliazione con i profili nel database.
 
@@ -180,9 +184,9 @@ Dopo aver configurato la query (consulta questa [sezione](query.md)):
 
 1. Aggiungi e apri un’attività di arricchimento.
 1. Nella scheda **[!UICONTROL Enrichment]**, selezionare **[!UICONTROL Add data]**.
-1. Selezionare **[!UICONTROL An offer proposition]** nei tipi di dati da aggiungere.
+1. Select **[!UICONTROL An offer proposition]** nei tipi di dati da aggiungere.
 
-   ![Seleziona il tipo di dati da aggiungere alla pagina con una proposta di offerta selezionata.](assets/int_enrichment_offer2.png)
+   ![Select il tipo di dati da aggiungere alla pagina con una proposta di offerta selezionata.](assets/int_enrichment_offer2.png)
 
 1. Specifica un identificatore e un’etichetta per la proposta che verrà aggiunta.
 1. Specifica la selezione dell’offerta. Esistono due opzioni possibili per questo:

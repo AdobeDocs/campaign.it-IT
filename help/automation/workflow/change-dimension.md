@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
+source-wordcount: '627'
 ht-degree: 0%
 ---
 # Cambiare dimensione{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come selezionare una nuova dimensione di targeting, configurare la modalità di gestione dei duplicati e aggiungere dati nella scheda Risultato in modo da poter spostare l&#39;asse della destinazione durante la creazione di un pubblico.
+
+>[!ENDSHADEBOX]
 
 Utilizza l&#39;attività **[!UICONTROL Change dimension]** per modificare la dimensione di targeting durante la creazione di un pubblico. Questa attività sposta l’asse a seconda del modello di dati e della dimensione di input. Ad esempio, puoi passare dalla dimensione &quot;contratti&quot; alla dimensione &quot;clienti&quot;.
 

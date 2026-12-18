@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
+source-wordcount: '1364'
 ht-degree: 4%
 ---
 # Creare e configurare modelli di campagna {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un modello di campagna, selezionare i moduli e immettere le proprietà del modello in modo da poter abilitare le funzionalità desiderate nelle campagne create in base a questo modello.
+
+>[!ENDSHADEBOX]
 
 Tutte le campagne di marketing si basano su un modello, che memorizza le caratteristiche e le funzionalità principali. Campaign viene fornito con un modello integrato per la creazione di campagne. Questo modello presenta tutte le funzionalità abilitate: documenti, indirizzi seed, approvazioni, profili di consegna, ecc.
 

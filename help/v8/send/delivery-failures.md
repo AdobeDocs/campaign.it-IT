@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 6%
 ---
 # Errori di consegna {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come distinguere i mancati recapiti permanenti dai mancati recapiti non permanenti, leggere gli errori sincroni e asincroni, gestire i nuovi tentativi e risolvere i problemi relativi alle consegne non riuscite in modo da poter diagnosticare e risolvere i problemi comuni di errori di consegna.
+
+>[!ENDSHADEBOX]
 
 Le e-mail non consegnate sono il risultato di un tentativo e di un errore di consegna in cui l’ISP invia una notifica di errore. L’elaborazione della gestione delle e-mail non consegnate è una parte fondamentale dell’igiene degli elenchi. Dopo che una determinata e-mail è stata recapitata diverse volte di fila, questo processo la contrassegna per l’eliminazione.
 

@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '566'
 ht-degree: 2%
 ---
 # Best practice per l’importazione e l’esportazione {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare i modelli di flusso di lavoro, i formati di file flat, la modalità di compressione e delta e mantenere la coerenza, in modo da mantenere i dati coerenti all&#39;interno del database ed evitare errori comuni.
+
+>[!ENDSHADEBOX]
 
 Prestare attenzione e seguire le poche e semplici regole descritte di seguito aiuterà a garantire la coerenza dei dati all’interno del database e a evitare errori comuni durante l’aggiornamento del database o le esportazioni di dati.
 
