@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 5%
+source-wordcount: '644'
+ht-degree: 4%
 ---
 # Configurazione dell’integrazione dei tipi di pubblico condivisi in Adobe Campaign{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare gli account esterni, l&#39;origine dati, il server di tracciamento di Campaign e il servizio ID visitatori in modo da poter utilizzare l&#39;integrazione per importare ed esportare tipi di pubblico o segmenti.
+
+>[!ENDSHADEBOX]
 
 Dopo aver inviato questa richiesta, Adobe procederà al provisioning dell’integrazione e ti contatterà per fornire dettagli e informazioni necessari per finalizzare la configurazione:
 

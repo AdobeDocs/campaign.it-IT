@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '241'
 ht-degree: 0%
 ---
 # Attendere{#wait}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare un ritardo dell&#39;attività Attendi da alcuni secondi a diversi mesi e immettere la durata nell&#39;unità desiderata, senza bloccare l&#39;esecuzione di altre attività.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività **Wait** attiva la relativa transizione dopo un ritardo di tempo compreso tra alcuni secondi e diversi mesi. Un’attività in attesa non blocca l’esecuzione di altre attività; il flusso di lavoro può eseguire le attività in parallelo mentre questa attività è in sospeso.
 

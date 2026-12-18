@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 3%
+source-wordcount: '155'
+ht-degree: 2%
 ---
 # Attività Time constraint{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come impostare l&#39;intervallo di tempo di un&#39;attività con vincoli di tempo e scegliere se riavviare l&#39;attività al di fuori di essa in modo da poter posticipare l&#39;esecuzione di un&#39;attività o abbandonarla.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività **Vincolo di tempo** consente di posticipare l&#39;esecuzione di un&#39;attività o di abbandonarla.
 

@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '968'
+source-wordcount: '1007'
 ht-degree: 5%
 ---
 # Creare consegne di direct mailing
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna direct mailing, definirne il pubblico e il contenuto dei file e convalidarlo in modo da poter condividere un file di estrazione con il provider che distribuirà i messaggi alle popolazioni di destinazione.
+
+>[!ENDSHADEBOX]
 
 Le consegne tramite direct mailing ti consentono di generare un file di estrazione che contiene dati sulla popolazione target. Puoi quindi condividere questo file con il provider che distribuirà i messaggi alle popolazioni target.
 

@@ -31,12 +31,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 3%
+source-wordcount: '302'
+ht-degree: 2%
 ---
 # Configurare il test A/B {#configuring-a-b-testing}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un flusso di lavoro con le attività Query e Split, l&#39;opzione Genera complemento e le versioni di consegna in modo da poter tenere traccia del comportamento dei sottoinsiemi nei registri di consegna.
+
+>[!ENDSHADEBOX]
 
 Questa sezione descrive come creare un flusso di lavoro per eseguire test A/B.
 

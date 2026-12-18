@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2211'
 ht-degree: 1%
 ---
 # Fornitori, scorte e budget{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare i provider di servizi e le relative strutture dei costi, impostare la gestione delle scorte e degli ordini e calcolare i budget in modo da poter determinare i costi associati a una consegna e gestire le scorte in questione.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di definire i provider di servizi che saranno coinvolti nei processi eseguiti all’interno delle campagne. Le informazioni relative ai fornitori di servizi e alle relative strutture di costo sono definite dall’amministratore di Adobe Campaign a partire dalla visualizzazione principale. Il fornitore di servizi è indicato dalla consegna e la sua struttura dei costi consente il calcolo dei costi associati a tale consegna e la gestione delle scorte in questione.
 

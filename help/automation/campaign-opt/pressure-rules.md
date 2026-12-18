@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
+source-wordcount: '3647'
 ht-degree: 6%
 ---
 # Regole di pressione{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una regola di pressione, definire soglie e pesi e impostare il periodo in modo da evitare di sollecitare eccessivamente la popolazione nel database, noto anche come affaticamento del marketing.
+
+>[!ENDSHADEBOX]
 
 L’implementazione della gestione della pressione di vendita consente di evitare di sollecitare eccessivamente la popolazione nel database, nota anche come affaticamento del marketing. A questo scopo, puoi definire un numero massimo di messaggi per destinatario. Consente inoltre di implementare regole di arbitrato tra le campagne, per inviare il messaggio migliore al pubblico di destinazione.
 
@@ -240,11 +246,11 @@ Per identificare clienti e potenziali clienti, utilizzare il campo **[!UICONTROL
 Per creare la regola, esegui i seguenti passaggi:
 
 1. Crea una nuova regola di tipologia di tipo **Pressione**.
-1. Modifica la scheda **[!UICONTROL Pressure]**: nella sezione **[!UICONTROL Maximum number of messages]**, vogliamo creare una formula per calcolare la soglia in base a ciascun destinatario. Selezionare il valore **[!UICONTROL Depends on the recipient]** nel campo **[!UICONTROL Threshold type]**, quindi fare clic su **[!UICONTROL Edit expression]** a destra del campo **[!UICONTROL Formula]**.
+1. Modifica la scheda **[!UICONTROL Pressure]**: nella sezione **[!UICONTROL Maximum number of messages]**, vogliamo creare una formula per calcolare la soglia in base a ciascun destinatario. Select il valore **[!UICONTROL Depends on the recipient]** nel campo **[!UICONTROL Threshold type]**, quindi fare clic su **[!UICONTROL Edit expression]** a destra del campo **[!UICONTROL Formula]**.
 
    Fare clic sul pulsante **[!UICONTROL Advanced parameters]** per definire la formula di calcolo.
 
-   ![Selezionare una finestra di dialogo di espressione aperta dal campo Formula, con il campo Stato selezionato.](assets/campaign_opt_pressure_sample_1_1.png)
+   ![Select è stata aperta una finestra di dialogo di espressione dal campo Formula, con il campo Stato selezionato.](assets/campaign_opt_pressure_sample_1_1.png)
 
 1. Selezionare l&#39;opzione **[!UICONTROL Edit the formula using an expression]** e fare clic su **[!UICONTROL Next]**.
 

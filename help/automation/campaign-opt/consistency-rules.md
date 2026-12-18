@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
+source-wordcount: '988'
 ht-degree: 2%
 ---
 # Regole di coerenza{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare regole di tipologia della capacità, definire il carico massimo ed escludere i messaggi in eccesso in modo da evitare di sovraccaricare la piattaforma interessata dalla consegna dei messaggi.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign garantisce comunicazioni coerenti grazie a un set di regole contenute nelle tipologie di campagne. Il loro obiettivo è controllare le consegne inviate ai destinatari, ad esempio volume, natura, pertinenza e così via.
 

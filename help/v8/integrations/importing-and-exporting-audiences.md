@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
+source-wordcount: '634'
 ht-degree: 2%
 ---
 # Importazione ed esportazione di tipi di pubblico{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come importare tipi di pubblico da Audience Manager in Adobe Campaign ed esportare un pubblico di Campaign con un flusso di lavoro in modo da poter trovare e utilizzare il nuovo pubblico dopo la sincronizzazione.
+
+>[!ENDSHADEBOX]
 
 ## Importare un pubblico {#importing-an-audience}
 
@@ -91,7 +95,7 @@ Puoi esportare un pubblico da Adobe Campaign ad Audience Manager utilizzando un 
 
    Completare l&#39;operazione facendo clic sul simbolo di spunta in alto a destra della finestra, quindi sul pulsante **[!UICONTROL OK]**.
 
-1. Selezionare **[!UICONTROL AMC Data source]** per specificare il tipo di dati previsto. Lo schema viene determinato automaticamente.
+1. Select **[!UICONTROL AMC Data source]** per specificare il tipo di dati previsto. Lo schema viene determinato automaticamente.
 
    ![](assets/aam_export_audience_activity.png)
 

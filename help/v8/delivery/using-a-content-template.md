@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '462'
 ht-degree: 2%
 ---
 # Utilizzare un modello di contenuto{#using-a-content-template}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come fare riferimento a un modello di contenuto in una consegna, creare un&#39;istanza di contenuto e distribuirla in modo da poter creare automaticamente la consegna in base al contenuto selezionato.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sui modelli di contenuto {#about-content-templates}
 

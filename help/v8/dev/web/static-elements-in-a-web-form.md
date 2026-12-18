@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
-ht-degree: 2%
+source-wordcount: '1403'
+ht-degree: 1%
 ---
 # Elementi statici in un modulo web{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come inserire contenuti, collegamenti e immagini di HTML, personalizzare contenuti di HTML e utilizzare variabili di testo per definire il testo dei moduli Web una sola volta e gestire le traduzioni con lo strumento di traduzione integrato.
+
+>[!ENDSHADEBOX]
 
 È possibile includere nelle pagine del modulo elementi con i quali l&#39;utente non ha alcuna interazione, ovvero elementi statici quali immagini, contenuto HTML, una barra orizzontale o un collegamento ipertestuale. Questi elementi vengono creati tramite il primo pulsante nella barra degli strumenti, selezionando **[!UICONTROL Static elements]**.
 
@@ -152,7 +156,7 @@ Nel nostro esempio, il nome e il cognome del destinatario sono memorizzati in un
 
 Questo produce il seguente risultato:
 
-![Pagina modulo 2 di 2 saluta il destinatario per nome e marchio, con Seleziona il modello e l&#39;anno degli elenchi di auto](assets/s_ncs_admin_survey_tag_ctx_2.png)
+![Pagina modulo 2 di 2 saluta il destinatario per nome e marchio, con Select il tuo modello e l&#39;Anno della tua lista auto](assets/s_ncs_admin_survey_tag_ctx_2.png)
 
 ### Usa variabili di testo {#using-text-variables}
 
@@ -187,9 +191,9 @@ Questa modalità operativa consente di definire il testo dei moduli web una sola
 
 Le immagini da includere nei moduli devono essere salvate in un server accessibile dall&#39;esterno.
 
-Selezionare il menu **[!UICONTROL Static elements]** > **[!UICONTROL Image]**.
+Select il menu **[!UICONTROL Static elements]** > **[!UICONTROL Image]**.
 
-Seleziona l’origine dell’immagine da inserire: può provenire dalla libreria delle risorse pubbliche o essere memorizzata su un server esterno accessibile dall’esterno.
+Select l’origine dell’immagine da inserire: può provenire dalla libreria delle risorse pubbliche o essere memorizzata su un server esterno accessibile dall’esterno.
 
 ![Proprietà degli elementi immagine per un logo, con l&#39;elenco di origini immagine che offre Libreria ed Esterna](assets/s_ncs_admin_survey_add_img.png)
 

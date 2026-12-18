@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
+source-wordcount: '350'
 ht-degree: 4%
 ---
 # Indirizzi di seed{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come estendere lo schema nms:seedMember e modificare il modulo seedMember in modo da poter fare riferimento ai campi della tabella dei destinatari personalizzata negli indirizzi seed.
+
+>[!ENDSHADEBOX]
 
 Se la tabella dei destinatari è personalizzata, sono necessarie configurazioni aggiuntive. Lo schema **[!UICONTROL nms:seedMember]** deve essere esteso. Viene aggiunta una scheda aggiuntiva agli indirizzi di seed per definire i campi appropriati, come illustrato di seguito:
 

@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
+source-wordcount: '237'
 ht-degree: 1%
 ---
 # Gestione dei modelli di offerta{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un modello di offerta e duplicarne uno esistente in modo che venga offerto al momento della creazione di un&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 I modelli di offerta sono forniti come standard in Adobe Campaign. Puoi utilizzarli dopo aver creato le offerte, averle duplicate o adattato la loro configurazione alle tue esigenze. Puoi anche creare modelli personalizzati. Le offerte di modelli sono archiviate nella cartella **Risorse** > **Modelli** > **Modelli di offerta**.
 

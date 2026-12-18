@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 8%
+source-wordcount: '423'
+ht-degree: 7%
 ---
 # Consegna continua{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come aggiungere nuovi destinatari a una consegna esistente con un&#39;azione di consegna continua, elaborare gli errori e configurarla in modo da evitare di creare ogni volta una nuova consegna.
+
+>[!ENDSHADEBOX]
 
 Un&#39;azione di tipo **Consegna continua** consente di aggiungere nuovi destinatari a una consegna esistente. Questo tipo di consegna evita di dover creare ogni volta una nuova consegna: questa modalità è spesso più efficiente, in particolare per gli avvisi o le notifiche di basso volume inviate come e quando necessario.
 

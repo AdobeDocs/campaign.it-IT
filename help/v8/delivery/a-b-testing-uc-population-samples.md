@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 8%
+source-wordcount: '214'
+ht-degree: 7%
 ---
 # Test AB: configurare i campioni di popolazione {#step-2--configuring-population-samples}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare le attività Query e Split, creare le popolazioni A e B con campionamento casuale e generare la popolazione rimanente in modo da poter eseguire il targeting solo di una parte della popolazione di ciascuna consegna.
+
+>[!ENDSHADEBOX]
 
 ## Configurare l’attività Query {#configuring-the-query-activity}
 

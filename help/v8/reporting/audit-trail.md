@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # Audit trail{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere a Audit trail, controllare le ultime modifiche apportate alle entità e abilitarlo o disabilitarlo per un&#39;attività specifica per risparmiare spazio nel database.
+
+>[!ENDSHADEBOX]
 
 La funzionalità **[!UICONTROL Audit trail]** di Adobe Campaign offre un record granulare di tutte le modifiche apportate a entità importanti all&#39;interno dell&#39;istanza, in genere quelle che influiscono in modo significativo sul corretto funzionamento dell&#39;istanza. Fungendo da registro in tempo reale, acquisisce un elenco dettagliato di azioni ed eventi nel momento in cui si verificano.
 
@@ -109,7 +115,7 @@ Per accedere a **[!UICONTROL Audit trail]** dell&#39;istanza:
 
 1. Viene visualizzata la finestra **[!UICONTROL Audit trail]** con l&#39;elenco delle entità. Adobe Campaign controllerà le azioni di creazione, modifica ed eliminazione per le diverse entità.
 
-   Selezionate una delle entità per ulteriori informazioni sulle ultime modifiche.
+   Select è una delle entità per ulteriori informazioni sulle ultime modifiche.
 
 1. La finestra **[!UICONTROL Audit entity]** fornisce informazioni più dettagliate sull&#39;entità scelta, ad esempio:
 
@@ -135,7 +141,7 @@ Per eseguire questa operazione:
 
 1. Nel menu **[!UICONTROL Administration]**, selezionare **[!UICONTROL Platform]** e quindi **[!UICONTROL Options]**.
 
-1. Selezionate una delle seguenti opzioni a seconda dell&#39;entità da attivare/disattivare:
+1. Select una delle seguenti opzioni a seconda dell’entità da attivare/disattivare:
 
    * Per il flusso di lavoro: **[!UICONTROL XtkAudit_Workflows]**
    * Per gli schemi: **[!UICONTROL XtkAudit_DataSchema]**

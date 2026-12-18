@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 7a710960-7e41-4462-bd5e-18e874aa46f8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KikEyxXS3iB2EJUMm7D4XOxXRzflBGVlewWTvuu5LzA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1459'
 ht-degree: 0%
 ---
 # Ambienti e architettura di interazione di Campaign
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come funzionano gli ambienti di progettazione e live e le interazioni in entrata e in uscita e come viene utilizzata un&#39;architettura distribuita delle istanze di controllo ed esecuzione in modo da supportare la scalabilità e fornire un servizio 24 ore su 24, 7 giorni su 7 sul canale in entrata.
+
+>[!ENDSHADEBOX]
 
 ## Ambienti {#environments}
 

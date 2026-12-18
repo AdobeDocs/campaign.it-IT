@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '320'
+ht-degree: 3%
 ---
 # Gestire i fusi orari{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere il fuso orario delle attività pianificate e sostituirlo per un&#39;attività specifica, ad esempio l&#39;importazione dei dati, in modo da poter collegare le date al loro fuso orario corretto.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di gestire i ritardi tra i vari paesi interessati dalla stessa istanza. La configurazione applicata viene configurata durante la creazione dell’istanza.
 

@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
+source-wordcount: '924'
 ht-degree: 0%
 ---
 # Campagne ricorrenti e periodiche {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un modello per campagne ricorrenti, creare la campagna ricorrente e creare una campagna periodica in modo da poter creare automaticamente flussi di lavoro e istanze di campagne in base a una pianificazione.
+
+>[!ENDSHADEBOX]
 
 Una **campagna ricorrente** è una campagna basata su un modello specifico, i cui flussi di lavoro sono configurati per essere eseguiti in base a una pianificazione associata. Il targeting viene duplicato su ogni esecuzione e vengono tracciati i vari processi e le popolazioni di destinazione.  Una volta configurate, le campagne ricorrenti creano automaticamente un nuovo flusso di lavoro (duplicando il modello di flusso di lavoro) ed eseguilo. Ad esempio, se devi inviare un promemoria mensile a un segmento di pubblico, configura una campagna ricorrente in modo che, all’inizio di ogni anno, crei 12 flussi di lavoro, uno per ogni mese. [Ulteriori informazioni](#create-a-recurring-campaign)
 

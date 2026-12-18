@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 3%
+source-wordcount: '225'
+ht-degree: 2%
 ---
 # Monitorare l’esecuzione dei processi {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come leggere i messaggi di registro e i record rifiutati di un processo e controllarne lo stato in modo da poter tenere traccia dell&#39;esecuzione dei processi di importazione ed esportazione direttamente dall&#39;elenco dei processi di importazione/esportazione.
+
+>[!ENDSHADEBOX]
 
 È possibile tenere traccia dell&#39;esecuzione dei processi di importazione ed esportazione direttamente dall&#39;elenco dei processi di importazione/esportazione.
 

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # Invia una copia dei messaggi a un indirizzo Ccn {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come abilitare il campo CCN e-mail in un modello di consegna e segui i guardrail in modo da poter conservare una copia delle e-mail inviate in un indirizzo CCN, dove un sistema esterno può elaborarle e archiviarle.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -51,7 +57,7 @@ La destinazione di archiviazione è l’indirizzo e-mail Ccn scelto, che rimarr�
 
 >[!NOTE]
 >
->In qualità di utente di Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} per comunicare l&#39;indirizzo e-mail Ccn da utilizzare per l&#39;archiviazione.
+>In qualità di utente Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} per comunicare l&#39;indirizzo e-mail Ccn da utilizzare per l&#39;archiviazione.
 
 ## Abilita CCN e-mail {#enable-bcc}
 

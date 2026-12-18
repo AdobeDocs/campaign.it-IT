@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
+source-wordcount: '1743'
 ht-degree: 0%
 ---
 # Definizione delle proprietà dei moduli web{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare l&#39;archiviazione dei dati dei moduli, una pagina di errore, il rendering, il controllo di accesso e i parametri URL in modo da poter configurare e personalizzare completamente i moduli web per soddisfare le tue esigenze.
+
+>[!ENDSHADEBOX]
 
 Puoi configurare e personalizzare completamente i moduli web per soddisfare le tue esigenze. I parametri devono essere immessi nella finestra delle proprietà.
 

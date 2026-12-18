@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1151'
 ht-degree: 2%
 ---
 # Creare un’offerta
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un&#39;offerta, impostarne il periodo di idoneità e i filtri, assegnare al motore i pesi necessari per scegliere tra più offerte, definirne il contenuto e visualizzarne l&#39;anteprima.
+
+>[!ENDSHADEBOX]
 
 Per creare un’offerta, effettua le seguenti operazioni:
 
@@ -70,7 +77,7 @@ Nella scheda **[!UICONTROL Eligibility]** dell&#39;offerta, applica i filtri all
 
 A tale scopo, fare clic sul collegamento **[!UICONTROL Edit query]** e selezionare il filtro che si desidera applicare.
 
-![Selezionare la procedura guidata delle condizioni di filtro delle destinazioni, aperta dal collegamento Modifica query nella scheda Idoneità.](assets/offer_eligibility_create_003.png)
+![Creazione guidata condizioni di filtro targeting di Select, aperta dal collegamento Modifica query nella scheda Idoneità.](assets/offer_eligibility_create_003.png)
 
 Se sono già stati creati filtri predefiniti, puoi selezionarli dall’elenco dei filtri utente. [Ulteriori informazioni](interaction-predefined-filters.md)
 
@@ -178,7 +185,7 @@ Per eseguire questa operazione:
 
    ![Scheda Anteprima dell&#39;offerta, in cui sono elencate le rappresentazioni da visualizzare in anteprima per ogni spazio dell&#39;offerta.](assets/offer_preview_create_001.png)
 
-1. Seleziona la rappresentazione dell’offerta da visualizzare.
+1. Select la rappresentazione dell’offerta che desideri visualizzare.
 
    ![Scheda Anteprima con la rappresentazione E-mail/client espansa per visualizzare il contenuto dell&#39;offerta di cui è stato eseguito il rendering.](assets/offer_preview_create_002.png)
 

@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1420'
 ht-degree: 13%
 ---
 # Best practice per i flussi di lavoro{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come organizzare, denominare e monitorare i flussi di lavoro, configurare le attività, aggiornare i flussi di lavoro e pianificare l&#39;esecuzione, per ottimizzare le prestazioni dei flussi di lavoro di Campaign e migliorare la progettazione dei flussi di lavoro.
+
+>[!ENDSHADEBOX]
 
 Di seguito sono elencate le linee guida generali per ottimizzare le prestazioni del flusso di lavoro di Campaign, migliorarne la progettazione e selezionare le impostazioni corrette.
 
@@ -140,7 +146,7 @@ Vengono mantenute solo le tabelle di lavoro dell’ultima esecuzione del flusso 
 
 L&#39;opzione **Registra query SQL nel diario** è disponibile nella scheda **[!UICONTROL Execution]** delle proprietà del flusso di lavoro. Questa opzione registra tutte le query SQL dalle diverse attività e fornisce un modo per visualizzare cosa viene effettivamente eseguito dalla piattaforma. Tuttavia, questa opzione deve essere utilizzata solo **temporaneamente** durante lo sviluppo e **non attivata in produzione**.
 
-Si consiglia di eliminare i registri quando non sono più necessari. La cronologia del flusso di lavoro non viene eliminata automaticamente: tutti i messaggi vengono conservati per impostazione predefinita. La cronologia può essere eliminata tramite il menu **[!UICONTROL File > Actions]** o facendo clic sul pulsante Azioni nella barra degli strumenti sopra l&#39;elenco. Selezionare Rimuovi cronologia.
+Si consiglia di eliminare i registri quando non sono più necessari. La cronologia del flusso di lavoro non viene eliminata automaticamente: tutti i messaggi vengono conservati per impostazione predefinita. La cronologia può essere eliminata tramite il menu **[!UICONTROL File > Actions]** o facendo clic sul pulsante Azioni nella barra degli strumenti sopra l&#39;elenco. Cronologia di Select Purge.
 Per informazioni su come eliminare i registri, consulta questa [documentazione](start-a-workflow.md).
 
 ### Pianificazione del flusso di lavoro {#workflow-planning}

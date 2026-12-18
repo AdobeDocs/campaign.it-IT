@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1153'
-ht-degree: 16%
+source-wordcount: '1188'
+ht-degree: 15%
 ---
 # Utilizzare i modelli di consegna {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come duplicare un modello incorporato, convertire una consegna, creare un modello da zero e utilizzare i modelli in modo da poter riutilizzare una configurazione per facilitare e standardizzare l&#39;implementazione.
+
+>[!ENDSHADEBOX]
 
 ## Introduzione ai modelli di consegna
 
@@ -85,7 +92,7 @@ Il modo più semplice per creare un modello di consegna è consiste nel duplicar
 Per duplicare un modello di consegna, segui la procedura seguente:
 
 1. Passa a **[!UICONTROL Resources > Templates > Delivery templates]** in Adobe Campaign Explorer.
-1. Seleziona un modello di consegna integrato. I modelli incorporati sono visualizzati in grassetto nell’elenco.
+1. Select è un modello di consegna integrato. I modelli incorporati sono visualizzati in grassetto nell’elenco.
 1. Fare clic con il pulsante destro del mouse e selezionare **[!UICONTROL Duplicate]**.
 
    ![Elenco dei modelli di consegna con menu di scelta rapida aperto e duplicato selezionato in un modello incorporato](assets/duplicate-built-in-template.png)
@@ -104,7 +111,7 @@ Una consegna può essere convertita in un modello per nuove azioni di consegna r
 
 Per convertire una consegna in un modello, segui la procedura seguente:
 
-1. Seleziona la consegna dall’elenco di consegna, accessibile tramite il nodo **[!UICONTROL Campaign management]** di Campaign Explorer.
+1. Select la consegna dall’elenco di consegna, accessibile tramite il nodo **[!UICONTROL Campaign management]** di Campaign explorer.
 
 1. Fare clic con il pulsante destro del mouse e selezionare **[!UICONTROL Actions > Save as template...]**.
 
@@ -130,7 +137,7 @@ Per configurare un modello di consegna da zero, segui la procedura seguente:
 1. Nella scheda **Generale**, confermare o modificare i percorsi selezionati nei menu a discesa **Cartella di esecuzione**, **Cartella** e **Indirizzamento**.
 1. Completa la categoria **Parametri e-mail** con l&#39;oggetto dell&#39;e-mail e la popolazione di destinazione.
 1. Aggiungi il tuo **contenuto HTML** per personalizzare il modello. Puoi visualizzare un [collegamento a una pagina speculare](../send/mirror-page.md) e un collegamento per annullare l&#39;abbonamento.
-1. Selezionare la scheda **Anteprima**. Nel menu a discesa **Prova personalizzazione**, seleziona **Destinatario** per visualizzare in anteprima il modello come profilo scelto.
+1. Select la scheda **Anteprima**. Nel menu a discesa **Prova personalizzazione**, seleziona **Destinatario** per visualizzare in anteprima il modello come profilo scelto.
 1. Fai clic su **Salva**. Il modello è ora pronto per essere utilizzato in una consegna.
 
 
@@ -146,9 +153,9 @@ Se non riesci a visualizzare il modello, fai clic sulla cartella **[!UICONTROL S
 
 ![Finestra di dialogo per la selezione delle cartelle con i modelli di consegna, aperta dal campo Modello di consegna](assets/browse-templates.png)
 
-Selezionare la directory desiderata dal campo **[!UICONTROL Folder]** oppure fare clic sull&#39;icona **[!UICONTROL Display sub-levels]** per visualizzare il contenuto delle directory nelle sottostrutture della directory corrente.
+Select la directory desiderata dal campo **[!UICONTROL Folder]** oppure fare clic sull&#39;icona **[!UICONTROL Display sub-levels]** per visualizzare il contenuto delle directory nelle sottostrutture della directory corrente.
 
-Selezionare il modello di consegna da utilizzare e fare clic su **[!UICONTROL Ok]**.
+Select il modello di consegna da utilizzare e fare clic su **[!UICONTROL Ok]**.
 
 ### Eseguire un modello {#execute-a-template}
 
@@ -156,7 +163,7 @@ Puoi avviare l’esecuzione di un modello direttamente dall’elenco dei modelli
 
 Per eseguire manualmente un modello, effettua le seguenti operazioni:
 
-1. Seleziona il modello da eseguire e fai clic con il pulsante destro del mouse. Seleziona **[!UICONTROL Actions>Execute the delivery template...]**.
+1. Select il modello da eseguire e fai clic con il pulsante destro del mouse. Seleziona **[!UICONTROL Actions>Execute the delivery template...]**.
 
    È inoltre possibile utilizzare **[!UICONTROL File>Actions>Execute the delivery template...]**.
 

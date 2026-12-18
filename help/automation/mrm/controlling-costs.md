@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3051'
+source-wordcount: '3088'
 ht-degree: 0%
 ---
 # Controllare i costi{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un budget, aggiungere categorie di spesa e seguire come i costi vengono impegnati, calcolati e addebitati in modo da poter monitorare gli importi allocati, impegnati, impegnati e spesi dalla stessa visualizzazione.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di controllare i costi di marketing programmati, impegnati e fatturati e di suddividerli per categoria utilizzando il modulo Gestione risorse marketing.
 

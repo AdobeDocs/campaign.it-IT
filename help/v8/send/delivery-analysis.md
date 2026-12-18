@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
+source-wordcount: '779'
 ht-degree: 5%
 ---
 # Analisi della consegna {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come avviare l&#39;analisi della consegna, leggerne i risultati e configurare le impostazioni di analisi e le modalità di approvazione in modo da poter avviare o annullare l&#39;analisi senza rischi.
+
+>[!ENDSHADEBOX]
 
 L’analisi è il passaggio di preparazione della consegna. Può essere avviato una volta definito il pubblico target e testato il contenuto del messaggio. Durante l’analisi della consegna, viene calcolata la popolazione target e viene preparato il contenuto della consegna. Una volta completata, la consegna è pronta per essere inviata.
 
@@ -39,7 +46,7 @@ L’analisi è il passaggio di preparazione della consegna. Può essere avviato 
 Per preparare la consegna, assicurati che il contenuto e il target della consegna siano stati definiti e segui i passaggi seguenti:
 
 1. Dalle finestre di consegna, fare clic sul pulsante **[!UICONTROL Send]**.
-1. Selezionare **[!UICONTROL Deliver as soon as possible]** per eseguire il calcolo del pubblico e la preparazione del contenuto per un invio immediato. Puoi anche posticipare la consegna a una data successiva, oppure ottenere una stima della popolazione senza preparare il contenuto.
+1. Select **[!UICONTROL Deliver as soon as possible]** per eseguire il calcolo del pubblico e la preparazione del contenuto per un invio immediato. Puoi anche posticipare la consegna a una data successiva, oppure ottenere una stima della popolazione senza preparare il contenuto.
 
    ![Invia alla finestra di dialogo del target di consegna principale con Consegna selezionata il prima possibile, più il pulsante Analizza](assets/delivery-analysis-start.png)
 
@@ -98,7 +105,7 @@ Questa scheda consente di accedere alle seguenti opzioni:
 
   Se durante l’analisi vengono generati avvisi (ad esempio, se determinati caratteri sono accentuati nell’oggetto della consegna, ecc.), puoi configurare la consegna per definire se deve ancora essere eseguita. Per impostazione predefinita, l’utente deve confermare l’invio di messaggi al termine della fase di analisi: si tratta di convalida **manuale**.
 
-  Seleziona un’altra modalità di approvazione dall’elenco a discesa nel campo appropriato.
+  Select consente di selezionare un’altra modalità di approvazione dall’elenco a discesa nel campo appropriato.
 
   Sono disponibili le seguenti modalità di approvazione:
 

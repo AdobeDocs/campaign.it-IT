@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
+source-wordcount: '834'
 ht-degree: 1%
 ---
 # Flusso di lavoro per consegna cross-channel{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un pubblico, un messaggio e-mail con un&#39;offerta e segmentare i destinatari in base al comportamento, in modo da poter inviare un messaggio e-mail a un gruppo e un messaggio SMS a un altro gruppo.
+
+>[!ENDSHADEBOX]
 
 Questo caso d’uso presenta un esempio che coinvolge un flusso di lavoro di consegna cross-channel. Il concetto generale delle consegne cross-channel è presentato in [questa sezione](cross-channel-deliveries.md).
 

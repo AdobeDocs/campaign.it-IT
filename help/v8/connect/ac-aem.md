@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 0%
 ---
 # Utilizzare Campaign e Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come connettere Adobe Experience Manager as a Cloud Service, importare contenuti e-mail e risorse in modo da poter gestire il contenuto delle consegne e-mail direttamente in Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 L’integrazione tra Adobe Campaign e Adobe Experience Manager consente di gestire il contenuto delle consegne e-mail e dei moduli direttamente in Adobe Experience Manager.
 
@@ -57,7 +63,7 @@ Le sezioni seguenti descrivono l’integrazione nella console client di Campaign
 
 >[!NOTE]
 >
->In qualità di utente di Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support) per integrare Adobe Experience Manager con Campaign.
+>In qualità di utente Managed Cloud Services, [contatta Adobe](../start/campaign-faq-comprehensive.md#support) per integrare Adobe Experience Manager con Campaign.
 
 ## Importa contenuto da Adobe Experience Manager {#integrating-with-aem}
 
@@ -75,7 +81,7 @@ Questa integrazione può essere utilizzata, ad esempio, per creare una newslette
 
    ![Cartella e-mail AEM Sites con il menu Crea aperto e Pagina selezionata](assets/aem_authoring_2.png)
 
-1. Seleziona il modello **[!UICONTROL Adobe Campaign Email]** e assegna un nome alla newsletter.
+1. Select il modello **[!UICONTROL Adobe Campaign Email]** e assegna un nome alla newsletter.
 
 1. Dopo aver creato la pagina, accedere al menu **[!UICONTROL Page information]** e fare clic su **[!UICONTROL Open Properties]**.
 

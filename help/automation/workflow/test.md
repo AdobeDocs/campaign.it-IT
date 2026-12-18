@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '210'
+source-wordcount: '243'
 ht-degree: 3%
 ---
 # Test{#test}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come definire le condizioni come espressioni JavaScript in un&#39;attività Test e calcolare un risultato nello script di inizializzazione in modo da poter riutilizzare il risultato in condizioni diverse.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività di tipo **Test** attiva la prima transizione che soddisfa la condizione associata. Se non viene soddisfatta alcuna condizione e se l&#39;opzione **[!UICONTROL Use the default fork]** è attivata, verrà attivata la transizione predefinita.
 

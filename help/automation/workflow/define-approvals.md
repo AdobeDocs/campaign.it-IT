@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
+source-wordcount: '922'
 ht-degree: 2%
 ---
 # Definire le approvazioni {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come rispondere alle approvazioni tramite e-mail o nella console, assegnare gruppi di operatori e impostare le scadenze in modo da consentire agli operatori di prendere decisioni relative a un flusso di lavoro o di confermarne l&#39;esecuzione.
+
+>[!ENDSHADEBOX]
 
 Le approvazioni consentono agli operatori di prendere decisioni relative a un flusso di lavoro o di confermarne l’esecuzione.
 

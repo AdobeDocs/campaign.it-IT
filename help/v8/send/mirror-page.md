@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 51%
+source-wordcount: '525'
+ht-degree: 47%
 ---
 # Collegamento alla pagina mirror {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere un collegamento alla pagina speculare, gestirne la generazione e verificare la presenza di un destinatario in modo da consentire agli utenti di visualizzare il messaggio e-mail online in caso di problemi di rendering o immagini danneggiate nella casella in entrata.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sulla pagina mirror {#about-mirror-page}
 
@@ -81,7 +87,7 @@ Per accedere a questa pagina mirror:
 
 1. Una volta inviata la consegna, aprila e passa alla relativa scheda **[!UICONTROL Delivery]**.
 
-1. Selezionare un destinatario e fare clic sul collegamento **[!UICONTROL Display the mirror page for this message...]**.
+1. Select un destinatario e fare clic sul collegamento **[!UICONTROL Display the mirror page for this message...]**.
 
    ![Registri di consegna con un registro selezionato e il collegamento Visualizza la pagina speculare per questo messaggio in basso a sinistra](assets/mirror-page-display.png){width="800"}
 

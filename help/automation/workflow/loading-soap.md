@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '324'
 ht-degree: 3%
 ---
 # Caricamento (SOAP){#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare un esempio XML o un file WSDL, esaminare le colonne identificate e immettere gli script di inizializzazione, iterazione e finalizzazione in modo da poter raccogliere i dati quando non è possibile eseguire la raccolta diretta tramite FDA in un database esterno.
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

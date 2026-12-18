@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 11%
+source-wordcount: '222'
+ht-degree: 9%
 ---
 # Creazione di un elenco di profili con un flusso di lavoro{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un flusso di lavoro di targeting con un&#39;attività Query e un&#39;attività di aggiornamento Elenco, quindi eseguilo in modo da poter creare un elenco di tipi di elenco basato sulla nuova tabella dei destinatari.
+
+>[!ENDSHADEBOX]
 
 Per creare un elenco di tipi **[!UICONTROL List]** basato sulla nuova tabella dei destinatari, è necessario creare un flusso di lavoro di targeting che genererà l&#39;elenco.
 

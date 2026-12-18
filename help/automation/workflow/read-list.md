@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # Lettura di un elenco{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare l&#39;attività Leggi elenco per copiare i dati da un elenco nella tabella di lavoro del flusso di lavoro, filtrarli ed escludere gli indirizzi e-mail da un target di consegna in modo da poter utilizzare i dati in tutto il flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 I dati elaborati in un flusso di lavoro possono provenire da elenchi in cui i dati sono stati preparati o strutturati in precedenza (dopo una precedente segmentazione o caricamento di file).
 

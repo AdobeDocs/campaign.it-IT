@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # Allegare file a un’e-mail{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come seguire i guardrail degli allegati, allegare un file locale e creare allegati calcolati in modo da poter personalizzare il contenuto dell&#39;allegato per ogni destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sugli allegati e-mail {#about-email-attachments}
 
@@ -38,7 +44,7 @@ Puoi allegare uno o più file a una consegna e-mail.
 
 Esistono due casi possibili:
 
-* Seleziona un file e allegalo alla consegna così com’è.
+* Select un file e allegalo alla consegna così com’è.
 * Personalizza il contenuto dell’allegato per ciascun destinatario. In questo caso, è necessario creare un **allegato calcolato**: il nome dell&#39;allegato viene calcolato al momento della consegna per ogni messaggio in base al destinatario. Il contenuto può anche essere personalizzato e convertito in formato PDF al momento della consegna, se disponi dell&#39;opzione **Stampa digitale variabile**.
 
 >[!NOTE]
@@ -85,7 +91,7 @@ Per creare un allegato personalizzato, effettua le seguenti operazioni:
 
 1. Fai clic sul collegamento **[!UICONTROL Attachments]**.
 1. Fare clic sul pulsante **[!UICONTROL Add]**, quindi selezionare **[!UICONTROL Calculated attachment]**.
-1. Selezionare il tipo di calcolo dall&#39;elenco a discesa **[!UICONTROL Type]**:
+1. Select il tipo di calcolo dall&#39;elenco a discesa **[!UICONTROL Type]**:
 
 ![Finestra di dialogo per la definizione dell&#39;allegato con l&#39;elenco a discesa Tipo che mostra le quattro opzioni calcolate per l&#39;allegato](assets/s_ncs_user_wizard_email01_136.png)
 
@@ -100,7 +106,7 @@ Sono disponibili le seguenti opzioni:
 
 Se l&#39;allegato è un file locale, selezionare l&#39;opzione: **[!UICONTROL File name is specified when creating the delivery template]**. Il file viene selezionato localmente e caricato sul server. Segui i passaggi seguenti:
 
-1. Selezionare il file da caricare nel campo **[!UICONTROL Local file]**.
+1. Select il file da caricare nel campo **[!UICONTROL Local file]**.
 1. Se necessario, specifica l’etichetta. L’etichetta sostituisce il nome del file quando viene visualizzato nei sistemi di messaggistica. Se non viene specificato nulla, per impostazione predefinita viene utilizzato il nome del file.
 
    ![Scheda Generale della definizione dell&#39;allegato con i campi Tipo, Etichetta e File locale e l&#39;opzione Carica file sul server](assets/s_ncs_user_wizard_email_calc_attachement_02.png)
@@ -119,9 +125,9 @@ L&#39;opzione **[!UICONTROL The file content is personalized and converted into 
 
 Per questo tipo di allegato, attenersi ai seguenti passaggi di configurazione:
 
-1. Seleziona il file da caricare.
+1. Select il file da caricare.
 1. Se necessario, specifica l’etichetta.
-1. Selezionare **[!UICONTROL Upload file on the server]**, quindi fare clic su **[!UICONTROL Update on server]** per avviare il trasferimento.
+1. Select **[!UICONTROL Upload file on the server]**, quindi fare clic su **[!UICONTROL Update on server]** per avviare il trasferimento.
 1. Puoi visualizzare un’anteprima. A questo scopo, seleziona un destinatario.
 
    ![Finestra di dialogo di definizione dell&#39;allegato che visualizza l&#39;anteprima del PDF personalizzato per un destinatario selezionato dall&#39;elenco di anteprima](assets/s_ncs_user_wizard_email_calc_attachement_07.png)

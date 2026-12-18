@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '424'
 ht-degree: 1%
 ---
 # Caratteristiche di uno schema{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come impostare l&#39;attributo view e forzare i nomi SQL delle tabelle e delle colonne, quindi dichiarare i campi indicizzati in modo da ottenere prestazioni migliori durante l&#39;ordinamento dei record di un elenco dalla console client.
+
+>[!ENDSHADEBOX]
 
 Le caratteristiche di uno schema che fa riferimento a una tabella esistente sono le seguenti:
 

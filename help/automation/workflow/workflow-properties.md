@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '684'
-ht-degree: 31%
+source-wordcount: '724'
+ht-degree: 29%
 ---
 # Proprietà del flusso di lavoro{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come pianificare i flussi di lavoro delle campagne in base ai periodi di priorità o di bassa attività, registrare le query SQL nel giornale di registrazione e configurare la gestione degli errori in modo da poter inviare una notifica tramite e-mail ai supervisori quando lo stato di un flusso di lavoro diventa Non riuscito.
+
+>[!ENDSHADEBOX]
 
 ## Scheda Esecuzione {#execution-tab}
 

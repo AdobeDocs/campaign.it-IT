@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '583'
 ht-degree: 0%
 ---
 # Eseguire una query tramite una relazione molti-a-molti {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come filtrare un elemento di raccolta con non esiste come operatore, passare ai nomi con lettere maiuscole e aggiungere un campo calcolato in modo da poter estrarre profili senza registro di tracciamento per un periodo definito.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo recuperare i destinatari non contattati negli ultimi 7 giorni. Questa query riguarda tutte le consegne.
 

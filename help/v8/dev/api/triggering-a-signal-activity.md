@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # Attivazione di attività di segnale {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come eseguire una richiesta GET per recuperare l&#39;URL del trigger e una richiesta POST con gli attributi di origine e parametri in modo da integrare facilmente le automazioni Campaign con il sistema esterno.
+
+>[!ENDSHADEBOX]
 
 In un flusso di lavoro Adobe Campaign Standard possono essere presenti una o più attività **External signal**. Queste attività sono &quot;listener&quot; che attendono di essere attivate.
 

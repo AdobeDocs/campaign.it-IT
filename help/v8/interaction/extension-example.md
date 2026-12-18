@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # Estensione esemplificativa{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come estendere lo schema nms:interaction con nuovi attributi, utilizzarli nei criteri di idoneità e farvi riferimento nelle chiamate di SOAP in modo da poter arricchire i criteri di idoneità delle offerte.
+
+>[!ENDSHADEBOX]
 
 Nel caso di un contatto in entrata (call center o sito web), le offerte più rilevanti sono suggerite a un determinato contatto utilizzando una serie di regole di idoneità. Per arricchire i criteri di idoneità delle offerte, estendere lo schema **nms:interaction**.
 

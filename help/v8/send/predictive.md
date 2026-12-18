@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # Ottimizzazione del tempo di invio e punteggio di coinvolgimento predittivo{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri cosa offrono ai clienti Managed Cloud Services i modelli Predictive Send Time Optimization e Predictive Engagement Scoring per prevedere i tempi di invio ottimali e la probabilità che un destinatario sia interessato a un messaggio o neghi il consenso.
+
+>[!ENDSHADEBOX]
 
 Grazie all’intelligenza artificiale e all’apprendimento automatico, l’ottimizzazione del tempo di invio e il punteggio di coinvolgimento predittivo di Adobe Campaign possono analizzare e prevedere i tassi di apertura, i tempi di invio ottimali e i tassi di abbandono probabili in base a metriche di coinvolgimento storiche.
 

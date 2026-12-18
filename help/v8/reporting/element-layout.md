@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '497'
 ht-degree: 1%
 ---
 # Layout degli elementi{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come definire le opzioni per ogni pagina, aggiungere un&#39;intestazione e un piè di pagina e utilizzare la scheda secondaria Testi in modo da centralizzare i testi utilizzati nel report e gestirne la traduzione.
+
+>[!ENDSHADEBOX]
 
 Oltre ai vari grafici dettagliati [qui](creating-a-chart.md#chart-types-and-variants), è possibile adattare la visualizzazione e aggiungere elementi alle pagine del report.
 

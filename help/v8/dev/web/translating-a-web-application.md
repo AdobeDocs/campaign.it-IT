@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 3%
+source-wordcount: '461'
+ht-degree: 2%
 ---
 # Progettare un’applicazione web{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come contrassegnare i blocchi HTML in DCE, raccogliere le stringhe da tradurre, tradurre e approvare in modo da poter visualizzare in anteprima le traduzioni selezionando la lingua desiderata.
+
+>[!ENDSHADEBOX]
 
 Puoi tradurre le pagine di applicazioni web create con l’editor di contenuti digitali (DCE) di Adobe Campaign.
 
@@ -44,7 +48,7 @@ Per contrassegnare le stringhe da tradurre:
 
    ![Editor applicazioni Web con l&#39;attività Page evidenziata in Preloading, Page, Storage, End flow](assets/dce_translation_3.png)
 
-1. Seleziona un blocco HTML.
+1. Blocco Select e HTML.
 1. Nel blocco dei parametri a destra, l&#39;opzione **[!UICONTROL Localization]** consente di contrassegnare il contenuto del blocco selezionato. Per impostazione predefinita, deve essere tradotto solo il titolo della pagina.
 
    ![Opzione di blocco con la sezione Localizzazione e l&#39;opzione Traduci sì/no evidenziata](assets/dce_translation_1.png)
@@ -62,7 +66,7 @@ Per contrassegnare le stringhe da tradurre:
 
    * Quando desideri rimuovere il flag da una stringa contenuta in un blocco già contrassegnato, non puoi modificare direttamente l’opzione di traduzione della stringa. Tuttavia, puoi accedere al blocco contenente la stringa per modificarlo.
 
-     ![Avviso della sezione di localizzazione che l&#39;elemento si trova già in un blocco da tradurre, con un pulsante Seleziona blocco](assets/dce_translation_2.png)
+     ![Avviso della sezione di localizzazione che l&#39;elemento si trova già in un blocco da tradurre, con un pulsante di blocco di Select](assets/dce_translation_2.png)
 
 1. Dopo aver completato il contrassegno delle stringhe, tornare all&#39;applicazione Web e selezionare la scheda **[!UICONTROL Translations]**.
 1. Seleziona **[!UICONTROL Collect the strings to translate]**. Le stringhe contrassegnate in DCE vengono aggiunte alle stringhe dell&#39;applicazione Web.

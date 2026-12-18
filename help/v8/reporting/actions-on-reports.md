@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # Azioni sui rapporti{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come esportare un report in formato Excel, PDF o OpenOffice, stamparlo e creare archivi di report in modo da poter visualizzare il report in vari periodi.
+
+>[!ENDSHADEBOX]
 
 Quando visualizzi un rapporto, la barra degli strumenti ti consente di eseguire un certo numero di azioni. Tali informazioni sono descritte di seguito.
 

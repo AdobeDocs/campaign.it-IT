@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 16%
+source-wordcount: '250'
+ht-degree: 14%
 ---
 # AND-join{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri in che modo un AND-join attiva la relativa transizione in uscita quando tutte le transizioni in entrata vengono attivate e come viene scelto il relativo set principale, in modo da poter confermare il completamento di determinate attività prima che il flusso di lavoro continui.
+
+>[!ENDSHADEBOX]
 
 Un join attiva la relativa transizione in uscita solo quando vengono attivate tutte le transizioni in entrata, ovvero quando tutte le attività precedenti sono state completate. Questo consente di verificare che alcune attività siano state completate prima di continuare a eseguire il flusso di lavoro.
 

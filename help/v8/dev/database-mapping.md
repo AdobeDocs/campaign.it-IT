@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # Mappatura del database{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come vengono generati i nomi SQL e i vincoli di campo di uno schema e come memorizzare i campi in XML in modo da poter aggiungere campi senza dover modificare la struttura fisica del database.
+
+>[!ENDSHADEBOX]
 
 La mappatura SQL dello schema di esempio fornisce il seguente documento XML:
 

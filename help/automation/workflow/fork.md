@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '376'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # Fork{#fork}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come configurare l&#39;attività Fork, unire le transizioni in uscita con un AND-join e segmentare il risultato di una query in modo da poter eseguire diverse attività in modo indipendente all&#39;interno dello stesso flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 È possibile utilizzare l&#39;attività **[!UICONTROL Fork]** per creare più transizioni in uscita ed eseguire più attività in modo indipendente all&#39;interno dello stesso flusso di lavoro.
 

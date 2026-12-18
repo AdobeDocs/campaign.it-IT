@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '861'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # Consegne di campagne di marketing {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aggiungere consegne a una campagna, avviare consegne e-mail o mobili e avviare consegne di direct mailing in modo da poterle inviare una volta concesse le approvazioni.
+
+>[!ENDSHADEBOX]
 
 Orchestrazione delle consegne cross-channel nelle campagne: semplifica le comunicazioni con Adobe Campaign tramite e-mail, SMS, notifiche push e messaggi in-app personalizzati. Puoi utilizzare contenuti multimediali avanzati come video, emoji o GIF e integrarli direttamente.
 

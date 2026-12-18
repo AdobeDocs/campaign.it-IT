@@ -26,12 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
+source-wordcount: '1082'
 ht-degree: 1%
 ---
 # Creare una pagina di destinazione{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un&#39;applicazione Web per la pagina di destinazione nella console di Adobe Campaign, caricare modelli di HTML, collegare campi modulo ai campi del database e pubblicare il contenuto in modo da poter salvare le informazioni fornite.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -54,7 +60,7 @@ Lo scopo principale di questo caso d’uso è fare in modo che i campi del modul
 Per creare una nuova applicazione Web di tipo Pagina di destinazione, attenersi alla procedura descritta di seguito.
 
 1. Passa alla scheda **[!UICONTROL Campaigns]** e fai clic sul collegamento **[!UICONTROL Web application]**, quindi sul pulsante **[!UICONTROL Create]**.
-1. Selezionare il modello **[!UICONTROL New landing page]** e immettere un&#39;etichetta, quindi fare clic su **[!UICONTROL Save]**.
+1. Select il modello **[!UICONTROL New landing page]** e immettere un&#39;etichetta, quindi fare clic su **[!UICONTROL Save]**.
 
    ![Finestra di dialogo Nuova applicazione Web con il modello Nuova pagina di destinazione, un&#39;etichetta e la cartella delle applicazioni Web](assets/dce_uc1_newlandingpage.png)
 
@@ -88,11 +94,11 @@ Un modello deve contenere:
 Per caricare il modello sulla prima pagina, effettua le seguenti operazioni:
 
 1. Aprire la prima attività **[!UICONTROL Page]** dell&#39;applicazione Web.
-1. Seleziona **[!UICONTROL From a file]** per recuperare il modello di contenuto.
+1. Select **[!UICONTROL From a file]** per recuperare il modello di contenuto.
 
    ![Scegliere una finestra di dialogo per contenuto in cui sono elencati i modelli: da un file, Contatto, Clickthrough dettagliato, Clickthrough e Acquisizione](assets/dce_uc1_selectmodel.png)
 
-1. Selezionare il file HTML da utilizzare.
+1. Select il file HTML da utilizzare.
 1. Fai clic su **Apri** per avviare l&#39;importazione.
 
    Durante il caricamento, viene visualizzato l’elenco dei file condivisi. Il sistema di importazione controlla che siano presenti tutti i file collegati al HTML selezionato (CSS, immagini, ecc.).
@@ -129,7 +135,7 @@ Iniziamo cambiando i colori della pagina. Per eseguire questa operazione:
 1. Aprire la pagina **[!UICONTROL Collection]**.
 1. Fare clic sullo sfondo.
 1. Fare clic su **Colore di sfondo** sul lato destro.
-1. Selezionare un nuovo colore di sfondo.
+1. Select: nuovo colore di sfondo.
 1. Fai clic su **OK** per confermare la modifica.
 
    ![Editor pagina con una finestra di dialogo di selezione dei colori che modifica il colore di sfondo del pulsante di collegamento ipertestuale selezionato](assets/dce_uc1_changecolor.png)
@@ -142,9 +148,9 @@ Iniziamo cambiando i colori della pagina. Per eseguire questa operazione:
 
 Stiamo per collegare i campi nella pagina a quelli nel database, per salvare le informazioni fornite.
 
-1. Seleziona un campo modulo.
+1. Select un campo modulo.
 1. Modifica la sezione **[!UICONTROL Field]** sul lato destro dell&#39;editor.
-1. Selezionare il campo del database da collegare al campo selezionato.
+1. Select il campo del database che si desidera collegare al campo selezionato.
 
    ![Campo della finestra di dialogo Destinatario con nome selezionato per mappare la zona di input a un campo del database](assets/dce_uc1_mapping.png)
 
@@ -158,9 +164,9 @@ Puoi rendere obbligatorio un campo: ad esempio, fai clic sul campo **[!UICONTROL
 
 Questo passaggio è obbligatorio perché consente all&#39;applicazione Web di determinare la sequenza dei passaggi successivi: salvataggio dei dati raccolti nel database e visualizzazione della pagina successiva (**Grazie**).
 
-1. Selezionare il pulsante **[!UICONTROL Send it!]** della pagina **[!UICONTROL Collection]**.
+1. Select il pulsante **[!UICONTROL Send it!]** della pagina **[!UICONTROL Collection]**.
 1. Fare clic sul menu a discesa **[!UICONTROL Action]**.
-1. Selezionare l&#39;azione **[!UICONTROL Next page]**.
+1. Select l&#39;azione **[!UICONTROL Next page]**.
 
    ![Impostazioni collegamento ipertestuale con il menu a discesa Azione aperto e la pagina successiva selezionata](assets/dce_uc1_actionbouton.png)
 
@@ -170,8 +176,8 @@ Questo passaggio ti consente di personalizzare la pagina di ringraziamento. Per 
 
 1. Aprire la pagina **[!UICONTROL Thank you]**.
 1. Posizionare il cursore in un&#39;area di testo in cui inserire il nome del destinatario.
-1. Selezionare **[!UICONTROL Personalization field]** nel menu **[!UICONTROL Insert]** della barra degli strumenti.
-1. Selezionare il nome.
+1. Select **[!UICONTROL Personalization field]** nel menu **[!UICONTROL Insert]** della barra degli strumenti.
+1. Select il nome.
 
    ![Menu Inserisci con campo Personalization selezionato e campo Nome scelto nella finestra di dialogo Inserisci un elemento](assets/dce_uc1_persochamp.png)
 

@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
-ht-degree: 2%
+source-wordcount: '1033'
+ht-degree: 1%
 ---
 # Progettare un sondaggio{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un sondaggio, aggiungere campi e configurare più controlli di scelta e contenitori delle domande in modo da rendere il sondaggio disponibile agli utenti e raccogliere e archiviare le risposte nel database.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -34,7 +40,7 @@ Questo capitolo descrive la progettazione di un modulo di tipo **Sondaggio** tra
 
 I moduli Web sono accessibili tramite il nodo **[!UICONTROL Resources > Online > Web applications]** della struttura. Per creare un sondaggio, fare clic sul pulsante **[!UICONTROL New]** sopra l&#39;elenco delle applicazioni oppure fare clic con il pulsante destro del mouse sull&#39;elenco e scegliere **[!UICONTROL New]**.
 
-Selezionare il modello di sondaggio (**[!UICONTROL newSurvey]** per impostazione predefinita).
+Select il modello di sondaggio (**[!UICONTROL newSurvey]** per impostazione predefinita).
 
 ![Viene aperta la finestra di dialogo Nuova applicazione Web con l&#39;elenco dei modelli per la scelta di un sondaggio o di un modello di modulo Web.](assets/s_ncs_admin_survey_select_template.png)
 
@@ -116,7 +122,7 @@ Utilizza un contenitore **Domanda** per aggiungere una domanda alla pagina e ins
 
 ![Scheda Generale del contenitore delle domande con l&#39;opzione Immetti il titolo in formato HTML selezionata e l&#39;editor di HTML visualizzato.](assets/s_ncs_admin_question_label.png)
 
-L&#39;etichetta della domanda viene immessa nel campo etichetta. In questo caso, verrà applicato lo stile del foglio di stile del modulo. Selezionare l&#39;opzione **[!UICONTROL Enter the title in HTML format]** per personalizzarla. In questo modo potrai accedere all’editor di HTML.
+L&#39;etichetta della domanda viene immessa nel campo etichetta. In questo caso, verrà applicato lo stile del foglio di stile del modulo. Select l&#39;opzione **[!UICONTROL Enter the title in HTML format]** per personalizzarla. In questo modo potrai accedere all’editor di HTML.
 
 >[!NOTE]
 >

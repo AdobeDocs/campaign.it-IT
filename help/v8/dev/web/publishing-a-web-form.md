@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1517'
 ht-degree: 0%
 ---
 # Pubblicare un modulo web{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come precaricare i dati del modulo, gestire il ciclo di vita di un modulo, pubblicarlo, distribuirlo tramite e-mail e registrare le risposte in modo da poter monitorare l&#39;impatto del modulo Web.
+
+>[!ENDSHADEBOX]
 
 ## Precaricamento dei dati del modulo {#pre-loading-the-form-data}
 
@@ -181,7 +185,7 @@ Viene visualizzata la scheda **[!UICONTROL Responses]** che consente di visualiz
 
 ![Scheda Risposte del modulo Web in cui sono elencate la data e il destinatario di ogni risposta al modulo](assets/s_ncs_admin_survey_trace_tab.png)
 
-Selezionare un destinatario e fare clic sul pulsante **[!UICONTROL Detail...]** per visualizzare le risposte fornite.
+Select un destinatario e fare clic sul pulsante **[!UICONTROL Detail...]** per visualizzare le risposte fornite.
 
 ![Pulsante Dettagli nella scheda Risposte apertura di una finestra di risposte di un modulo con le risposte immesse da un destinatario](assets/s_ncs_admin_survey_trace_edit.png)
 

@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1524'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # Struttura dello schema{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come descrivere elementi e attributi, impostare tipi di dati, etichette e valori predefiniti e utilizzare le enumerazioni in modo da fornire elenchi a discesa per semplificare l&#39;input e la coerenza dei dati.
+
+>[!ENDSHADEBOX]
 
 La struttura di base di `<srcschema>` è la seguente:
 

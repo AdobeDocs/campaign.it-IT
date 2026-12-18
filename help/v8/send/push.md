@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1158'
-ht-degree: 11%
+source-wordcount: '1192'
+ht-degree: 10%
 ---
 # Creare e inviare notifiche push{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare notifiche push iOS e Android dai modelli di consegna e immettere valori di variabili di applicazione che ti consentano di definire il comportamento delle notifiche, quindi di testare, inviare e monitorare le consegne.
+
+>[!ENDSHADEBOX]
 
 Le consegne tramite app mobile ti consentono di inviare notifiche ai dispositivi iOS e Android.
 
@@ -70,15 +76,15 @@ Per impostazione predefinita, Adobe Campaign viene fornito con due modelli di co
 
 Per inviare notifiche sui dispositivi iOS, effettua le seguenti operazioni:
 
-1. Selezionare il modello di consegna **[!UICONTROL Deliver on iOS]**.
+1. Select il modello di consegna **[!UICONTROL Deliver on iOS]**.
 
    ![Elenco modelli di consegna con consegna su iOS (ios) selezionato prima di fare clic su Continua](assets/push_ios_1.png)
 
 1. Per definire la destinazione della notifica, fare clic sul collegamento **[!UICONTROL To]**, quindi su **[!UICONTROL Add]**.
 
-   ![Finestra di dialogo per la selezione della destinazione con il mapping delle applicazioni in abbonamento e il pulsante Aggiungi nella popolazione target della consegna](assets/push_ios_2.png)
+   ![Finestra di dialogo di destinazione di Select con mappatura delle applicazioni in abbonamento e il pulsante Aggiungi nella popolazione target della consegna](assets/push_ios_2.png)
 
-1. Selezionare **[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**, selezionare il servizio relativo all&#39;app mobile, quindi selezionare la versione iOS dell&#39;applicazione.
+1. Select **[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**, selezionare il servizio relativo all&#39;app mobile, quindi selezionare la versione iOS dell&#39;applicazione.
 
    ![Passaggio del tipo di destinazione con gli abbonati a un&#39;applicazione mobile iOS (iPhone, iPad) selezionata](assets/push_ios_3.png)
 
@@ -158,7 +164,7 @@ Per inviare notifiche sui dispositivi iOS, effettua le seguenti operazioni:
 
 Per inviare notifiche sui dispositivi Android, effettua le seguenti operazioni:
 
-1. Selezionare il modello di consegna **[!UICONTROL Deliver on Android (android)]**.
+1. Select il modello di consegna **[!UICONTROL Deliver on Android (android)]**.
 
    ![Elenco modelli di consegna con consegna su Android (Android) selezionato prima di fare clic su Continua](assets/push-template-android.png)
 
@@ -169,9 +175,9 @@ Per inviare notifiche sui dispositivi Android, effettua le seguenti operazioni:
 
 1. Per definire la destinazione della notifica, fare clic sul collegamento **[!UICONTROL To]**, quindi su **[!UICONTROL Add]**.
 
-   ![Finestra di dialogo per la selezione della destinazione con il mapping delle applicazioni in abbonamento e il pulsante Aggiungi per la consegna Android](assets/push-android-select-target.png)
+   ![Finestra di dialogo di destinazione di Select con mappatura delle applicazioni in abbonamento e pulsante Aggiungi per la consegna di Android](assets/push-android-select-target.png)
 
-1. Seleziona **[!UICONTROL Subscribers of an Android mobile application]**, scegli il servizio relativo alla tua app mobile (Neotrips, in questo caso), quindi seleziona la versione Android dell&#39;applicazione.
+1. Select **[!UICONTROL Subscribers of an Android mobile application]**, scegli il servizio relativo alla tua app mobile (Neotrips, in questo caso), quindi seleziona la versione Android dell&#39;applicazione.
 
    ![Passaggio del tipo di destinazione con gli abbonati a un&#39;applicazione mobile Android selezionata](assets/push-android-subscribers.png)
 

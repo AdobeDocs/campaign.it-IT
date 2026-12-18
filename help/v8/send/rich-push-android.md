@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 15%
 ---
 # Progettare una consegna push avanzata per Android {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire contenuti push avanzati di Android con modelli quali carosello, casella di input e timer e come impostare le opzioni di notifica e le opzioni aggiuntive HTTPv1 in modo da poter personalizzare ulteriormente la notifica push.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -120,7 +126,7 @@ Dopo aver definito il contenuto del messaggio, puoi utilizzare gli abbonati di p
 
    È possibile includere fino a tre pulsanti nella notifica push. Se si sceglie **[!UICONTROL Remind later button]**, è possibile includere solo un massimo di due pulsanti.
 
-1. Seleziona **[!UICONTROL Link type]** dell&#39;URL collegato del pulsante:
+1. Select **[!UICONTROL Link type]** dell&#39;URL collegato del pulsante:
 
    * **[!UICONTROL Web URL]**: gli URL Web indirizzano gli utenti al contenuto online. Facendo clic su, viene richiesto al browser Web predefinito del dispositivo di aprire e passare all&#39;URL designato.
 

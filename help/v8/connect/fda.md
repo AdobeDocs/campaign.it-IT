@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # Federated Data Access (FDA){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come collegare Campaign a database esterni con il connettore FDA, applicare best practice e limitazioni e utilizzare dati esterni nei flussi di lavoro senza influire sui dati del database cloud di Campaign.
+
+>[!ENDSHADEBOX]
 
 Utilizza il connettore FDA (Federated Data Access) per collegare Campaign a uno o più **database esterni** ed elaborare le informazioni in essi memorizzate senza influire sui dati del database cloud di Campaign. Puoi quindi accedere ai dati esterni senza modificare la struttura dei dati di Adobe Campaign.
 
@@ -86,11 +93,11 @@ Puoi anche definire direttamente una connessione a un database esterno da tutte 
 Nell&#39;attività **[!UICONTROL Query]**, ad esempio, è possibile definire una connessione temporanea a un database esterno nel modo seguente:
 
 1. Apri l&#39;attività e fai clic su **[!UICONTROL Add data...]**
-1. Seleziona le opzioni **[!UICONTROL External data]**
-1. Seleziona l&#39;opzione **[!UICONTROL Locally defining the data source]**
-1. Selezionare il motore di database di destinazione nell&#39;elenco a discesa. Immettere il nome del server e fornire i parametri di autenticazione. Specificare inoltre il nome del database esterno.
-1. Selezionare la tabella in cui vengono memorizzati i dati. È possibile immettere il nome della tabella direttamente nel campo corrispondente oppure fare clic sull&#39;icona di modifica per accedere all&#39;elenco delle tabelle del database.
+1. Select le opzioni **[!UICONTROL External data]**
+1. Select l&#39;opzione **[!UICONTROL Locally defining the data source]**
+1. Select il motore di database di destinazione nell&#39;elenco a discesa. Immettere il nome del server e fornire i parametri di autenticazione. Specificare inoltre il nome del database esterno.
+1. Select la tabella in cui sono memorizzati i dati. È possibile immettere il nome della tabella direttamente nel campo corrispondente oppure fare clic sull&#39;icona di modifica per accedere all&#39;elenco delle tabelle del database.
 1. Fare clic sul pulsante **[!UICONTROL Add]** per definire uno o più campi di riconciliazione tra i dati del database esterno e i dati del database Adobe Campaign. Le icone **[!UICONTROL Edit expression]** di **[!UICONTROL Remote field]** e **[!UICONTROL Local field]** consentono di accedere all&#39;elenco dei campi di ciascuna tabella.
 1. Se necessario, specifica una condizione di filtro e la modalità di ordinamento dei dati.
-1. Selezionare i dati aggiuntivi da raccogliere nel database esterno. A tale scopo, fare doppio clic sui campi da aggiungere per visualizzarli in **[!UICONTROL Output columns]**.
+1. Select i dati aggiuntivi da raccogliere nel database esterno. A tale scopo, fare doppio clic sui campi da aggiungere per visualizzarli in **[!UICONTROL Output columns]**.
 1. Fare clic su **[!UICONTROL Finish]** per confermare questa configurazione.

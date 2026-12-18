@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 8%
+source-wordcount: '482'
+ht-degree: 7%
 ---
 # Intersezione{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come configurare l&#39;attività di intersezione, generare un complemento per il gruppo rimanente e creare un elenco dai risultati di diverse query in modo da poter estrarre il gruppo comune a tutti i risultati dell&#39;attività in entrata.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività di tipo **Intersection** crea una destinazione dall&#39;intersezione delle destinazioni ricevute.
 

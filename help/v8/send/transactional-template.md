@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1489'
+source-wordcount: '1525'
 ht-degree: 0%
 ---
 # Creare e pubblicare il modello per la messaggistica transazionale{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un modello e il relativo contenuto, testarlo con indirizzi di seed, anteprima e bozze, quindi pubblicarlo in modo da poter inviare messaggi collegati a eventi batch e in tempo reale.
+
+>[!ENDSHADEBOX]
 
 Ogni evento può attivare un messaggio personalizzato. Affinché questo accada, devi creare un modello di messaggio corrispondente a ciascun tipo di evento. I modelli contengono le informazioni necessarie per personalizzare il messaggio transazionale. Puoi inoltre utilizzare i modelli per verificare l’anteprima dei messaggi e inviare bozze utilizzando indirizzi di seed prima della consegna al target finale.
 
@@ -113,7 +120,7 @@ Un indirizzo di seed consente di visualizzare un’anteprima del messaggio, invi
 
    ![Finestra di dialogo dell&#39;indirizzo di seed con i campi Etichetta, E-mail e Identificatore esterno compilata](assets/messagecenter_create_seed_2.png)
 
-1. Inserire i dati di prova. [Ulteriori informazioni sui dati di personalizzazione nella documentazione di Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. Inserire i dati di prova. [Ulteriori informazioni sui dati di personalizzazione nella documentazione di Campaign Classic v7](https://experienceleague.adobe.com/it/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Finestra di dialogo Indirizzo seed con dati di test nella sezione Contenuto, scritta come XML per il contesto dell&#39;evento](assets/messagecenter_create_custo_3.png)
 

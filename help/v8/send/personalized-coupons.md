@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1194'
 ht-degree: 1%
 ---
 # Coupon personalizzati{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare coupon anonimi e individuali, inserire un coupon in una consegna e-mail e gestire coupon insufficienti in modo da offrire ai destinatari un valore aggiunto per prodotti e servizi.
+
+>[!ENDSHADEBOX]
 
 L’aggiunta di coupon alle consegne può fornire ai destinatari un valore aggiunto per prodotti e servizi. Puoi utilizzare il modulo coupon di Campaign per creare un set di coupon da aggiungere alle prossime offerte di marketing. Quando sei pronto a creare una consegna, assegna i coupon applicabili. Poiché i coupon sono validi per un periodo selezionato, un coupon assegnato è collegato in modo univoco al relativo messaggio di consegna. Inoltre, Campaign conferma che sono presenti coupon sufficienti per il numero di messaggi prima dell’invio della consegna.
 
@@ -104,7 +110,7 @@ Nell’esempio seguente, la consegna viene creata dalla pagina Home. Per istruzi
 1. Fare clic su **[!UICONTROL To]** per aggiungere i destinatari.
 1. Fare clic su **[!UICONTROL Add]** per scegliere i destinatari per la consegna. Dopo aver selezionato i destinatari, fare clic su **[!UICONTROL Ok]** per tornare alla consegna.
 
-   ![Finestra di dialogo Seleziona destinazione nella scheda Destinazione principale con il pulsante Aggiungi evidenziato](assets/deliv_coup_05.png)
+   ![Finestra di dialogo Destinazione Select nella scheda Destinazione principale con il pulsante Aggiungi evidenziato](assets/deliv_coup_05.png)
 
 1. Inserisci un oggetto e aggiungi il contenuto al messaggio.
 
@@ -180,7 +186,7 @@ L’analisi della consegna si interrompe se il numero di coupon è inferiore a q
 1. Fai clic su **[!UICONTROL To]**.
 1. In **[!UICONTROL Select target]**, passare alla scheda **[!UICONTROL Exclusions]**.
 
-   ![Finestra di dialogo Seleziona destinazione con la scheda Esclusioni evidenziata e il collegamento Modifica per le impostazioni di esclusione](assets/deliv_coup_18.png)
+   ![Finestra di dialogo di destinazione di Select con la scheda Esclusioni evidenziata e il collegamento Modifica per le impostazioni di esclusione](assets/deliv_coup_18.png)
 
 1. Nella sezione delle impostazioni di esclusione, fare clic su **[!UICONTROL Edit]**.
 1. Immettere il numero di messaggi da inviare in **[!UICONTROL Limit delivery to...messages]** e fare clic su **[!UICONTROL Ok]**. Puoi inviare la consegna.

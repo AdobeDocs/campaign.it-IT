@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '193'
 ht-degree: 0%
 ---
 # Condivisione di risorse con Adobe Experience Cloud{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire risorse dalle librerie Adobe Experience Cloud quando modifichi una consegna e-mail o una pagina di destinazione, in modo da poter utilizzare un archivio centralizzato di risorse pronte per le attività di marketing.
+
+>[!ENDSHADEBOX]
 
 [Experience Cloud Assets](https://experienceleague.adobe.com/it/docs/core-services/interface/services/audiences/overview){target="_blank"} fornisce un archivio unico e centralizzato di risorse pronte per le attività di marketing da condividere tra le diverse soluzioni. Una risorsa è un documento digitale, un’immagine, un video o un file audio.
 

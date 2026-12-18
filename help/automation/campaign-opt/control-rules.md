@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '499'
 ht-degree: 0%
 ---
 # Regole di controllo{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come eseguire i normali controlli con le regole predefinite, creare una regola di controllo e immettere la formula di controllo in SQL in modo da poter garantire la validità e la qualità dei messaggi prima della consegna.
+
+>[!ENDSHADEBOX]
 
 Le regole di controllo ti consentono di garantire la validità e la qualità dei messaggi prima della consegna: visualizzazione dei caratteri, dimensioni dell’SMS, formato dell’indirizzo, ecc.
 
@@ -50,7 +56,7 @@ Nell’esempio seguente verrà creata una regola per impedire l’invio di un’
 
 Applica i seguenti passaggi:
 
-1. Creare una regola di tipologia **[!UICONTROL Control]**. Selezionare un livello di avviso **[!UICONTROL Warning]**.
+1. Creare una regola di tipologia **[!UICONTROL Control]**. Select ha un livello di avviso **[!UICONTROL Warning]**.
 
    ![Finestra di dialogo per la creazione della regola di tipologia, scheda Generale: Tipo di regola di controllo, canale SMS, elenco a discesa Livello con Avviso evidenziato.](assets/campaign_opt_create_control_01.png)
 

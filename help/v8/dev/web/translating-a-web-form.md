@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1823'
+source-wordcount: '1856'
 ht-degree: 0%
 ---
 # Pubblicare un modulo web{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come scegliere le lingue, raccogliere e tradurre le stringhe nell&#39;editor ed esportare e importare le stringhe in modo da poterle tradurre con uno strumento diverso da Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 È possibile localizzare un&#39;applicazione Web in diverse lingue.
 
@@ -123,11 +127,11 @@ Per visualizzare solo le stringhe non tradotte, selezionare **[!UICONTROL To tra
 
 ### Esportazione di file {#exporting-files}
 
-1. Selezionare le applicazioni Web di cui si desidera esportare le stringhe, fare clic con il pulsante destro del mouse, quindi selezionare **[!UICONTROL Actions > Export strings for translation...]**
+1. Select le applicazioni Web di cui si desidera esportare le stringhe, fare clic con il pulsante destro del mouse, quindi selezionare **[!UICONTROL Actions > Export strings for translation...]**
 
    ![Elenco delle applicazioni Web menu di scelta rapida Azioni con l&#39;opzione Esporta stringhe per la traduzione evidenziata](assets/s_ncs_admin_survey_trad_export.png)
 
-1. Selezionare un **[!UICONTROL Export strategy]**:
+1. Select e **[!UICONTROL Export strategy]**:
 
    * **[!UICONTROL One file per language]**: l&#39;esportazione genererà un file per lingua di traduzione. Ogni file sarà comune a tutte le applicazioni Web selezionate.
    * **[!UICONTROL One file per Web application]**: l&#39;esportazione genererà un file per ogni applicazione Web selezionata. Ogni file conterrà tutte le lingue di traduzione.
@@ -144,7 +148,7 @@ Per visualizzare solo le stringhe non tradotte, selezionare **[!UICONTROL To tra
      >Questo tipo di esportazione non è disponibile per le esportazioni XLIFF.
 
 1. Scegliere quindi **[!UICONTROL Target folder]** in cui registrare i file.
-1. Selezionare il formato del file ( **[!UICONTROL CSV]** o **[!UICONTROL XLIFF]** ) e fare clic su **[!UICONTROL Start]**.
+1. Select il formato di file ( **[!UICONTROL CSV]** o **[!UICONTROL XLIFF]** ) e fare clic su **[!UICONTROL Start]**.
 
 ![Esporta stringhe per la traduzione guidata con un file per lingua, una cartella di destinazione, un formato CSV o XLIFF e Start](assets/s_ncs_admin_survey_trad_export_start.png)
 
@@ -166,7 +170,7 @@ Una volta completata la traduzione esterna, puoi importare i file tradotti.
 
    ![Elenco delle applicazioni Web menu di scelta rapida Azioni con l&#39;opzione Importa stringhe tradotte evidenziata](assets/s_ncs_admin_survey_trad_import.png)
 
-1. Selezionare il file da importare, quindi fare clic su **[!UICONTROL Upload]**.
+1. Select il file da importare, quindi fare clic su **[!UICONTROL Upload]**.
 
    ![Importazione guidata stringhe tradotte con un file CSV locale selezionato per l&#39;importazione e il pulsante Carica](assets/s_ncs_admin_survey_trad_import_start.png)
 
@@ -472,7 +476,7 @@ Per aggiungere una lingua, attieniti alla seguente procedura:
 
    ![Dizionario di sistema nel dizionario globale con una stringa come buttonPrevious selezionata ed il pulsante Add evidenziato](assets/s_ncs_admin_survey_trad_system_translation.png)
 
-1. Seleziona la lingua di traduzione e immetti una traduzione per la stringa. È possibile approvare la traduzione selezionando l&#39;opzione **[!UICONTROL Translation approved]**.
+1. Select la lingua di traduzione e immetti una traduzione per la stringa. È possibile approvare la traduzione selezionando l&#39;opzione **[!UICONTROL Translation approved]**.
 
    ![Finestra di dialogo di traduzione per il pulsantePrecedente con il francese selezionato, il testo tradotto e l&#39;opzione di traduzione approvata](assets/s_ncs_admin_survey_trad_system_translation2.png)
 

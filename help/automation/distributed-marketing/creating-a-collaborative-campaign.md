@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
+source-wordcount: '1189'
 ht-degree: 2%
 ---
 # Creare una campagna collaborativa{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare una campagna collaborativa per modulo, per campagna, per approvazione target o come campagna semplice e come creare un pacchetto di campagna in modo da rendere disponibile una campagna per le entità locali.
+
+>[!ENDSHADEBOX]
 
 L&#39;entità centrale crea campagne collaborative dai **modelli di campagne Marketing distribuito**. Consulta [Introduzione al marketing distribuito](about-distributed-marketing.md).
 

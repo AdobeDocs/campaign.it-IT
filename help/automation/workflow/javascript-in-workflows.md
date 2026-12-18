@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1817'
 ht-degree: 7%
 ---
 # Esempi di codice JavaScript nei flussi di lavoro{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scrivere nel database, eseguire query sul database e attivare un flusso di lavoro con il codice JavaScript e l&#39;estensione E4X in modo da poter combinare le chiamate JavaScript e le primitive XML nello stesso script.
+
+>[!ENDSHADEBOX]
 
 Questi esempi mostrano come utilizzare il codice JavaScript in un flusso di lavoro:
 

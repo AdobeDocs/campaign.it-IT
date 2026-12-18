@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1206'
 ht-degree: 1%
 ---
 # Utilizzare Campaign e X (Twitter) {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come impostare un account e un&#39;applicazione per sviluppatori X, creare un servizio Twitter in Campaign e sincronizzare il tuo account X in modo da poter pubblicare messaggi e inviare messaggi diretti ai tuoi follower.
+
+>[!ENDSHADEBOX]
 
 Il modulo **Gestione dei social network (Social Marketing)** consente di interagire con i clienti tramite X (precedentemente noto come Twitter). Utilizza questa funzionalità per:
 
@@ -77,9 +84,9 @@ Dopo aver ricevuto l’approvazione con accesso privilegiato, crea un’applicaz
 
 1. Accedi al tuo account X.
 1. Connetti a [X portale per sviluppatori](https://developer.twitter.com/en/apps){target="_blank"}.
-1. Selezionare **Crea un&#39;app**.
+1. Select **Crea un&#39;app**.
 1. Lascia che l’assistente X ti guidi attraverso il processo.
-1. Per consentire ad Adobe Campaign di creare post sul tuo account, modifica le **Autorizzazioni app** dalla sezione Configurazione autenticazione utente dell&#39;app. Selezionare **Messaggi diretti, di lettura e scrittura**.
+1. Per consentire ad Adobe Campaign di creare post sul tuo account, modifica le **Autorizzazioni app** dalla sezione Configurazione autenticazione utente dell&#39;app. Select **Messaggi diretti, di lettura e scrittura**.
 
    ![Autorizzazioni app con lettura e scrittura e messaggio diretto selezionato](assets/tw-permissions.png)
 
@@ -112,7 +119,7 @@ Per immettere le impostazioni, devi accedere sia alla console client di Adobe Ca
 
 1. In **Adobe Campaign**, passare alla scheda **[!UICONTROL Profiles and targets]** e selezionare il collegamento **[!UICONTROL Services and Subscriptions]**
 1. Crea un nuovo servizio.
-1. Selezionare il tipo **[!UICONTROL Twitter]**.
+1. Select il tipo **[!UICONTROL Twitter]**.
 1. Inserisci l’etichetta e il nome interno del servizio.
 
    >[!CAUTION]

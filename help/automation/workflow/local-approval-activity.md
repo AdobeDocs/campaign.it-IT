@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1640'
+source-wordcount: '1680'
 ht-degree: 1%
 ---
 # Utilizzare l’attività di approvazione locale{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un modello di distribuzione di dati, creare il flusso di lavoro di targeting con le attività di approvazione e attesa locali e tenere traccia delle attività di approvazione in modo da poter impostare un processo di approvazione del destinatario prima dell&#39;invio della consegna.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Local approval]** integrata in un flusso di lavoro di targeting consente di impostare un processo di approvazione del destinatario prima dell&#39;invio della consegna.
 

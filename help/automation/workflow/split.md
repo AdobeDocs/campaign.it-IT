@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2149'
+source-wordcount: '2189'
 ht-degree: 3%
 ---
 # Dividi{#split}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare sottoinsiemi, limitare il numero di record di sottoinsiemi mediante campionamento casuale, raggruppamento di dati o, con il componente aggiuntivo Marketing distribuito, distribuzione di dati e generare un complemento in modo da poter utilizzare la popolazione rimanente.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività di tipo **Split** consente di suddividere una destinazione in diversi sottoinsiemi. Il target viene costruito con tutti i risultati ricevuti: affinché questa attività possa essere eseguita, tutte le attività precedenti devono essere state completate.
 

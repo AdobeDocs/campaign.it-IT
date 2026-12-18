@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '599'
 ht-degree: 0%
 ---
 # Raccolta file{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come configurare l&#39;attività dell&#39;agente di raccolta file, gestire gli errori ed elaborare i file in sequenza in un loop in modo da poter monitorare l&#39;arrivo dei file in una directory e attivare una transizione per ogni file ricevuto.
+
+>[!ENDSHADEBOX]
 
 L&#39;**Agente di raccolta file** controlla l&#39;arrivo di uno o più file in una directory e attiva la relativa transizione per ogni file ricevuto. Per ogni evento, una variabile **[!UICONTROL filename]** contiene il nome completo del file ricevuto. I file raccolti vengono spostati in un’altra directory a scopo di archiviazione e per assicurarsi che vengano conteggiati una sola volta.
 

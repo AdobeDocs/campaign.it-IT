@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '901'
 ht-degree: 3%
 ---
 # Caso d’uso: selezionare gli indirizzi seed in base ai criteri{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come estendere lo schema dei dati degli indirizzi seed, aggiornare il modulo di input e definire una condizione dinamica per scegliere gli indirizzi seed in base ai criteri e risparmiare tempo nella configurazione e nell&#39;aggiornamento degli indirizzi.
+
+>[!ENDSHADEBOX]
 
 Nel framework di una consegna o di una campagna, il collegamento **[!UICONTROL Edit the dynamic condition...]** consente di scegliere gli indirizzi seed in base a criteri di selezione specifici.
 

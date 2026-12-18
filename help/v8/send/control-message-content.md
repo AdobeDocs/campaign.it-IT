@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '770'
-ht-degree: 5%
+source-wordcount: '803'
+ht-degree: 4%
 ---
 # Controllare il contenuto del messaggio{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come seguire le regole di contenuto dei messaggi per l&#39;indirizzo del mittente, la personalizzazione, il collegamento di rinuncia, il rendering della casella in entrata e SpamAssassin in modo da migliorare il tasso di recapito messaggi e-mail.
+
+>[!ENDSHADEBOX]
 
 Per fare in modo che le e-mail raggiungano i destinatari e migliorare il tasso di recapito dei messaggi e-mail, devono rispettare una serie di regole. In caso contrario, il contenuto di alcuni messaggi potrebbe essere rilevato come spam. Adobe Campaign fornisce diversi strumenti per rendere i contenuti conformi a queste regole.
 

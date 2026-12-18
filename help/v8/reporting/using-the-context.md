@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 0%
 ---
 # Utilizzare il contesto nei rapporti{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come filtrare i dati direttamente nelle tabelle e nei grafici e utilizzare i dati del contesto del report in modo da poter selezionare i dati da visualizzare in un report senza utilizzare in precedenza un&#39;altra query.
+
+>[!ENDSHADEBOX]
 
 Quando si desidera rappresentare dati in formato **[!UICONTROL tables]** o **[!UICONTROL charts]**, è possibile ricavarli da due origini: una nuova query (fare riferimento a [Definire un filtro diretto sui dati](#defining-a-direct-filter-on-data)) o il contesto del report (fare riferimento a [Utilizzare dati contestuali](#using-context-data)).
 

@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '400'
 ht-degree: 2%
 ---
 # Informazioni sulla simulazione delle offerte{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare una simulazione con impostazioni di esecuzione, un ambito e assi di reporting in modo da poter testare e perfezionare le proposte di offerta senza richiedere una destinazione in eccesso o in difetto.
+
+>[!ENDSHADEBOX]
 
 Il modulo **Simulazione** ti consente di verificare la distribuzione delle offerte appartenenti a una categoria o a un ambiente prima di inviare la proposta ai destinatari.
 

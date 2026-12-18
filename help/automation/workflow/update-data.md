@@ -22,14 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1035'
 ht-degree: 6%
 ---
 # Aggiornare i dati{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come scegliere un tipo di operazione, identificare i record nel database e selezionare i campi da aggiornare in modo da poter eseguire un aggiornamento di massa dei campi del database.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività di tipo **Update data** esegue un aggiornamento di massa dei campi nel database.
 
@@ -69,7 +73,7 @@ Utilizza l&#39;opzione **[!UICONTROL Automatically associate fields with the sam
 
 ![Pulsante Modifica espressione in una nuova riga Campi per aggiornare la riga, aprendo il selettore di campi per il documento Destinatari.](assets/s_advuser_update_data_3.png)
 
-Seleziona tutti i campi da aggiornare e, se necessario, aggiungi condizioni in base a cui eseguire l’aggiornamento. A questo scopo, utilizza la colonna **[!UICONTROL Taken into account if]**. Le condizioni vengono applicate una dopo l’altra e in conformità all’ordine nell’elenco. Utilizza le frecce a destra per modificare l’ordine degli aggiornamenti.
+Select tutti i campi da aggiornare e, se necessario, aggiungi condizioni in base a cui eseguire l’aggiornamento. A questo scopo, utilizza la colonna **[!UICONTROL Taken into account if]**. Le condizioni vengono applicate una dopo l’altra e in conformità all’ordine nell’elenco. Utilizza le frecce a destra per modificare l’ordine degli aggiornamenti.
 
 Puoi utilizzare lo stesso campo di destinazione più volte.
 

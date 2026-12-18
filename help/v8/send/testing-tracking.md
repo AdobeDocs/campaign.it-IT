@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 1%
 ---
 # Verifica tracciamento dei messaggi {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare e inviare una consegna di test, verificare il flusso di lavoro e i registri di tracciamento e controllare la scheda Tracciamento destinatario in modo da identificare e risolvere i problemi di tracciamento prima che la campagna venga pubblicata.
+
+>[!ENDSHADEBOX]
 
 Prima di inviare la consegna a tutto il pubblico, è essenziale testare la funzionalità di tracciamento per garantire il corretto funzionamento di tutti i collegamenti e l’acquisizione dei dati di tracciamento. Questo processo di verifica ti aiuta a identificare e risolvere eventuali problemi di tracciamento prima che la campagna venga pubblicata, evitando potenziali problemi con i reindirizzamenti dei collegamenti, il caricamento dei pixel di tracciamento o la raccolta di dati.
 
@@ -85,11 +92,11 @@ Puoi verificare il tracciamento su pagine mirror, registri e collegamenti e-mail
 1. Apri il flusso di lavoro **[!UICONTROL Tracking]**.
 1. Avviare il flusso di lavoro oppure fare clic con il pulsante destro del mouse sull&#39;attività **[!UICONTROL Scheduler]** e selezionare **[!UICONTROL Execute pending task now]**.
 1. Attendi circa 30 secondi prima che il flusso di lavoro elabori i registri di tracciamento.
-1. Selezionare la scheda **[!UICONTROL Audit]** del flusso di lavoro. Verifica che sia stato trovato almeno un record del registro di tracciamento. Fare clic su **[!UICONTROL Refresh]** se non vengono visualizzati nuovi registri.
+1. Select la scheda **[!UICONTROL Audit]** del flusso di lavoro. Verifica che sia stato trovato almeno un record del registro di tracciamento. Fare clic su **[!UICONTROL Refresh]** se non vengono visualizzati nuovi registri.
 
 1. Verifica i registri di tracciamento nella consegna:
    * Torna alla consegna
-   * Seleziona la scheda **[!UICONTROL Tracking]**
+   * Select la scheda **[!UICONTROL Tracking]**
    * Verifica che venga visualizzato l’elenco dei registri di tracciamento con gli URL su cui hai fatto clic e altri eventi di tracciamento
 
    ![Scheda Tracciamento consegna con un elenco di registri di tracciamento che mostrano etichette, tipi di clic e di apertura e destinatari](assets/s_ncs_user_delivery_tracking_tab.png)

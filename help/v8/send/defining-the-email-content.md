@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
+source-wordcount: '2529'
 ht-degree: 1%
 ---
 # Definire il contenuto dell’e-mail {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come definire il contenuto del mittente, dell&#39;oggetto e del messaggio, inserire emoticon e immagini e aggiungere un codice a barre personalizzato, quindi controlla il contenuto nella scheda Anteprima per evitare errori.
+
+>[!ENDSHADEBOX]
 
 ## Mittente {#sender}
 

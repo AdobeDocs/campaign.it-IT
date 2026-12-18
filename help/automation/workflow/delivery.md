@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1128'
+source-wordcount: '1162'
 ht-degree: 1%
 ---
 # Consegna{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare l&#39;attività Delivery scegliendo la consegna, i destinatari, il contenuto e l&#39;azione da eseguire in modo da poter creare, preparare, avviare o inviare una bozza di una consegna.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività di tipo **Consegna** consente di creare un&#39;azione di consegna. Può essere realizzata utilizzando elementi di input.
 
@@ -59,9 +65,9 @@ Per configurarlo, modifica l’attività e immetti le opzioni di consegna.
 
      L&#39;elenco mostra le consegne non completate contenute nella cartella **Consegne** per impostazione predefinita. Per accedere ad altre campagne, fare clic sull&#39;icona **[!UICONTROL Select link]**.
 
-     ![Sezione Consegna con esplicito selezionato e l&#39;icona del collegamento Seleziona accanto al campo Consegna](assets/diffusion_edit_1.png)
+     ![Sezione Consegna con esplicito selezionato e l&#39;icona del collegamento Select accanto al campo Consegna](assets/diffusion_edit_1.png)
 
-     Selezionare la campagna dall&#39;elenco a discesa del campo **[!UICONTROL Folder]** oppure fare clic su **[!UICONTROL Display sub-levels]** per visualizzare tutte le consegne contenute nelle sottocartelle:
+     Select la campagna dall&#39;elenco a discesa del campo **[!UICONTROL Folder]** oppure fare clic su **[!UICONTROL Display sub-levels]** per visualizzare tutte le consegne contenute nelle sottocartelle:
 
      ![Finestra di selezione della consegna con il campo Cartella impostato su Consegne e l&#39;icona Visualizza livelli secondari](assets/diffusion_edit_2.png)
 

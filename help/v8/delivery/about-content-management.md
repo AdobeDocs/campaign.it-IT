@@ -36,12 +36,18 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '295'
 ht-degree: 2%
 ---
 # Informazioni sulla gestione dei contenuti{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri le funzionalità del modulo Gestione contenuto, tra cui la modifica di messaggi strutturati e la generazione di documenti in più formati e i relativi vincoli, per creare, convalidare e pubblicare i messaggi.
+
+>[!ENDSHADEBOX]
 
 Il modulo Adobe Campaign Content Manager è un [pacchetto predefinito](../architecture/built-in-packages.md) specifico che è possibile installare per creare newsletter o siti Web ricorrenti. Può essere utile per creare, convalidare e pubblicare i messaggi.
 

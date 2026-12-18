@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '905'
 ht-degree: 1%
 ---
 # Caso d’uso: creare una consegna e-mail{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come progettare una consegna di e-mail con l&#39;Editor di contenuti digitali selezionando il contenuto, progettando il messaggio e aggiungendo un collegamento a una pagina speculare in modo che i destinatari possano visualizzare il contenuto della consegna in un browser.
+
+>[!ENDSHADEBOX]
 
 In questo caso d’uso, scoprirai i passaggi per progettare una consegna e-mail utilizzando Adobe Campaign Digital Content Editor (DCE).
 
@@ -66,7 +70,7 @@ Per creare una nuova consegna, posiziona il cursore nella scheda **Campagne** e 
 
 ## Passaggio 2: selezione di un modello {#step-2---selecting-a-template}
 
-Seleziona un modello di consegna, quindi assegna un nome alla consegna. Questo nome sarà visibile solo agli utenti della console Adobe Campaign e non ai destinatari; tuttavia, questa intestazione verrà visualizzata nell’elenco delle consegne. Fai clic su **[!UICONTROL Continue]**.
+Select un modello di consegna, quindi assegna un nome alla consegna. Questo nome sarà visibile solo agli utenti della console Adobe Campaign e non ai destinatari; tuttavia, questa intestazione verrà visualizzata nell’elenco delle consegne. Fai clic su **[!UICONTROL Continue]**.
 
 ![Finestra di dialogo per la creazione della consegna con il modello di consegna e-mail, un campo Etichetta e il pulsante Continua.](assets/dce_delivery_model.png)
 
@@ -74,7 +78,7 @@ Seleziona un modello di consegna, quindi assegna un nome alla consegna. Questo n
 
 Digital Content Editor viene fornito con vari modelli pronti all’uso con strutture diverse (colonne, aree di testo, ecc.).
 
-Selezionare il modello di contenuto che si desidera utilizzare, quindi fare clic sul pulsante **[!UICONTROL Start with the selected content]** per visualizzare il modello nella consegna creata.
+Select il modello di contenuto che si desidera utilizzare, quindi fare clic sul pulsante **[!UICONTROL Start with the selected content]** per visualizzare il modello nella consegna creata.
 
 ![Passaggio del contenuto di consegna in cui sono elencati i modelli di contenuto con il pulsante Inizia con il contenuto selezionato.](assets/dce_select_model.png)
 
@@ -92,7 +96,7 @@ Puoi salvare questo contenuto come modello da utilizzare in futuro. Una volta cr
 
 * Visualizza il primo e il secondo nome dei destinatari
 
-  Per inserire il primo e il secondo nome dei destinatari in un campo di testo della consegna, fai clic sul campo di testo scelto, quindi posiziona il cursore nel punto in cui desideri visualizzarli. Fare clic sulla prima icona nella barra degli strumenti popup, quindi fare clic su **[!UICONTROL Personalization block]**. Seleziona **[!UICONTROL Greetings]**, quindi fai clic su **[!UICONTROL OK]**.
+  Per inserire il primo e il secondo nome dei destinatari in un campo di testo della consegna, fai clic sul campo di testo scelto, quindi posiziona il cursore nel punto in cui desideri visualizzarli. Fare clic sulla prima icona nella barra degli strumenti popup, quindi fare clic su **[!UICONTROL Personalization block]**. Select **[!UICONTROL Greetings]**, quindi **[!UICONTROL OK]**.
 
   ![Inserisci una finestra di dialogo dell&#39;elemento con il blocco di personalizzazione Greetings selezionato, aperto dal menu della barra degli strumenti.](assets/dce_personalizationblock_greetings.png)
 
@@ -132,7 +136,7 @@ Puoi salvare questo contenuto come modello da utilizzare in futuro. Una volta cr
 
   L’Editor di contenuti digitali consente di integrare i collegamenti alle applicazioni web dalla console Adobe Campaign, ad esempio una pagina di destinazione o una pagina di modulo. Per ulteriori informazioni, consulta [Collegamento a un&#39;applicazione Web](editing-content.md#link-to-a-web-application).
 
-  Selezionare un campo di testo per il collegamento a un&#39;applicazione Web, quindi fare clic sulla prima icona. Scegliere **[!UICONTROL Link to a Web application]**, quindi selezionare l&#39;applicazione desiderata facendo clic sull&#39;icona alla fine del campo **Applicazione Web**.
+  Select un campo di testo per il collegamento a un&#39;applicazione Web, quindi fare clic sulla prima icona. Scegliere **[!UICONTROL Link to a Web application]**, quindi selezionare l&#39;applicazione desiderata facendo clic sull&#39;icona alla fine del campo **Applicazione Web**.
 
   ![Inserire una finestra di dialogo di collegamento con i campi Etichetta e Applicazione Web e un pulsante OK.](assets/dce_webapp.png)
 

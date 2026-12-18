@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
+source-wordcount: '1281'
 ht-degree: 7%
 ---
 
 # Comprimere e crittografare i file {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come comprimere o crittografare i file prima dell&#39;esportazione e decomprimerli o decrittografarli prima dell&#39;importazione, in modo da poter esportare i dati in un server SFTP in un file crittografato e importare i dati crittografati in un sistema esterno.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di esportare file compressi o crittografati e di importare file compressi o crittografati. Al file viene applicata una post-elaborazione al momento dell’esportazione oppure una pre-elaborazione prima del caricamento.
 
@@ -141,7 +147,7 @@ Puoi quindi utilizzare i comandi di pre-elaborazione desiderati nei flussi di la
 1. Aggiungi e configura un&#39;attività **[!UICONTROL File transfer]** nel flusso di lavoro.
 1. Aggiungi un&#39;attività **[!UICONTROL Data loading (file)]** e definisci il formato del file.
 1. Seleziona l’opzione **[!UICONTROL Pre-process the file]**.
-1. Selezionare il comando di pre-elaborazione da applicare.
+1. Select il comando di pre-elaborazione che desideri applicare.
 1. Aggiungi altre attività per gestire i dati provenienti dal file.
 1. Salva ed esegui il flusso di lavoro.
 

@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1435'
+source-wordcount: '1469'
 ht-degree: 0%
 ---
 # Casi d’uso: moduli web{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un modulo di abbonamento con doppio consenso per evitare comunicazioni non corrette, verificare che il destinatario si sia iscritto intenzionalmente e visualizzare opzioni diverse a seconda dei valori selezionati.
+
+>[!ENDSHADEBOX]
 
 ## Creare un modulo di abbonamento con doppio consenso {#create-a-subscription--form-with-double-opt-in}
 

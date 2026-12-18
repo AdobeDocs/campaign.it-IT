@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1456'
 ht-degree: 4%
 ---
 # Quarantena {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri le differenze tra la quarantena e il inserisco nell&#39;elenco Bloccati di, il motivo per cui un&#39;e-mail, un telefono o un dispositivo sono in quarantena e come accedere e rimuovere gli indirizzi messi in quarantena in modo da evitare di essere aggiunti al inserisco nell&#39;elenco Bloccati di accesso a Internet da parte dei provider di accesso a Internet.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign gestisce un elenco di indirizzi in quarantena per i canali online (e-mail, SMS, notifiche push). Alcuni provider di accesso a Internet considerano automaticamente le e-mail come spam se la percentuale di indirizzi non validi è troppo elevata. La quarantena consente quindi di evitare che questi provider aggiungano al inserisco nell&#39;elenco Bloccati di. Inoltre, le quarantene contribuiscono a ridurre i costi di invio degli SMS escludendo numeri di telefono errati dalle consegne.
 

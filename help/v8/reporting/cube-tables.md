@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 1%
 ---
 # Usare i cubi per esplorare i dati{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare rapporti basati su un cubo, creare una popolazione target dalle celle del report e inserire una tabella pivot in modo da identificare e selezionare i dati dal database.
+
+>[!ENDSHADEBOX]
 
 Utilizza i cubi per creare rapporti e per identificare e selezionare dati dal database. Puoi eseguire le seguenti azioni:
 
@@ -66,7 +72,7 @@ Per creare un report basato su un cubo esistente, effettuare le seguenti operazi
 
    Tali operazioni sono descritte di seguito.
 
-### Passaggio 2: selezionare righe e colonne {#step-2---select-lines-and-columns}
+### Passaggio 2: righe e colonne di Select {#step-2---select-lines-and-columns}
 
 La visualizzazione predefinita mostra le prime due dimensioni del cubo (età e città, in questo caso).
 
@@ -74,8 +80,8 @@ I pulsanti **[!UICONTROL Add]** su ciascun asse consentono di aggiungere dimensi
 
 ![Pulsante Aggiungi sull&#39;asse delle righe del report Nuovo profilo client per l&#39;aggiunta di una dimensione](assets/cube-switch.png)
 
-1. Selezionate le quote da visualizzare nelle linee e nelle colonne della tabella. A questo scopo, trascina e rilascia le dimensioni disponibili.
-1. Seleziona dall’elenco le dimensioni da aggiungere alla tabella:
+1. Select le dimensioni da visualizzare nelle righe e nelle colonne della tabella. A questo scopo, trascina e rilascia le dimensioni disponibili.
+1. Select le dimensioni che desideri aggiungere alla tabella dall’elenco:
    ![Aggiungi una dimensione alla finestra di dialogo della colonna in cui sono elencati Città, Paese, Data ultimo acquisto e Importo acquisti](assets/cube-select-dimension.png)
 
 1. Selezionate quindi i parametri di questa quota.
@@ -196,4 +202,4 @@ Per creare una tabella ed esplorare i dati in un cubo, effettuare le seguenti op
 
    ![Scheda dati della tabella pivot con il cubo Nuovo profilo client selezionato nel campo Cubo](assets/cube-selected-in-report.png)
 
-   Questo ti consente di creare il rapporto da visualizzare. Per ulteriori informazioni, consulta [Passaggio 2 - Selezionare righe e colonne](#step-2---select-lines-and-columns).
+   Questo ti consente di creare il rapporto da visualizzare. Per ulteriori informazioni, consulta [Passaggio 2 - Righe e colonne di Select](#step-2---select-lines-and-columns).

@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
+source-wordcount: '190'
 ht-degree: 3%
 ---
 # Impostazioni di esecuzione{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come pianificare una simulazione per un periodo di bassa attività in base alla priorità e registrare le query SQL nel giornale di registrazione per ottimizzare le prestazioni di Adobe Campaign e rilevare eventuali malfunzionamenti.
+
+>[!ENDSHADEBOX]
 
 Quando crei una simulazione, puoi specificare le impostazioni di esecuzione, se necessario. Queste impostazioni consentono di eseguire la simulazione in un periodo di bassa attività a seconda della priorità o di registrare le query SQL nel registro. Questa fase è facoltativa.
 

@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # Configurare la pipeline {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un progetto Adobe Developer, configurare l&#39;opzione pipeline e il parametro Consumer e convalidare la configurazione in modo che i trigger vengano utilizzati per il targeting da un flusso di lavoro della campagna che invia e-mail.
+
+>[!ENDSHADEBOX]
 
 I parametri di autenticazione come l’ID cliente, la chiave privata e l’endpoint di autenticazione sono configurati nei file di configurazione dell’istanza.
 

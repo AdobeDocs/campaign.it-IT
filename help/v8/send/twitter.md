@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '895'
+source-wordcount: '937'
 ht-degree: 2%
 ---
 # Pubblicare messaggi su X (Twitter) con Adobe Campaign {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare e pubblicare un post X, controllarlo con una bozza, inviare messaggi diretti ai follower e accedere ai dati di tracciamento in modo da ottenere un rendering esatto su una pagina di test X privata prima della pubblicazione.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign viene fornito con un modulo **Social Marketing** che consente di interagire con i clienti attuali e potenziali tramite X (precedentemente noto come Twitter).
 
@@ -52,18 +58,18 @@ Segui i passaggi seguenti per pubblicare un messaggio sul tuo account X:
 
    ![Finestra di dialogo per una nuova consegna con il modello di consegna Tweet (twitter) selezionato nell&#39;elenco dei modelli](assets/tw-new-delivery.png)
 
-1. Seleziona la destinazione principale
+1. Select il target principale
 
-   Seleziona gli account a cui inviare i post.
+   Select gli account a cui desideri inviare i post.
 
-   ![Finestra di dialogo Seleziona destinazione nella scheda Destinazione principale con la destinazione dell&#39;account Twitter e il pulsante Aggiungi evidenziato](assets/tw-define-target.png)
+   ![Finestra di dialogo Destinazione Select nella scheda Destinazione principale con la destinazione dell&#39;account Twitter e il pulsante Aggiungi evidenziato](assets/tw-define-target.png)
 
    1. Fai clic sul collegamento **[!UICONTROL To]**.
    1. Fai clic sul pulsante **[!UICONTROL Add]**.
    1. Seleziona **[!UICONTROL A Twitter account]**.
    1. Nel campo **[!UICONTROL Folder]** selezionare la cartella del servizio che contiene l&#39;account X. Quindi seleziona l’account X a cui inviare il tweet.
 
-1. Seleziona la destinazione della bozza
+1. Select la destinazione della bozza
 
    La scheda **[!UICONTROL Target of the proofs]** ti consente di definire l’account X da utilizzare per le consegne di test prima della consegna finale.
 
@@ -104,7 +110,7 @@ Segui i passaggi seguenti per pubblicare un messaggio sul tuo account X:
 1. Pubblica il messaggio
 
    1. Una volta approvato il contenuto, fare clic sul pulsante **[!UICONTROL Send]**.
-   1. Selezionare **[!UICONTROL Deliver as soon as possible]** e fare clic sul pulsante **[!UICONTROL Analyze]**.
+   1. Select **[!UICONTROL Deliver as soon as possible]** e fare clic sul pulsante **[!UICONTROL Analyze]**.
    1. Al termine dell’analisi, verifica il risultato.
    1. Fare clic su **[!UICONTROL Confirm delivery]**, quindi su **[!UICONTROL Yes]**.
 
@@ -116,19 +122,19 @@ Per inviare messaggi diretti ai tuoi follower, segui i passaggi seguenti:
 
 1. Creare una consegna X basata sul modello di consegna incorporato **[!UICONTROL Tweet (Direct Message)]**.
 
-1. Seleziona la destinazione principale
+1. Select il target principale
 
-   ![Finestra di dialogo Seleziona destinazione con mappatura sottoscrizioni visitatore e pulsante Aggiungi evidenziato per un messaggio diretto](assets/tw-dm-define-target.png)
+   ![Finestra di dialogo di destinazione di Select con mappatura sottoscrizioni visitatore e pulsante Aggiungi evidenziato per un messaggio diretto](assets/tw-dm-define-target.png)
 
-   1. Selezionare il collegamento **[!UICONTROL To]** e il pulsante **[!UICONTROL Add]**.
+   1. Select il collegamento **[!UICONTROL To]** e il pulsante **[!UICONTROL Add]**.
 
    1. Scegli un tipo di targeting
 
-      * Seleziona **[!UICONTROL Twitter subscribers]** per inviare un messaggio diretto a tutti i tuoi follower.
+      * Select **[!UICONTROL Twitter subscribers]** per inviare un messaggio diretto a tutti i tuoi follower.
 
-      * Selezionare **[!UICONTROL Filter conditions]** per definire una query e visualizzarne il risultato. Scopri come creare un filtro in [Filtri avanzati](../audiences/create-filters.md#advanced-filters).
+      * Select **[!UICONTROL Filter conditions]** per definire una query e visualizzarne il risultato. Scopri come creare un filtro in [Filtri avanzati](../audiences/create-filters.md#advanced-filters).
 
-1. Seleziona la destinazione della bozza dalla scheda **[!UICONTROL Target of the proofs]**: questo account riceverà la bozza del tuo messaggio diretto.
+1. Select la destinazione della bozza dalla scheda **[!UICONTROL Target of the proofs]**: questo account riceverà la bozza del tuo messaggio diretto.
 
    Come descritto nei [passaggi di configurazione](../connect/ac-tw.md#tw-test-account), devi creare un account X di test privato dedicato all&#39;invio delle bozze.
 
@@ -160,7 +166,7 @@ Per inviare messaggi diretti ai tuoi follower, segui i passaggi seguenti:
 1. Inviare il messaggio diretto
 
    1. Una volta approvato il contenuto, fare clic sul pulsante **[!UICONTROL Send]**.
-   1. Selezionare **[!UICONTROL Deliver as soon as possible]** e fare clic sul pulsante **[!UICONTROL Analyze]**.
+   1. Select **[!UICONTROL Deliver as soon as possible]** e fare clic sul pulsante **[!UICONTROL Analyze]**.
    1. Al termine dell’analisi, verifica il risultato.
    1. Fare clic su **[!UICONTROL Confirm delivery]**, quindi su **[!UICONTROL Yes]**.
 

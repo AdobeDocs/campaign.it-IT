@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '414'
 ht-degree: 2%
 ---
 # Caricare i contenuti della consegna{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire un account esterno, scaricare un file HTML da un server S3, FTP o SFTP e caricarlo con uno script di attività Delivery in modo da poter caricare facilmente questo contenuto nelle consegne Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Se il contenuto della consegna è disponibile in un file HTML che si trova su server Amazon S3, FTP o SFTP, puoi facilmente caricarlo nelle consegne Adobe Campaign.
 
@@ -54,7 +60,7 @@ Per eseguire questa operazione:
    * Consegna: in base alle tue esigenze, può essere una consegna specifica già creata nel sistema o una nuova consegna basata su un modello esistente.
    * Destinatari: in questo esempio, si considera che il target sia specificato nella consegna stessa.
    * Contenuto: anche se il contenuto viene importato nell&#39;attività precedente, selezionare **[!UICONTROL Specified in the delivery]**. Poiché il contenuto viene importato direttamente da un file che si trova su un server remoto, non ha un identificatore quando viene elaborato dal flusso di lavoro e non può essere identificato come proveniente dall’evento in entrata.
-   * Azione da eseguire: selezionare **[!UICONTROL Save]** per salvare la consegna e accedervi da **[!UICONTROL Campaign management]** > **[!UICONTROL Deliveries]** dopo l&#39;esecuzione del flusso di lavoro.
+   * Azione da eseguire: Select **[!UICONTROL Save]** per salvare la consegna e accedervi da **[!UICONTROL Campaign management]** > **[!UICONTROL Deliveries]** dopo l&#39;esecuzione del flusso di lavoro.
 
    ![Attività di consegna con una nuova consegna da un modello, contenuto specificato nella consegna e azione Salva](assets/delivery_loadcontent_activityexample.png)
 

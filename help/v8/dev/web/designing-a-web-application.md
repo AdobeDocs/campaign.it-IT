@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 # Progettare un’applicazione web{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare la scheda secondaria Anteprima per controllare gli errori durante la progettazione dell&#39;applicazione Web, inserire grafici e tabelle, riconoscere le applicazioni Web di tipo panoramica e modificare le applicazioni Web di tipo moduli.
+
+>[!ENDSHADEBOX]
 
 Le applicazioni Web vengono create e gestite in base allo stesso principio dei [moduli Web](about-web-forms.md).
 

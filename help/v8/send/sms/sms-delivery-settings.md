@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '788'
+source-wordcount: '825'
 ht-degree: 1%
 ---
 # Impostazioni sulla consegna SMS {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare i campi della scheda SMS, ad esempio l&#39;indirizzo del mittente, la modalità di trasmissione e il numero massimo di SMS per messaggio, in un modello di consegna per evitare di ripetere le impostazioni per ogni consegna SMS.
+
+>[!ENDSHADEBOX]
 
 Le impostazioni tecniche necessarie per una consegna SMS sono:
 

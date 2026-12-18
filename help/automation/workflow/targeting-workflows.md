@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
+source-wordcount: '2681'
 ht-degree: 3%
 ---
 # Creare un flusso di lavoro di targeting{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come impostare le dimensioni di targeting e filtro, creare query con dati aggiuntivi, segmentare i dati con Union, Intersection, Exclusion e Split e gestire i dati in modo da poter creare diversi target di consegna.
+
+>[!ENDSHADEBOX]
 
 Il flusso di lavoro può essere utilizzato per eseguire query sul database e segmentare i dati. Il modulo del flusso di lavoro di Campaign è uno strumento potente per eseguire attività di gestione dei dati, estrarre, arricchire e trasformare i dati, gestire i tipi di pubblico e perfezionare le popolazioni.
 
@@ -106,7 +112,7 @@ Per aggiungere dati alle colonne di output definite in precedenza, selezionarli 
 
 Fare clic sul pulsante **Selezione avanzata**.
 
-![Selezionare una finestra di espressione in cui sono elencati i campi dei destinatari, con il pulsante di selezione Avanzate nella parte inferiore.](assets/query_add_an_output_column_formula.png)
+![Select è una finestra di espressione in cui sono elencati i campi dei destinatari, con il pulsante di selezione Avanzate nella parte inferiore.](assets/query_add_an_output_column_formula.png)
 
 Definisci una modalità di calcolo per il campo da aggiungere, ad esempio un aggregato.
 

@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 8%
 ---
 # Rapporti globali {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aprire i report globali dalla scheda Report, leggere report come la velocità effettiva di consegna e le attività degli utenti e utilizzare il tracciamento degli abbonamenti per monitorare le attività di consegna e gli abbonamenti.
+
+>[!ENDSHADEBOX]
 
 Tali relazioni riguardano l&#39;attività dei dati nell&#39;intero database. Per visualizzare il dashboard dei report, passare alla scheda **[!UICONTROL Reports]**.
 
@@ -278,7 +284,7 @@ Questo report consente di monitorare gli abbonamenti ai servizi di informazione.
 
 ![Rapporto di tracciamento delle sottoscrizioni con l&#39;evoluzione complessiva della tabella delle sottoscrizioni e le curve di evoluzione delle sottoscrizioni](assets/service-report.png)
 
-È possibile visualizzarlo per un abbonamento facendo clic sul nodo **[!UICONTROL Profiles and targets > Services and subscriptions]** della home page o dell&#39;Explorer. Selezionare la sottoscrizione desiderata, quindi fare clic sulla scheda **[!UICONTROL Reports]**. Il report **[!UICONTROL Subscriptions tracking]** è disponibile per impostazione predefinita. Ti consente di visualizzare le tendenze di abbonamento e annullamento dell’abbonamento e il tasso di fedeltà in un periodo. Puoi configurare la rappresentazione di questi dati tramite l’elenco a discesa. Fare clic su **[!UICONTROL Refresh]** per convalidare la configurazione selezionata.
+È possibile visualizzarlo per un abbonamento facendo clic sul nodo **[!UICONTROL Profiles and targets > Services and subscriptions]** della home page o dell&#39;Explorer. Select la sottoscrizione desiderata, quindi fare clic sulla scheda **[!UICONTROL Reports]**. Il report **[!UICONTROL Subscriptions tracking]** è disponibile per impostazione predefinita. Ti consente di visualizzare le tendenze di abbonamento e annullamento dell’abbonamento e il tasso di fedeltà in un periodo. Puoi configurare la rappresentazione di questi dati tramite l’elenco a discesa. Fare clic su **[!UICONTROL Refresh]** per convalidare la configurazione selezionata.
 
 Per ulteriori informazioni, consulta [Gestire gli abbonamenti e il loro annullamento in Campaign](../start/subscriptions.md).
 

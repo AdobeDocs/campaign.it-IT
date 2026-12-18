@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '546'
 ht-degree: 1%
 ---
 # Flusso di lavoro secondario{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare un flusso di lavoro secondario con le attività Salta, chiamarlo da un flusso di lavoro principale e rivederne il funzionamento una volta eseguito, in modo da poter utilizzare flussi di lavoro complessi durante l&#39;utilizzo di un&#39;interfaccia semplificata.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **[!UICONTROL Sub-workflow]** consente di attivare l&#39;esecuzione di un altro flusso di lavoro e di recuperare il risultato. Questa attività ti consente di utilizzare flussi di lavoro complessi utilizzando un’interfaccia semplificata.
 

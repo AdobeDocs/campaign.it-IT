@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
+source-wordcount: '1018'
 ht-degree: 1%
 ---
 # Creare un nuovo rapporto{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un report da un modello, modellarne il grafico con le attività e creare pagine in modo da poter inserire tabelle, grafici, campi di input e condizionare la visualizzazione delle pagine.
+
+>[!ENDSHADEBOX]
 
 Per creare un rapporto, effettua le seguenti operazioni:
 

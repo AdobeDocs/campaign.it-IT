@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # Gestione delle chiavi e unicità {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare il flusso di lavoro di avvisi Unicity, leggere la tabella Audit Unicity e applicare la consegna, aggiornare i dati e query guardrail per ridurre il rischio di inserimento di chiavi duplicate in una distribuzione Enterprise (FFDA).
+
+>[!ENDSHADEBOX]
 
 Nel contesto di una distribuzione di [Enterprise (FFDA)](enterprise-deployment.md), la chiave primaria è un identificatore ID universalmente univoco (UUID), ovvero una stringa di caratteri. Per creare questo UUID, l&#39;elemento principale dello schema deve contenere gli attributi **autouuid** e **autopk** impostati su **true**.
 

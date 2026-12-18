@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # Aggiornare un elenco{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come memorizzare una popolazione in un elenco di destinatari, creare l&#39;elenco con un nome calcolato, eliminarlo o aggiungerlo in modo da poter controllare il contenuto dell&#39;elenco a ogni aggiornamento.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività **List update** memorizza la popolazione specificata nella transizione in un elenco di destinatari.
 

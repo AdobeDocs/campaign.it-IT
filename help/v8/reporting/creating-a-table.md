@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
+source-wordcount: '2556'
 ht-degree: 1%
 ---
 # Creare una tabella{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare un elenco con tabella di gruppo, aggiungere righe e colonne, definire il contenuto e il formato delle celle e creare un raggruppamento o una tabella pivot in modo da raggruppare i dati nella tabella e produrre statistiche su di essa.
+
+>[!ENDSHADEBOX]
 
 È possibile aggiungere una tabella a un report per visualizzare i dati. Può trattarsi di una tabella pivot creata in base alle misurazioni del cubo, di un elenco con gruppo o di una tabella contenente una suddivisione dei valori.
 

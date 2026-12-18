@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '831'
 ht-degree: 2%
 ---
 # Arricchimento delle e-mail con campi data personalizzati{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come eseguire il targeting dei destinatari con un&#39;attività di suddivisione, aggiungere campi data personalizzati con l&#39;attività di arricchimento e progettare una consegna e-mail in modo da poterli utilizzare come date di validità nell&#39;e-mail per un&#39;offerta speciale.
+
+>[!ENDSHADEBOX]
 
 In questo esempio, vogliamo inviare un’e-mail con campi dati personalizzati ai destinatari che festeggeranno il loro compleanno questo mese. L’e-mail includerà un coupon valido una settimana prima e dopo il loro compleanno.
 

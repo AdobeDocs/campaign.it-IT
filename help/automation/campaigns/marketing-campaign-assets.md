@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
+source-wordcount: '917'
 ht-degree: 0%
 ---
 # Gestire risorse e documenti {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come associare documenti a una campagna e creare profili di consegna per direct mailing in modo da poter raggruppare elementi come documenti e coupon promozionali e allegarli a una consegna.
+
+>[!ENDSHADEBOX]
 
 È possibile associare vari documenti a una campagna: rapporti, foto, pagine web, diagrammi, ecc. Questi documenti possono essere in qualsiasi formato.
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
+source-wordcount: '1370'
 ht-degree: 12%
 ---
 # Deduplica{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come unificare i flussi in entrata con un&#39;attività di unione, configurare il metodo di deduplicazione per escludere i duplicati e unire i campi in un singolo record, per evitare di inviare più volte una consegna allo stesso destinatario.
+
+>[!ENDSHADEBOX]
 
 La deduplicazione elimina i duplicati dai risultati delle attività in entrata. La deduplicazione può essere eseguita sull’indirizzo e-mail, sul numero di telefono o su un altro campo.
 

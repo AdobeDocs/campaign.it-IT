@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '737'
 ht-degree: 1%
 ---
 # Definire il layout dei moduli web{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare contenitori, posizionare campi in colonne e celle e definire la posizione delle etichette in modo da poter combinare i campi di una pagina e configurarne il layout.
+
+>[!ENDSHADEBOX]
 
 ## Creazione di contenitori {#creating-containers}
 

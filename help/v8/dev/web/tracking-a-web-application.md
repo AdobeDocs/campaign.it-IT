@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
+source-wordcount: '548'
 ht-degree: 3%
 ---
 # Tracciare le visite in un’applicazione web{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come tenere traccia delle visite con i tag di tracciamento, identificare l&#39;origine del traffico e inserire tag nelle pagine progettate con Digital Content Editor in modo da poter definire diversi percorsi di navigazione e valutarne il successo.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di tenere traccia e misurare le visite sulle pagine delle applicazioni web inserendo tag di tracciamento. Questa funzionalità può essere utilizzata per tutti i tipi di applicazioni Web (moduli, pagine Web e così via).
 

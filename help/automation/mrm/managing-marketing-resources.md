@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # Gestire le risorse di marketing{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere, bloccare, approvare e pubblicare risorse di marketing e collegarle alle campagne in modo da poter tenere traccia dello stato e della cronologia di ciascuna risorsa in qualsiasi momento.
+
+>[!ENDSHADEBOX]
 
 Utilizza Adobe Campaign per gestire e tenere traccia delle risorse di marketing coinvolte nel ciclo di vita della campagna. Queste risorse di marketing possono essere un white paper, un file di dati, un logo o qualsiasi altra risorsa correlata a una campagna.
 

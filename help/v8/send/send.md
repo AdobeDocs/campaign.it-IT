@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # Inviare e monitorare le e-mail  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come monitorare la consegna e-mail, comprendere l&#39;MTA di Campaign e seguire gli stati del servizio di feedback e-mail in modo da poter confermare che i messaggi sono stati inviati correttamente.
+
+>[!ENDSHADEBOX]
 
 Quando la consegna è configurata e pronta per essere inviata, assicurati di aver eseguito l’analisi della consegna. [Ulteriori informazioni](delivery-analysis.md)
 

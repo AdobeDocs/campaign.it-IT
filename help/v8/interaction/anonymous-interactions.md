@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
+source-wordcount: '483'
 ht-degree: 0%
 ---
 # Interazioni anonime {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un ambiente anonimo, identificare i visitatori dalla cronologia del browser e archiviare i dati di visitatori non identificati in modo da poter suggerire offerte specifiche per questo tipo di visitatori.
+
+>[!ENDSHADEBOX]
 
 ## Ambiente per interazioni anonime {#environment-for-anonymous-interactions}
 

@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '666'
 ht-degree: 0%
 ---
 # Condividere e sincronizzare i tipi di pubblico con Adobe Experience Platform {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inviare tipi di pubblico di Adobe Experience Platform a Campaign, inviare di nuovo i registri di consegna e tracciamento a Adobe Experience Platform per l&#39;analisi e sincronizzare gli attributi del profilo in modo che possano essere aggiornati regolarmente.
+
+>[!ENDSHADEBOX]
 
 I connettori Adobe Campaign Managed Cloud Service Destination e Source consentono l’integrazione perfetta tra Adobe Campaign e Adobe Experience Platform. Con questa integrazione, puoi:
 
@@ -44,9 +50,9 @@ I passaggi principali per inviare il pubblico di Adobe Experience Platform ad Ad
   1. Accedere al catalogo delle destinazioni di Adobe Experience Platform e creare una nuova connessione **[!UICONTROL Adobe Campaign Managed Cloud Services]**.
   1. Fornire dettagli sull&#39;istanza di Campaign da utilizzare e scegliere **[!UICONTROL Audience sync]** come tipo di sincronizzazione.
 
-     ![Configura la nuova pagina di destinazione in Experience Platform con Seleziona tipo di sincronizzazione impostato su Sincronizzazione pubblico](assets/aep-audience-sync.png){width="800" align="center"}
+     ![Configura la nuova pagina di destinazione in Experience Platform con il tipo di sincronizzazione Select impostato su Audience Sync](assets/aep-audience-sync.png){width="800" align="center"}
 
-  1. Seleziona i segmenti da inviare ad Adobe Campaign.
+  1. Select i segmenti da inviare ad Adobe Campaign.
   1. Configura gli attributi da esportare nel pubblico.
   1. Una volta configurato il flusso, i tipi di pubblico selezionati saranno disponibili per l’attivazione in Adobe Campaign.
 
@@ -75,9 +81,9 @@ I passaggi principali per sincronizzare gli attributi del profilo di Adobe Exper
 1. Accedere al catalogo delle destinazioni di Adobe Experience Platform e creare una nuova connessione **[!UICONTROL Adobe Campaign Managed Cloud Services]**.
 1. Fornire dettagli sull&#39;istanza di Campaign da utilizzare e scegliere **[!UICONTROL Profile sync (Update only)]** come tipo di sincronizzazione.
 
-   ![Configura la nuova pagina di destinazione in Experience Platform con Seleziona tipo di sincronizzazione impostato su Sincronizzazione profilo (solo aggiornamento)](assets/aep-profile-sync.png){width="800" align="center"}
+   ![Configura la nuova pagina di destinazione in Experience Platform con il tipo di sincronizzazione Select impostato su Sincronizzazione profilo (solo aggiornamento)](assets/aep-profile-sync.png){width="800" align="center"}
 
-1. Seleziona i segmenti che eseguono il targeting dei profili da aggiornare al database di Adobe Campaign.
+1. Select i segmenti che hanno come target i profili da aggiornare nel database di Adobe Campaign.
 1. Configura gli attributi del profilo da aggiornare in Adobe Campaign.
 1. Una volta configurato il flusso, gli attributi di profilo selezionati verranno sincronizzati con Adobe Campaign e aggiornati per tutti i profili target dei segmenti configurati nella destinazione.
 

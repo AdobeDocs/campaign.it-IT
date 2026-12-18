@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '364'
 ht-degree: 4%
 ---
 # Aggiungere campi di personalizzazione{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scrivere la sintassi dei tag di personalizzazione, inserire un campo di personalizzazione e personalizzare un oggetto e un corpo dell&#39;e-mail in modo da poter distribuire contenuti personalizzati singolarmente.
+
+>[!ENDSHADEBOX]
 
 Utilizza i campi di personalizzazione per fornire contenuti personalizzati uno a uno, in base alle regole impostate per ogni destinatario.
 
@@ -72,7 +78,7 @@ Nel caso d’uso seguente, scopri come personalizzare un oggetto e un corpo dell
 1. Fai clic su **[!UICONTROL OK]** per confermare.
 1. Inserisci la personalizzazione nel corpo del messaggio. A questo scopo, fai clic sul contenuto del messaggio e fai clic sul pulsante di inserimento del campo.
 1. Seleziona **[!UICONTROL Recipient>Other...]**.
-1. Selezionare il campo con le informazioni da visualizzare e fare clic su **[!UICONTROL OK]**.
+1. Select il campo con le informazioni da visualizzare e fare clic su **[!UICONTROL OK]**.
 1. Fare clic sulla scheda **[!UICONTROL Preview]** per visualizzare il risultato della personalizzazione. È necessario selezionare un destinatario per visualizzarne il messaggio.
 
 

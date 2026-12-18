@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 2%
+source-wordcount: '1074'
+ht-degree: 1%
 ---
 # Inviare un’e-mail di compleanno{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come identificare i destinatari il cui compleanno è la data corrente, includere quelli nati il 29 febbraio e creare una consegna ricorrente in modo da poter inviare un&#39;e-mail ai destinatari il giorno del loro compleanno.
+
+>[!ENDSHADEBOX]
 
 Questo caso d’uso illustra come pianificare l’invio di un’e-mail ricorrente a un elenco di destinatari il giorno del loro compleanno.
 
@@ -185,7 +191,7 @@ vars.currentIsALeapYear == 0 && vars.firstOfMarch == 1
 
 ![Scheda Test 1 marzo e NON anno bisestile, con condizione Vars.currentIsALeapYear == 0 &amp;&amp; vars.firstOfMarch == 1.](assets/birthday-workflow_usecase_4.png)
 
-### Passaggio 3: selezionare i destinatari nati il 29 febbraio {#step-3--select-any-recipients-born-on-february-29th}
+### Passaggio 3: Select per tutti i destinatari nati il 29 febbraio {#step-3--select-any-recipients-born-on-february-29th}
 
 Creare un&#39;attività **[!UICONTROL Fork]** e collegare una delle transizioni in uscita a un&#39;attività **[!UICONTROL Query]**.
 

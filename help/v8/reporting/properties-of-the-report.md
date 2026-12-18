@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
+source-wordcount: '496'
 ht-degree: 3%
 ---
 # Proprietà del rapporto{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come modificare le proprietà generali, controllare l&#39;accesso, tradurre il report e personalizzare il rendering di HTML e la pagina di errore in modo da poter configurare il report in base alle tue esigenze.
+
+>[!ENDSHADEBOX]
 
 Puoi personalizzare e configurare completamente il rapporto in base alle tue esigenze. A questo scopo, modificane le proprietà. Le proprietà dei report sono accessibili tramite il pulsante **[!UICONTROL Properties]** sopra il grafico della sequenza di attività.
 

@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 4%
+source-wordcount: '233'
+ht-degree: 3%
 ---
 # Che cos’è l’analisi descrittiva {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare report di analisi descrittivi quantitativi o qualitativi con l&#39;assistente, quindi condividerli o esportarli, in modo da poter produrre statistiche sui dati nel database.
+
+>[!ENDSHADEBOX]
 
 Per produrre statistiche sui dati nel database, crea rapporti di analisi descrittivi utilizzando l’assistente dedicato e adattane il contenuto e la presentazione alle tue esigenze.
 

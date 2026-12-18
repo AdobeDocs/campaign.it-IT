@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '149'
+source-wordcount: '184'
 ht-degree: 2%
 ---
 # Modifica di uno schema{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come rinominare le colonne di output, modificarne il contenuto e creare join tramite la scheda Collegamenti con l&#39;attività Modifica schema in modo da normalizzare la struttura dati in un flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 I dati possono essere trasformati, normalizzati e, se necessario, arricchiti nel flusso di lavoro utilizzando l&#39;attività **[!UICONTROL Edit schema]**. Viene generalmente utilizzato per normalizzare la struttura dei dati: è possibile rinominare le colonne di output o modificarne il contenuto, ad esempio calcolando i valori medi di un campo o di un aggregato.
 

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '718'
 ht-degree: 18%
 ---
 # Utilizzare i blocchi di personalizzazione{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire blocchi di personalizzazione incorporati e crearne di personalizzati in modo da poter aggiungere contenuti dinamici con un rendering specifico alle consegne.
+
+>[!ENDSHADEBOX]
 
 I blocchi di personalizzazione sono contenuti dinamici che contengono un rendering specifico che puoi inserire nelle consegne. Ad esempio, puoi aggiungere un logo, un messaggio di auguri o un collegamento alla pagina mirror.
 
@@ -42,7 +48,7 @@ Puoi anche definire nuovi blocchi per ottimizzare la personalizzazione delle con
 Per inserire un blocco di personalizzazione in un messaggio, effettua le seguenti operazioni:
 
 1. Nell&#39;editor dei contenuti della consegna guidata, fai clic sull&#39;icona di personalizzazione e seleziona il menu **[!UICONTROL Include]**.
-1. Selezionare un blocco di personalizzazione dall&#39;elenco oppure fare clic sul menu **[!UICONTROL Other...]** per accedere all&#39;elenco completo.
+1. Select un blocco di personalizzazione dall&#39;elenco oppure fare clic sul menu **[!UICONTROL Other...]** per accedere all&#39;elenco completo.
 
    ![Includi sottomenu nel menu di personalizzazione elencando blocchi come Collega a pagina mirror, con Altro... alla fine](assets/perso-content-block.png)
 
@@ -89,7 +95,7 @@ Per creare un blocco di personalizzazione, effettua le seguenti operazioni:
    ![Nuovo modulo per blocchi di personalizzazione con etichetta, nome interno, tipo di contenuto e contenuto script per un collegamento di rinuncia](assets/perso-custom-block.png)
 
    * Inserisci l’etichetta del blocco. Questa etichetta viene visualizzata nella finestra di inserimento del campo di personalizzazione.
-   * Seleziona un tipo di contenuto **Consegna**.
+   * Select: tipo di contenuto **Delivery**.
    * Abilita l&#39;opzione **[!UICONTROL Visible in the customization menus]** per rendere accessibile questo blocco dall&#39;icona di inserimento del campo di personalizzazione.
    * Se necessario, abilita l&#39;opzione **[!UICONTROL The content of the personalization block depends upon the format]**, per definire due blocchi diversi per le e-mail HTML e Text.
    * Inserisci il contenuto (in HTML, testo, JavaScript, ecc.) del blocco di personalizzazione e fare clic su **[!UICONTROL Save]**.

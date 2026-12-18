@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
+source-wordcount: '1026'
 ht-degree: 2%
 ---
 # Creare un pubblico in un elenco {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un elenco di contatti, convertire i contatti filtrati in un elenco e creare un elenco con un flusso di lavoro in modo da creare un set statico di contatti da destinare nelle azioni di consegna.
+
+>[!ENDSHADEBOX]
 
 Utilizza gli elenchi di Campaign per creare e organizzare i tipi di pubblico.
 
@@ -85,15 +92,15 @@ Puoi selezionare i profili e aggiungerli a un elenco. A tale scopo, segui i pass
 
    ![Menu Azioni con l&#39;opzione Associa selezione a elenco per i destinatari selezionati](assets/add-selection-to-a-list.png)
 
-1. Selezionare un elenco esistente o crearne uno nuovo e fare clic su **[!UICONTROL Next]**.
+1. Select è un elenco esistente o crearne uno nuovo e fare clic su **[!UICONTROL Next]**.
 
-   ![Selezionare il passaggio elenco della Creazione guidata Destinatari ed elenchi con un elenco selezionato e il pulsante Avanti](assets/select-the-list.png)
+   ![Passaggio elenco Select della Creazione guidata Destinatari ed elenchi con un elenco selezionato e il pulsante Avanti](assets/select-the-list.png)
 
 1. Fai clic sul pulsante **[!UICONTROL Start]**.
 
    ![Registra in un passaggio elenco della procedura guidata con l&#39;opzione Ricrea l&#39;elenco e il pulsante Start](assets/record-a-list.png)
 
-Selezionare l&#39;opzione **[!UICONTROL Recreate the list]** per eliminare il contenuto esistente dall&#39;elenco e ottimizzare la creazione dell&#39;elenco. Non è necessaria alcuna query per verificare se i profili sono già collegati all&#39;elenco.
+Select l&#39;opzione **[!UICONTROL Recreate the list]** per eliminare il contenuto esistente dall&#39;elenco e ottimizzare la creazione dell&#39;elenco (non è necessaria alcuna query per verificare se i profili sono già collegati all&#39;elenco).
 
 Se si deseleziona l&#39;opzione **[!UICONTROL No trace of this job is saved in the database]**, è possibile selezionare o creare la cartella di esecuzione in cui verranno memorizzate le informazioni collegate al processo.
 
@@ -108,7 +115,7 @@ Al termine dell&#39;esecuzione, accedere al menu **[!UICONTROL Profiles and Targ
 
 Nell’esempio seguente, crea un elenco di tutti i destinatari tra 25 e 40.
 
-1. Selezionare **[!UICONTROL Profiles and targets]** e **[!UICONTROL Targeting workflows]**, quindi creare un nuovo flusso di lavoro dal pulsante **[!UICONTROL Create]**.
+1. Select **[!UICONTROL Profiles and targets]** e **[!UICONTROL Targeting workflows]**, quindi creare un nuovo flusso di lavoro dal pulsante **[!UICONTROL Create]**.
 1. Immettere un&#39;etichetta per il flusso di lavoro, ad esempio &#39;Contatti 25-40&#39;, aggiungere una descrizione e fare clic su **[!UICONTROL Next]**.
 
    ![Finestra di dialogo Nuovo flusso di lavoro nei flussi di lavoro di targeting con etichetta e descrizione compilate per 25-40 contatti](assets/targeting-wf-sample.png)
@@ -130,8 +137,8 @@ Nell’esempio seguente, crea un elenco di tutti i destinatari tra 25 e 40.
 
 1. Immetti un’etichetta per l’attività.
 1. Selezionare l&#39;opzione **[!UICONTROL Create the list if necessary (Computed name)]** per indicare che l&#39;elenco verrà creato una volta eseguito il primo flusso di lavoro, quindi aggiornato con le esecuzioni seguenti.
-1. Seleziona una cartella e immetti un’etichetta per l’elenco.
-1. Selezionare **[!UICONTROL Database of the targeting dimension]** per archiviare la tabella.
+1. Select una cartella e immettere un&#39;etichetta per l&#39;elenco.
+1. Select **[!UICONTROL Database of the targeting dimension]** per archiviare la tabella.
 1. Lascia selezionata l&#39;opzione **[!UICONTROL Purge the list if it exists (otherwise add to the list)]** per eliminare i destinatari che non corrispondono ai criteri di targeting e per inserire i nuovi destinatari nell&#39;elenco.
 1. Lascia selezionata anche l&#39;opzione **[!UICONTROL Create or use a list with its own table]**.
 1. Lascia deselezionata l&#39;opzione **[!UICONTROL Generate an outbound transition]**.

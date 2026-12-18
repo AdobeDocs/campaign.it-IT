@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '498'
 ht-degree: 7%
 ---
 # Caso d’uso: configurare la sostituzione del campo{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come configurare la sostituzione casuale dei campi per gli indirizzi seed modificando il loro schema di dati e impostando la personalizzazione, per risparmiare tempo durante la creazione della consegna.
+
+>[!ENDSHADEBOX]
 
 La sostituzione casuale dei campi consente di attribuire un valore dall’elenco dei destinatari agli indirizzi iniziali vuoti quando l’utente utilizza tale valore in una consegna (ad esempio: nome, città, ecc.).
 

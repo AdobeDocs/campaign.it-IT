@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1890'
+source-wordcount: '1927'
 ht-degree: 5%
 ---
 # Configurare il canale di notifica push {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come impostare le autorizzazioni, impostare una proprietà di tag per dispositivi mobili, configurare i servizi mobili in Campaign e configurare l&#39;estensione Adobe Campaign in modo da poter inviare notifiche push con Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Per inviare notifiche push con Adobe Campaign, devi prima configurare l’ambiente e l’app come descritto in questa pagina. In Adobe Campaign, il canale per l’invio di notifiche push è il canale app mobile.
 
@@ -77,7 +83,7 @@ Per assegnare i diritti di **Proprietà** e **Società**, effettua le seguenti o
 
 1. Accedere a **[!DNL Admin Console]**.
 1. Dalla scheda **[!UICONTROL Products]**, seleziona la scheda **[!UICONTROL Adobe Experience Platform Data Collection]**.
-1. Selezionare un elemento **[!UICONTROL Product Profile]** esistente o crearne uno nuovo con il pulsante **[!UICONTROL New profile]**. Scopri come creare un nuovo **[!UICONTROL New profile]** nella [documentazione di Admin Console](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html?lang=it#ui){target="_blank"}.
+1. Select: **[!UICONTROL Product Profile]** esistente o creane uno nuovo con il pulsante **[!UICONTROL New profile]**. Scopri come creare un nuovo **[!UICONTROL New profile]** nella [documentazione di Admin Console](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html?lang=it#ui){target="_blank"}.
 1. Dalla sezione **[!UICONTROL Permissions]**, seleziona **[!UICONTROL Property Rights]**.
 1. Fai clic su **[!UICONTROL Add all]**. Verranno aggiunti i seguenti diritti al profilo di prodotto:
    * **[!UICONTROL Approve]**
@@ -177,8 +183,8 @@ Una volta creata, apri la nuova proprietà tag e crea una libreria. Per eseguire
 
 1. Passa a **Flusso di pubblicazione** nell&#39;area di navigazione a sinistra e seleziona **Aggiungi libreria**.
 1. Immetti il nome della libreria e seleziona l’ambiente.
-1. Selezionare **Aggiungi tutte le risorse modificate** e **Salva e genera nello sviluppo**.
-1. Infine, impostare questa libreria come libreria di lavoro dal pulsante **Seleziona una libreria di lavoro**.
+1. Select **Aggiungi tutte le risorse modificate** e **Salva e genera nello sviluppo**.
+1. Infine, imposta questa libreria come libreria di lavoro dal pulsante **Select a working library**.
 
 ## Configurare i servizi mobili in Campaign {#push-service}
 
@@ -236,7 +242,7 @@ Per creare un&#39;app per dispositivi iOS, effettua le seguenti operazioni:
    >
    > Non è possibile utilizzare lo stesso certificato per la versione di sviluppo (sandbox) e la versione di produzione dell’applicazione.
 
-1. Seleziona l&#39;icona dal campo **[!UICONTROL Application icon]** per personalizzare l&#39;app mobile nel servizio.
+1. Select l&#39;icona del campo **[!UICONTROL Application icon]** per personalizzare l&#39;app mobile nel servizio.
 
 1. Seleziona **[!UICONTROL Authentication mode]**. Sono disponibili due modalità:
 
@@ -273,8 +279,8 @@ Per creare un&#39;app per dispositivi Android, effettua le seguenti operazioni:
    > **[!UICONTROL Integration key]** è completamente personalizzabile con valore stringa, ma deve essere esattamente lo stesso specificato in SDK.
    >
 
-1. Seleziona l&#39;icona dal campo **[!UICONTROL Application icon]** per personalizzare l&#39;app mobile nel servizio.
-1. Selezionare **HTTP v1** nell&#39;elenco a discesa **[!UICONTROL API version]**.
+1. Select l&#39;icona del campo **[!UICONTROL Application icon]** per personalizzare l&#39;app mobile nel servizio.
+1. Select **HTTP v1** nell&#39;elenco a discesa **[!UICONTROL API version]**.
 1. Fai clic sul collegamento **[!UICONTROL Load project json file to extract project details...]** per caricare il file di chiave JSON. Per ulteriori informazioni su come estrarre il file JSON, consulta la [documentazione di Google Firebase](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}.
 
    È inoltre possibile immettere manualmente i seguenti dettagli:

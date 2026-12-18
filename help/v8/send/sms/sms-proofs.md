@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # Inviare una prova di una consegna SMS {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inviare la prova di una consegna SMS con un target di bozza, una sostituzione di indirizzi o indirizzi di seed specifici ed eseguire l&#39;analisi per assicurarsi che il contenuto sia approvato prima di inviarlo al pubblico.
+
+>[!ENDSHADEBOX]
 
 Adobe consiglia vivamente di impostare un ciclo di convalida della consegna. Assicurati che il contenuto sia approvato prima di inviarlo al pubblico.
 

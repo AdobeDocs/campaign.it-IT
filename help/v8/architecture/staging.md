@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
+source-wordcount: '383'
 ht-degree: 2%
 ---
 # Meccanismo di staging per le API di Campaign
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare uno schema personalizzato, abilitare il meccanismo di gestione temporanea e aggiornare la struttura del database in modo da migliorare le prestazioni reindirizzando le API di acquisizione al database locale in una distribuzione Enterprise (FFDA).
+
+>[!ENDSHADEBOX]
 
 Nel contesto di un&#39;implementazione [Enterprise (FFDA)](enterprise-deployment.md), la generazione di chiamate unitarie non è consigliata per quanto riguarda le prestazioni (latenza e concorrenza). A meno che non si invii un volume estremamente basso, è necessario utilizzare le operazioni batch **1&rbrace;.** Per migliorare le prestazioni, le API di acquisizione vengono reindirizzate al database locale.
 

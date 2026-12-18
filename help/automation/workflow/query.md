@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1915'
+source-wordcount: '1954'
 ht-degree: 1%
 ---
 # Query{#query}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come creare una query per selezionare una destinazione, aggiungervi dati e applicare le best practice per join e indici in modo da limitare il carico di lavoro sul database e migliorare l&#39;esperienza utente.
+
+>[!ENDSHADEBOX]
 
 ## Creare una query {#creating-a-query}
 

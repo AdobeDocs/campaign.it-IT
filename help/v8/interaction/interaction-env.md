@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 31f38870-1781-4185-9022-d4fd6a31c94a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/SQgbIgxLE5Ef10i6wI07XBeEgBsTpxpMrFIMjgv5Lwo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '478'
+source-wordcount: '516'
 ht-degree: 1%
 ---
 # Utilizzare gli ambienti{#work-with-environments}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come funzionano gli ambienti di progettazione e live e come creare un ambiente per le interazioni anonime in modo che offerte diverse siano rese disponibili al contatto a seconda che il contatto sia identificato o meno.
+
+>[!ENDSHADEBOX]
 
 ## Ambienti di progettazione e live{#live-design-environments}
 

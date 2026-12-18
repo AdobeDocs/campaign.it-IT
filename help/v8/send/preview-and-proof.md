@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,16 +24,22 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 11%
+source-wordcount: '862'
+ht-degree: 10%
 ---
 # Anteprima e verifica dell’e-mail {#preview-test}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come visualizzare in anteprima il contenuto delle e-mail, definire i destinatari delle bozze, inviare bozze e impostare le proprietà delle bozze in modo da poter rilevare eventuali errori nel contenuto del messaggio o nelle impostazioni di personalizzazione.
+
+>[!ENDSHADEBOX]
+
 Una volta definito il contenuto del messaggio, puoi utilizzare i profili di test per visualizzarlo in anteprima e testarlo. Se hai inserito [contenuto personalizzato](personalize.md), puoi verificare come viene visualizzato nel messaggio utilizzando i dati del profilo di test. Inoltre, per rilevare eventuali errori nel contenuto del messaggio o nelle impostazioni di personalizzazione, invia bozze ai profili di test. Per convalidare il contenuto più recente, a ogni modifica deve essere inviata una bozza.
 
-## Anteprima contenuto {#preview-content}
+## Anteprima contenuti {#preview-content}
 
 Prima di inviare le bozze, una best practice consiste nel controllare il contenuto del messaggio nella sezione di anteprima della finestra di consegna.
 
@@ -47,7 +54,7 @@ Per visualizzare in anteprima il contenuto del messaggio, segui i passaggi segue
 
    ![Anteprima e-mail con l&#39;oggetto e l&#39;intestazione personalizzati con il nome del profilo di test selezionato](assets/test-personalization-with-a-recipient.png)
 
-1. Seleziona altri profili di test per visualizzare in anteprima il rendering delle e-mail per ogni variante del messaggio.
+1. Select esegue altri profili di test per visualizzare in anteprima il rendering delle e-mail per ogni variante del messaggio.
 
 ## Inviare bozze {#send-proofs}
 
@@ -59,7 +66,7 @@ Una bozza è un messaggio specifico che consente di testare un messaggio prima c
 
 Il target della bozza può essere definito nel modello di consegna o specifico per una consegna. In entrambi i casi, passare alla schermata di definizione di destinazione dal collegamento **[!UICONTROL To]** e selezionare la scheda **[!UICONTROL Target of the proofs]**.
 
-![Finestra di dialogo Seleziona destinazione, Target della scheda bozze, con il menu a discesa Modalità di targeting e il pulsante Aggiungi](assets/target-of-proofs.png)
+![Finestra di dialogo di destinazione di Select, Destinazione della scheda bozze, con il menu a discesa Modalità di targeting e il pulsante Aggiungi](assets/target-of-proofs.png)
 
 Il tipo di destinazione della bozza è selezionato dall&#39;elenco a discesa **[!UICONTROL Targeting mode]**.
 
@@ -72,7 +79,7 @@ Il tipo di destinazione della bozza è selezionato dall&#39;elenco a discesa **[
 
   Scegliere l&#39;opzione **[!UICONTROL Select a profile (must be included in the target)]** e selezionare un destinatario.
 
-  ![Finestra di dialogo del destinatario della bozza autonoma con l&#39;opzione Seleziona un profilo e un destinatario scelto dall&#39;elenco](assets/target-of-proofs-substitution.png){width="800"}
+  ![Finestra di dialogo del destinatario della bozza autonoma con l&#39;opzione di profilo Select a e un destinatario scelto dall&#39;elenco](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * Utilizza l&#39;opzione **[!UICONTROL Seed addresses]** per utilizzare gli indirizzi di seed come destinazione della bozza. Questi indirizzi possono essere importati da un file o immessi manualmente.

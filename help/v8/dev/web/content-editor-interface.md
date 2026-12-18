@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 3%
+source-wordcount: '691'
+ht-degree: 2%
 ---
 # Interfaccia dell’editor di contenuti{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come utilizzare la finestra di modifica, le opzioni globali, le opzioni di blocco e la barra degli strumenti del contenuto per visualizzare, modificare e controllare lo stato del contenuto.
+
+>[!ENDSHADEBOX]
 
 ## Finestra di modifica {#editing-window}
 

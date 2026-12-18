@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '693'
 ht-degree: 0%
 ---
 # Regole di filtro{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una regola di filtro per escludere i messaggi in base ai criteri definiti in una query, come condizionarli nella consegna o nella struttura della consegna collegata e come utilizzare una tipologia di filtro.
+
+>[!ENDSHADEBOX]
 
 Utilizza le regole di filtro per selezionare i messaggi da escludere in base ai criteri definiti in una query. Queste regole sono collegate a una dimensione di targeting.
 

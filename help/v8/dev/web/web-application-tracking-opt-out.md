@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 2%
+source-wordcount: '781'
+ht-degree: 1%
 ---
 # Rinuncia al tracciamento delle applicazioni web{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come configurare il banner di rinuncia e impostare il cookie di rinuncia utilizzando l&#39;API in modo da poter interrompere il tracciamento dei comportamenti web degli utenti finali che rinunciano al tracciamento dei comportamenti tramite cookie o web beacon.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di interrompere il tracciamento dei comportamenti web degli utenti finali che rinunciano al tracciamento comportamentale tramite cookie o web beacon. La funzione include la possibilità di visualizzare un banner per presentare all’utente finale tale opzione; è possibile aggiungere questi banner nelle applicazioni web o nelle pagine di destinazione.
 

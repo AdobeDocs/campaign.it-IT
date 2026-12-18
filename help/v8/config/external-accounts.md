@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2303'
+source-wordcount: '2333'
 ht-degree: 1%
 ---
 # Configurare gli account esterni {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare account esterni specifici di Campaign, account per database esterni e account che trasferiscono dati in modo da poter impostare connessioni con sistemi esterni.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign viene fornito con un set di account esterni predefiniti. Per impostare connessioni con sistemi esterni, puoi creare nuovi account esterni.
 

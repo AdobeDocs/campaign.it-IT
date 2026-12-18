@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 1%
 ---
 # Informazioni sui tipi di connettore SMS {#sms-connectors}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri le differenze tra il connettore SMS legacy e il connettore SMS v2, il motivo per cui passare alla v2 e come attivarlo in modo da poter beneficiare di prestazioni e affidabilità migliorate.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign supporta due connettori SMS utilizzati per inviare messaggi SMS ai clienti:
 

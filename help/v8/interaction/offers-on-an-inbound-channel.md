@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
-ht-degree: 1%
+source-wordcount: '3032'
+ht-degree: 0%
 ---
 # Offerte su un canale in entrata{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come presentare un&#39;offerta a un visitatore anonimo e passare a un ambiente anonimo per contatti non identificati in modo da poter visualizzare offerte generiche a browser anonimi e offerte personalizzate ai clienti non appena effettuano l&#39;accesso.
+
+>[!ENDSHADEBOX]
 
 ## Presentazione di un’offerta a un visitatore anonimo {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -68,7 +72,7 @@ Otterrai una struttura ad albero contenente il nuovo ambiente:
 
    ![Finestra di dialogo dello spazio delle offerte con l&#39;etichetta Offerta Anonimo Web Premium e il canale Web in entrata selezionato](assets/offer_inbound_anonymous_example_006.png)
 
-1. Seleziona i campi di contenuto dell’offerta utilizzati per lo spazio e specificali come richiesto selezionando la casella pertinente.
+1. Select i campi di contenuto dell’offerta utilizzati per lo spazio e specificali come richiesto selezionando la casella pertinente.
 
    In questo modo, eventuali offerte a cui manca uno dei seguenti elementi non saranno idonee per questo spazio:
 
@@ -77,7 +81,7 @@ Otterrai una struttura ad albero contenente il nuovo ambiente:
    * URL immagine
    * URL di destinazione
 
-   ![Seleziona una finestra di dialogo di espressione con il campo Titolo scelto come campo del contenuto dell&#39;offerta dello spazio dell&#39;offerta](assets/offer_inbound_anonymous_example_030.png)
+   ![Select una finestra di dialogo di espressione con il campo Titolo scelto come campo del contenuto dell&#39;offerta dello spazio dell&#39;offerta](assets/offer_inbound_anonymous_example_030.png)
 
 1. Modifica la funzione di rendering di HTML, ad esempio come segue:
 
@@ -116,7 +120,7 @@ Otterrai una struttura ad albero contenente il nuovo ambiente:
 
    ![Nuovo pulsante nell&#39;elenco Offerte della categoria Prodotti finanziari che apre la finestra di dialogo Nuova offerta](assets/offer_inbound_anonymous_example_013.png)
 
-1. Seleziona il modello di offerta anonimo predefinito o un modello creato in precedenza.
+1. Select il modello di offerta anonimo predefinito o un modello creato in precedenza.
 
    ![Elenco modelli di offerta con nuova offerta anonima (emptyAnonOffer) e nuova offerta (emptyOfferVisitor)](assets/offer_inbound_anonymous_example_014.png)
 
@@ -318,7 +322,7 @@ Per creare i due spazi dell’offerta, applica la stessa procedura applicata agl
 In questo esempio, l’identificazione dei contatti avviene tramite l’indirizzo e-mail nel database di Adobe Campaign. Per aggiungere l’e-mail del destinatario allo spazio, applica il seguente processo:
 
 1. Nell’ambiente identificato, passa alla cartella dello spazio delle offerte.
-1. Seleziona lo spazio dell&#39;offerta **Proposta d&#39;acquisto** e fai clic su **[!UICONTROL Advanced parameters]**.
+1. Select lo spazio dell&#39;offerta **Proposta d&#39;acquisto** e fare clic su **[!UICONTROL Advanced parameters]**.
 
    ![Spazio per la migliore offerta Web identificato con il collegamento Parametri avanzati che apre la scheda Identificazione di Target](assets/offer_inbound_fallback_example_044.png)
 

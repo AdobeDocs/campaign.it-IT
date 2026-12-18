@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 363b53ad-098c-4c34-8026-3185702c0452
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ElERTT9r68PW-Pc-z-iOWRMdnK-3dSG1mQAhZdQrXtg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 2%
+source-wordcount: '160'
+ht-degree: 1%
 ---
 # Creare i profili manualmente{#create-profiles-manual}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare manualmente un destinatario e aggiungerlo alla cartella dei destinatari predefinita in modo da poter popolare il database di Campaign.
+
+>[!ENDSHADEBOX]
 
 Per popolare il database di Campaign, puoi [importare profili](import-profiles.md) o aggiungerli manualmente come descritto di seguito.
 

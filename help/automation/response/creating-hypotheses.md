@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # Creare ipotesi{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** scopri come creare un&#39;ipotesi su una consegna, come fare riferimento a una consegna in una campagna in modo che venga avviata automaticamente una volta inviata la consegna e come creare un&#39;ipotesi su un&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 Esistono diverse possibilità per creare/collegare ipotesi a un’offerta o a una consegna di una campagna:
 

@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
+source-wordcount: '1331'
 ht-degree: 1%
 ---
 # Rendering di un modulo{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come selezionare un modello di rendering, personalizzare il layout, le intestazioni e i piè di pagina, definire le impostazioni di controllo e importare elementi da un modulo esistente per creare una libreria di blocchi riutilizzabili.
+
+>[!ENDSHADEBOX]
 
 ## Selezione del modello di rendering del modulo {#selecting-the-form-rendering-template}
 
@@ -62,7 +66,7 @@ La scheda **[!UICONTROL Headers/Footers]** consente di modificare le informazion
 
 Ogni riga della sezione **[!UICONTROL Page headers]** e **[!UICONTROL Page footers]** corrisponde a una riga nella pagina HTML. Fare clic su **[!UICONTROL Add]** per creare una nuova riga.
 
-Selezionare una riga esistente e fare clic sul pulsante **[!UICONTROL Detail]** per personalizzarla.
+Select una riga esistente e fare clic sul pulsante **[!UICONTROL Detail]** per personalizzarla.
 
 ![Finestra di dialogo dei dettagli delle intestazioni di pagina con layout di pagina, schede Bordi e Carattere e contenuto delle zone sinistra e destra.](assets/s_ncs_admin_survey_render_edit_header_detail.png)
 
@@ -102,7 +106,7 @@ Consente di definire le seguenti proprietà:
 
 ### Definizione di intestazioni e piè di pagina {#defining-headers-and-footers}
 
-I campi sono sequenziati in una struttura ad albero la cui radice ha lo stesso nome della pagina. Selezionala per modificare il nome.
+I campi sono sequenziati in una struttura ad albero la cui radice ha lo stesso nome della pagina. Per modificare il nome, esegui il Select.
 
 Il titolo della finestra deve essere immesso nella scheda **[!UICONTROL Page]** della finestra delle proprietà della maschera. Puoi anche aggiungere un set di contenuti all’intestazione e al piè di pagina (queste informazioni vengono visualizzate su ogni pagina). Questo contenuto viene immesso nelle sezioni corrispondenti della scheda **[!UICONTROL Texts]**, come illustrato di seguito:
 
@@ -162,7 +166,7 @@ Le condizioni possono riguardare il valore dei campi o delle variabili del datab
 
 Nella finestra di selezione dei campi è possibile scegliere tra i seguenti dati:
 
-![Finestra di dialogo per la selezione di un campo che mostra la struttura del contesto con identificatore, lingua, origine, destinatari e variabili.](assets/s_ncs_admin_survey_condition_select.png)
+![Select una finestra di dialogo di campo che mostra la struttura del contesto con identificatore, lingua, origine, destinatari e variabili.](assets/s_ncs_admin_survey_condition_select.png)
 
 * La struttura principale contiene i parametri del contesto del modulo. I parametri predefiniti sono Identificatore (che corrisponde all’identificatore crittografato del destinatario), Lingua e Origine.
 
@@ -188,7 +192,7 @@ Per importare un elemento in un modulo, attieniti alla seguente procedura:
 
    ![Barra degli strumenti dell&#39;editor di pagine con il pulsante Importa un blocco esistente evidenziato.](assets/s_ncs_admin_survey_import_block.png)
 
-1. Selezionare il modulo Web contenente i campi da importare e scegliere i contenitori e i campi da importare.
+1. Select il modulo Web contenente i campi da importare e scegliere i contenitori e i campi da importare.
 
    ![Importa una finestra di dialogo di blocco esistente con un&#39;applicazione Web di origine e i blocchi da importare sono selezionati.](assets/s_ncs_admin_survey_import_block_selection.png)
 

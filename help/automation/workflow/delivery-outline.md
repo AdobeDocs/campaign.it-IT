@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
+source-wordcount: '298'
 ht-degree: 1%
 ---
 # Profilo di consegna{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare una struttura di consegna e una data di contatto pianificata, aggiungere regole di tipologia e chiamare il motore di offerta in modo da poter presentare le offerte a cui si fa riferimento in una struttura di consegna dalla campagna corrente.
+
+>[!ENDSHADEBOX]
 
 La **struttura di consegna** ti consente di utilizzare una struttura in un flusso di lavoro della campagna. La struttura deve essere stata creata in precedenza nella campagna.
 

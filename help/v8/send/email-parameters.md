@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 8%
+source-wordcount: '1084'
+ht-degree: 7%
 ---
 # Parametri e-mail {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare i formati dei messaggi, impostare la codifica dei caratteri e abilitare l&#39;annullamento dell&#39;iscrizione all&#39;elenco con un solo clic in modo da poter visualizzare correttamente i caratteri speciali e ridurre la percentuale di reclami, contribuendo al contempo a proteggere la tua reputazione.
+
+>[!ENDSHADEBOX]
 
 Questa sezione presenta le opzioni e i parametri disponibili nelle proprietà di consegna specifiche per la consegna e-mail.
 
@@ -33,13 +39,13 @@ Questa sezione presenta le opzioni e i parametri disponibili nelle proprietà di
 
 Puoi configurare Adobe Campaign per conservare una copia delle e-mail inviate dalla tua piattaforma. Questa opzione è descritta in [Inviare una copia dei messaggi a un indirizzo Ccn](email-bcc.md).
 
-## Seleziona i formati dei messaggi {#selecting-message-formats}
+## Formati dei messaggi di Select {#selecting-message-formats}
 
 Puoi modificare il formato dei messaggi e-mail inviati. A tale scopo, modificare le proprietà di consegna e fare clic sulla scheda **[!UICONTROL Delivery]**.
 
 ![Scheda Consegna delle proprietà di consegna con la sezione Formati e-mail evidenziata e tre opzioni di formato](assets/email-message-format.png)
 
-Seleziona il formato dell’e-mail nella sezione inferiore della finestra:
+Select il formato dell’e-mail nella sezione inferiore della finestra:
 
 * **[!UICONTROL Use recipient preferences]** (modalità predefinita)
 

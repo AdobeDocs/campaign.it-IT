@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '292'
-ht-degree: 10%
+source-wordcount: '333'
+ht-degree: 9%
 ---
 # Consegna ricorrente{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**In questa pagina:** Scopri come configurare l&#39;attività di consegna ricorrente da un modello di consegna, come creare una nuova istanza di consegna ogni volta che viene eseguita e come annullare la campagna o interrompere il flusso di lavoro per evitare che vengano create ulteriori istanze.
+
+>[!ENDSHADEBOX]
 
 Un&#39;attività **[!UICONTROL Recurring delivery]** consente di configurare un&#39;occorrenza del modello di consegna specifica per una campagna.
 

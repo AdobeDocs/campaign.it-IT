@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # Configurare l’interfaccia{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come modificare la variabile Nms_DefaultRcpSchema, creare un nuovo modulo e creare un nuovo tipo di cartella per visualizzare e modificare i dati della nuova tabella dei destinatari nell&#39;interfaccia di Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Per visualizzare e dialogare con la nuova tabella dei destinatari nell’interfaccia di Adobe Campaign, effettua le seguenti operazioni:
 

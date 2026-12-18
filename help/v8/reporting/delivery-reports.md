@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
+source-wordcount: '1106'
 ht-degree: 7%
 ---
 # Rapporti di consegna {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere ai rapporti di consegna dalla panoramica della consegna e come leggere i rapporti Indicatori di tracciamento, Riepilogo della consegna, Hot click e Statistiche di tracciamento in modo da poter tenere traccia dell&#39;esecuzione delle consegne.
+
+>[!ENDSHADEBOX]
 
 Puoi tenere traccia dell’esecuzione delle consegne tramite vari rapporti accessibili dalla panoramica della consegna.
 
@@ -36,7 +42,7 @@ Per accedere ai rapporti, effettua le seguenti operazioni:
 
 1. Passare alla scheda **[!UICONTROL Campaigns]** e fare clic sul collegamento **[!UICONTROL Delivery]** per visualizzare l&#39;elenco delle consegne.
 1. Fai clic sul nome della consegna di cui desideri accedere ai rapporti.
-1. Selezionare la scheda **[!UICONTROL Summary]** e fare clic sul collegamento **[!UICONTROL Reports]** per accedere ai report specifici della consegna.
+1. Select la scheda **[!UICONTROL Summary]** e fai clic sul collegamento **[!UICONTROL Reports]** per accedere ai rapporti specifici della consegna.
 
    ![Scheda Riepilogo consegne con il collegamento Rapporti evidenziato, in cui sono elencati i rapporti di consegna disponibili.](assets/detailed-report-2.png)
 
