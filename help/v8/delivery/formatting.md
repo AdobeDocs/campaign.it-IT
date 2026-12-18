@@ -596,7 +596,7 @@ Nel modulo, il campo per la selezione dell’immagine viene aggiunto con la segu
 
 >[!NOTE]
 >
->Per ulteriori informazioni su **[!UICONTROL Public resources]** e su come configurarle e utilizzarle, fare riferimento a [questa sezione](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
+>Per ulteriori informazioni su **[!UICONTROL Public resources]** e su come configurarle e utilizzarle, fare riferimento a [questa sezione](https://experienceleague.adobe.com/it/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
 
 ## Visualizzazione data {#date-display}
 
